@@ -358,6 +358,7 @@
     ];
     const mostSearched = [
       { href: '/traits', t: 'Best Beginner Traits' },
+      { href: '/guides/common-beginner-mistakes', t: 'Common Beginner Mistakes' },
       { href: '/guides/how-infection-works', t: 'How Infection Works' },
       { href: '/vehicles/how-to-hotwire-cars', t: 'How To Hotwire Cars' },
       { href: '/maps/best-base-locations', t: 'Best Base Locations' },

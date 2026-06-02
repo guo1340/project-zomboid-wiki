@@ -17,6 +17,11 @@
       "href": "/guides/first-week"
     },
     {
+      "title": "Common Beginner Mistakes in Project Zomboid",
+      "sub": "Guide",
+      "href": "/guides/common-beginner-mistakes"
+    },
+    {
       "title": "How To Survive Winter",
       "sub": "Guide",
       "href": "/guides/surviving-winter"

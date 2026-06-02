@@ -114,7 +114,7 @@
     if (!entity || HERO_SECTIONS.indexOf(section) === -1) return null;
     const name = entityName(entity);
     return {
-      src: '/assets/images/' + section + '/' + entity.id + '.jpg',
+      src: entity.heroImage || ('/assets/images/' + section + '/' + entity.id + '.jpg'),
       alt: entity.heroAlt || (name + ' — Project Zomboid ' + (SECTIONS[section].label) + ' reference image')
     };
   }
