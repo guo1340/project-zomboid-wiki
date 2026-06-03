@@ -271,6 +271,17 @@ nav.top a:hover {
   text-decoration: none;
 }
 
+nav.top a.hub-link {
+  color: #f3e9d2;
+  border: 1px solid rgba(183, 163, 105, 0.45);
+  background: rgba(155, 44, 44, 0.18);
+}
+
+nav.top a.hub-link:hover {
+  border-color: var(--rust-bright);
+  color: #fff8dc;
+}
+
 .menu-toggle {
   display: none;
   background: none;

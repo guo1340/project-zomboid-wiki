@@ -116,8 +116,13 @@ require("./js/data.js");
 global.window.WikiData = window.WikiData;
 require("./js/meta.js");
 global.window.WikiMeta = window.WikiMeta;
+require("./js/components/header.js");
+require("./js/components/footer.js");
+require("./js/components/sidebar.js");
 const D = window.WikiData;
 const M = window.WikiMeta;
+const H = window.WikiHeader;
+const F = window.WikiFooter;
 const APP = require.resolve("./js/app.js");
 
 /* -------------------- helpers -------------------- */
@@ -179,26 +184,73 @@ function buildPage(template, route) {
   const rendered = renderRoute(route);
   let html = template;
   html = html.replace(
+    /<!-- pzw:header -->[\s\S]*?<!-- \/pzw:header -->/,
+    "<!-- pzw:header -->\n" + H.renderHeader() + "\n    <!-- /pzw:header -->",
+  );
+  html = html.replace(
+    /<!-- pzw:footer -->[\s\S]*?<!-- \/pzw:footer -->/,
+    "<!-- pzw:footer -->\n" + F.renderFooter() + "\n    <!-- /pzw:footer -->",
+  );
+  html = html.replace(
     /<!-- pzw:head -->[\s\S]*?<!-- \/pzw:head -->/,
     "<!-- pzw:head -->\n" + headBlock(route) + "\n    <!-- /pzw:head -->",
   );
   html = html.replace(
-    /<!-- pzw:jsonld -->|<script type="application\/ld\+json" id="pzw-jsonld">[\s\S]*?<\/script>/,
-    jsonLdBlock(route),
+    /<!-- pzw:jsonld -->[\s\S]*?(?=\n\s*<link rel="preconnect")/,
+    "<!-- pzw:jsonld -->\n    " + jsonLdBlock(route) + "\n",
   );
   html = html.replace(
     /<main id="main">[\s\S]*?<\/main>/,
     '<main id="main">' + rendered.main + "</main>",
   );
   html = html.replace(
-    /<aside class="left" id="leftNav">[\s\S]*?<\/aside>/,
-    '<aside class="left" id="leftNav">' + rendered.left + "</aside>",
+    /<aside class="left" id="leftNav">[\s\S]*?<\/aside>\s*<main id="main">/,
+    '<aside class="left" id="leftNav">' + rendered.left + "</aside>\n      <main id=\"main\">",
   );
   html = html.replace(
-    /<aside class="right" id="rightNav">[\s\S]*?<\/aside>/,
-    '<aside class="right" id="rightNav">' + rendered.right + "</aside>",
+    /<\/main>\s*<aside class="right" id="rightNav">[\s\S]*?<\/aside>\s*<\/div>/,
+    "</main>\n      <aside class=\"right\" id=\"rightNav\">" + rendered.right + "</aside>\n    </div>",
   );
   return html;
+}
+
+function sitemapPriority(route) {
+  if (route === "/") return "1.0";
+  if (["/guides", "/traits", "/skills", "/weapons", "/maps", "/build42", "/vehicles", "/mods", "/multiplayer"].includes(route)) return "0.9";
+  if (["/getting-started"].includes(route)) return "0.8";
+  if (route === "/guides/common-beginner-mistakes") return "0.8";
+  if (["/about", "/privacy-policy", "/contact", "/tips", "/patches"].includes(route)) return "0.4";
+  return "0.7";
+}
+
+function sitemapFreq(route) {
+  if (route === "/" || ["/guides", "/traits", "/skills", "/weapons", "/maps", "/build42", "/vehicles", "/mods", "/multiplayer"].includes(route)) return "weekly";
+  if (["/about", "/privacy-policy", "/contact", "/tips", "/patches"].includes(route)) return "yearly";
+  return "monthly";
+}
+
+function routeLastmod(route) {
+  if (route === "/guides/common-beginner-mistakes") return "2026-06-02";
+  return "2026-05-22";
+}
+
+function writeSitemap(routes) {
+  const base = D.site.baseUrl.replace(/\/$/, "");
+  const body = routes.map((route) => {
+    const loc = base + (route === "/" ? "/" : route);
+    return `  <url>
+    <loc>${escText(loc)}</loc>
+    <lastmod>${routeLastmod(route)}</lastmod>
+    <changefreq>${sitemapFreq(route)}</changefreq>
+    <priority>${sitemapPriority(route)}</priority>
+  </url>`;
+  }).join("\n");
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${body}
+</urlset>
+`;
+  fs.writeFileSync(path.join(ROOT, "sitemap.xml"), xml, "utf8");
 }
 
 /* -------------------- route list -------------------- */
@@ -263,6 +315,7 @@ function run() {
     fs.writeFileSync(file, html, "utf8");
     written++;
   });
+  writeSitemap(routes);
   console.log(
     "Static prerender complete: " + written + " HTML files generated.",
   );

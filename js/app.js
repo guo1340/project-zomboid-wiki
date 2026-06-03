@@ -195,92 +195,12 @@
 
   /* -------------------- left nav -------------------- */
   function renderLeftNav(activeRoute) {
-    leftNav.innerHTML = `
-      <h3>Start Here</h3>
-      <ul>
-        <li><a href="/" data-r="/">Home</a></li>
-        <li><a href="/getting-started" data-r="/getting-started">Getting Started</a></li>
-        <li><a href="/guides" data-r="/guides">Survival Guides</a></li>
-      </ul>
-      <h3>Character</h3>
-      <ul>
-        <li><a href="/traits" data-r="/traits">Traits</a></li>
-        <li><a href="/occupations" data-r="/occupations">Occupations</a></li>
-        <li><a href="/skills" data-r="/skills">Skills</a></li>
-      </ul>
-      <h3>The Field</h3>
-      <ul>
-        <li><a href="/weapons" data-r="/weapons">Weapons</a></li>
-        <li><a href="/maps" data-r="/maps">Maps &amp; Locations</a></li>
-        <li><a href="/vehicles" data-r="/vehicles">Vehicles</a></li>
-      </ul>
-      <h3>Knox Archive</h3>
-      <ul>
-        <li><a href="/build42" data-r="/build42">Build 42 Hub</a></li>
-        <li><a href="/mods" data-r="/mods">Mods</a></li>
-        <li><a href="/multiplayer" data-r="/multiplayer">Multiplayer</a></li>
-        <li><a href="/tips" data-r="/tips">Survivor Tips</a></li>
-        <li><a href="/patches" data-r="/patches">Build News</a></li>
-      </ul>
-      <h3>Site Info</h3>
-      <ul>
-        <li><a href="/about" data-r="/about">About</a></li>
-        <li><a href="/privacy-policy" data-r="/privacy-policy">Privacy Policy</a></li>
-        <li><a href="/contact" data-r="/contact">Contact</a></li>
-      </ul>
-      ${adSlot('half-page')}
-    `;
-    leftNav.querySelectorAll('a').forEach((a) => {
-      const r = a.getAttribute('data-r');
-      if (activeRoute === r || (activeRoute.startsWith(r + '/') && r !== '/')) a.classList.add('active');
-      if (r === '/' && activeRoute === '/') a.classList.add('active');
-    });
+    leftNav.innerHTML = window.WikiSidebar.leftSidebarHTML(activeRoute, adSlot);
   }
 
   /* -------------------- right nav -------------------- */
   function renderRightNav(route) {
-    let extra = '';
-    if (route.startsWith('/traits')) {
-      extra = `<h3>Related</h3><ul>
-        <li><a href="/occupations">Occupations</a></li>
-        <li><a href="/skills">Skills</a></li>
-      </ul>`;
-    } else if (route.startsWith('/weapons')) {
-      extra = `<h3>Related</h3><ul>
-        <li><a href="/skills">Combat skills</a></li>
-        <li><a href="/guides/first-day-survival">Combat basics</a></li>
-      </ul>`;
-    } else if (route.startsWith('/build42')) {
-      extra = `<h3>Build 42</h3><ul>
-        <li><a href="/build42/build-42-overview">Overview</a></li>
-        <li><a href="/build42/animals-hunting">Animals &amp; Hunting</a></li>
-        <li><a href="/patches">Build news</a></li>
-      </ul>`;
-    } else if (route.startsWith('/maps')) {
-      extra = `<h3>Related</h3><ul>
-        <li><a href="/maps/best-base-locations">Best base locations</a></li>
-        <li><a href="/vehicles">Vehicles</a></li>
-      </ul>`;
-    }
-    const tip = D.survivorTips[Math.floor(Math.random() * D.survivorTips.length)];
-    rightNav.innerHTML = `
-      <h3>Most Searched</h3>
-      <ul>
-        <li><a href="/traits">Best Beginner Traits</a></li>
-        <li><a href="/guides/how-infection-works">How Infection Works</a></li>
-        <li><a href="/vehicles/how-to-hotwire-cars">How To Hotwire Cars</a></li>
-        <li><a href="/maps/best-base-locations">Best Base Locations</a></li>
-        <li><a href="/weapons">Best Weapons</a></li>
-        <li><a href="/build42/build-42-overview">Build 42 Guide</a></li>
-        <li><a href="/guides/surviving-winter">How To Survive Winter</a></li>
-      </ul>
-      ${extra}
-      <h3>Survivor Tip</h3>
-      <p class="qd">&ldquo;${esc(tip)}&rdquo;</p>
-      <h3>Build 42 News</h3>
-      <p class="qd">${esc(D.patches[0].version)} &mdash; the largest update in the game&rsquo;s history. <a href="/patches">Read more.</a></p>
-      ${adSlot('rectangle')}
-    `;
+    rightNav.innerHTML = window.WikiSidebar.rightSidebarHTML(route, D, adSlot);
   }
 
   /* ============================================================
