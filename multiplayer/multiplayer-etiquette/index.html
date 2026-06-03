@@ -26,6 +26,7 @@
 
 
 
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -33,6 +34,16 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/css/style.css" />
+    <noscript>
+      <style>
+        .loading-buffer { display: none !important; }
+        body.pzw-loading { overflow: auto !important; }
+        body.pzw-loading header.site,
+        body.pzw-loading .emergency-bar,
+        body.pzw-loading .layout,
+        body.pzw-loading footer.site { visibility: visible !important; }
+      </style>
+    </noscript>
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23121212'/%3E%3Ccircle cx='50' cy='50' r='30' fill='none' stroke='%239B2C2C' stroke-width='8'/%3E%3Ccircle cx='50' cy='50' r='9' fill='%23B7A369'/%3E%3Cpath d='M50 16 Q44 34 50 42 Q56 34 50 16Z' fill='%23B7A369'/%3E%3Cpath d='M22 70 Q40 60 46 50 Q33 50 22 70Z' fill='%23B7A369'/%3E%3Cpath d='M78 70 Q60 60 54 50 Q67 50 78 70Z' fill='%23B7A369'/%3E%3C/svg%3E"
@@ -44,8 +55,19 @@
       crossorigin="anonymous"
     ></script>
   </head>
-  <body>
+  <body class="pzw-loading">
     <div class="scanlines" aria-hidden="true"></div>
+    <div class="loading-buffer" id="loadingBuffer" role="status" aria-live="polite">
+      <div class="loading-panel">
+        <div class="loading-mark">PZ</div>
+        <div class="loading-copy">
+          <span class="loading-kicker">Knox Emergency Broadcast</span>
+          <strong>Loading survival records</strong>
+          <span>Checking barricades, radio, sidebars and route notes...</span>
+        </div>
+        <div class="loading-meter" aria-hidden="true"><span></span></div>
+      </div>
+    </div>
 
     <!-- pzw:header -->
 
@@ -151,7 +173,7 @@
     </figure>
         <p class="lore">Most multiplayer problems start with expectations, not malice. Players fight because nobody agreed on loot, vehicles, guns or base rules.</p>
         <h3>The Zombies Are Not The Only Threat</h3><p>On a server, the most common run-ending threat is not a horde — it is a misunderstanding. Someone took the wrong car, emptied the wrong container, or fired a gun nobody agreed to fire.</p><h3>Basic Etiquette</h3><ul><li>Ask before taking rare tools</li><li>Do not move someone else’s car without telling them</li><li>Do not fire guns near base without warning</li><li>Label containers clearly</li><li>Replace fuel if you use shared vehicles</li><li>Do not lead hordes home</li><li>Announce bites honestly</li><li>Respect safehouse boundaries</li></ul><h3>Group Survival Rule</h3><p>If your action creates risk for the group, communicate before doing it. That single habit prevents the large majority of server conflict.</p>
-        <div class="survivor-tip"><span class="st-label">Survivor Tip</span><p>&ldquo;Clear your escape route before looting any building.&rdquo;</p></div>
+        <div class="survivor-tip"><span class="st-label">Survivor Tip</span><p>&ldquo;Fight along fences so zombies reach you one at a time.&rdquo;</p></div>
         <nav class="related" aria-label="Related pages">
       <h3>Related Pages</h3>
       <div class="related-grid">
@@ -196,7 +218,7 @@
       </ul>
       
       <h3>Survivor Tip</h3>
-      <p class="qd">&ldquo;The helicopter event punishes players who settle too early and too loudly.&rdquo;</p>
+      <p class="qd">&ldquo;Clear your escape route before looting any building.&rdquo;</p>
       <h3>Build 42 News</h3>
       <p class="qd">Build 42 — Unstable &mdash; the largest update in the game&rsquo;s history. <a href="/patches">Read more.</a></p>
       

@@ -203,6 +203,25 @@
     rightNav.innerHTML = window.WikiSidebar.rightSidebarHTML(route, D, adSlot);
   }
 
+  function showLoadingBuffer() {
+    if (!document.body) return;
+    document.body.classList.add('pzw-loading');
+  }
+
+  function finishLoadingBuffer() {
+    if (!document.body) return;
+    const chromeReady = document.querySelector('header.site') &&
+      document.querySelector('footer.site') &&
+      leftNav && rightNav &&
+      leftNav.innerHTML.trim() &&
+      rightNav.innerHTML.trim();
+    const contentReady = main && main.innerHTML.trim();
+    if (!chromeReady || !contentReady) return;
+    requestAnimationFrame(() => {
+      document.body.classList.remove('pzw-loading');
+    });
+  }
+
   /* ============================================================
      ROUTER
      ============================================================ */
@@ -214,10 +233,13 @@
   function go(path) {
     const cleanPath = path.replace(/\/$/, '') || '/';
     if (cleanPath === parseRoute()) return;
+    showLoadingBuffer();
     history.pushState({}, '', cleanPath);
     leftNav.classList.remove('open');
-    navigate();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    requestAnimationFrame(() => {
+      navigate();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
   }
 
   function navigate() {
@@ -256,6 +278,7 @@
 
     applySeo(route);
     setTimeout(loadAds, 100);
+    finishLoadingBuffer();
   }
 
   /* ============================================================
@@ -1215,6 +1238,7 @@
     if (route === '/traits') bindTraitsTable();
     if (route === '/weapons') bindWeaponsTable();
     setTimeout(loadAds, 100);
+    finishLoadingBuffer();
   }
 
   if (window.__GW_PRERENDER__) {

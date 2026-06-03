@@ -26,6 +26,7 @@
 
 
 
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -33,6 +34,16 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/css/style.css" />
+    <noscript>
+      <style>
+        .loading-buffer { display: none !important; }
+        body.pzw-loading { overflow: auto !important; }
+        body.pzw-loading header.site,
+        body.pzw-loading .emergency-bar,
+        body.pzw-loading .layout,
+        body.pzw-loading footer.site { visibility: visible !important; }
+      </style>
+    </noscript>
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23121212'/%3E%3Ccircle cx='50' cy='50' r='30' fill='none' stroke='%239B2C2C' stroke-width='8'/%3E%3Ccircle cx='50' cy='50' r='9' fill='%23B7A369'/%3E%3Cpath d='M50 16 Q44 34 50 42 Q56 34 50 16Z' fill='%23B7A369'/%3E%3Cpath d='M22 70 Q40 60 46 50 Q33 50 22 70Z' fill='%23B7A369'/%3E%3Cpath d='M78 70 Q60 60 54 50 Q67 50 78 70Z' fill='%23B7A369'/%3E%3C/svg%3E"
@@ -44,8 +55,19 @@
       crossorigin="anonymous"
     ></script>
   </head>
-  <body>
+  <body class="pzw-loading">
     <div class="scanlines" aria-hidden="true"></div>
+    <div class="loading-buffer" id="loadingBuffer" role="status" aria-live="polite">
+      <div class="loading-panel">
+        <div class="loading-mark">PZ</div>
+        <div class="loading-copy">
+          <span class="loading-kicker">Knox Emergency Broadcast</span>
+          <strong>Loading survival records</strong>
+          <span>Checking barricades, radio, sidebars and route notes...</span>
+        </div>
+        <div class="loading-meter" aria-hidden="true"><span></span></div>
+      </div>
+    </div>
 
     <!-- pzw:header -->
 
@@ -152,7 +174,7 @@
         <p class="lore">Build 42’s crafting overhaul is the connective tissue of the whole update — the system that ties wilderness, animals, blacksmithing and base-building into one self-sufficiency loop.</p>
         <div class="callout build42"><span class="callout-label">Build 42 Warning</span>Build 42 is still changing. Systems, numbers, recipes, traits, occupations, animal behaviour and crafting requirements may shift between unstable patches. This guide focuses on practical survival patterns rather than fragile exact values.</div>
         <h3>What Changed</h3><p>Crafting is dramatically deeper and broader. There are more recipes, more material chains, and far more that you can produce yourself rather than scavenge. The intended arc of a run shifts from "loot until it runs out" to "build something that does not run out."</p><h3>Why It Matters For Survival</h3><p>Old runs ended when supplies dried up. The overhaul makes long-term self-sufficiency a real, reachable goal — crafted food, tools, materials and repairs replace a dependence on finite loot.</p><h3>Learning The New System</h3><p>Because the overhaul is so extensive, older guides and old muscle memory will mislead you. Treat crafting as something to relearn in the current build — check recipes, stations and material requirements in-game rather than assuming.</p>
-        <div class="survivor-tip"><span class="st-label">Survivor Tip</span><p>&ldquo;Read skill books before grinding the skill, not after — the multiplier is the point.&rdquo;</p></div>
+        <div class="survivor-tip"><span class="st-label">Survivor Tip</span><p>&ldquo;A bored survivor makes reckless decisions. Keep books, a radio and a routine.&rdquo;</p></div>
         
         <aside class="source-notes" aria-label="Sources and update notes">
       <div class="src-head">Sources &amp; Update Notes</div>
@@ -196,7 +218,7 @@
         <li><a href="/patches">Build news</a></li>
       </ul>
       <h3>Survivor Tip</h3>
-      <p class="qd">&ldquo;Mechanics XP gets much easier once you understand repetitive part removal.&rdquo;</p>
+      <p class="qd">&ldquo;Do not trust a single queasy moodle. Stress feels a lot like infection.&rdquo;</p>
       <h3>Build 42 News</h3>
       <p class="qd">Build 42 — Unstable &mdash; the largest update in the game&rsquo;s history. <a href="/patches">Read more.</a></p>
       

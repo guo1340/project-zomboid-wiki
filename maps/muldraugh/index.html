@@ -26,6 +26,7 @@
 
 
 
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -33,6 +34,16 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/css/style.css" />
+    <noscript>
+      <style>
+        .loading-buffer { display: none !important; }
+        body.pzw-loading { overflow: auto !important; }
+        body.pzw-loading header.site,
+        body.pzw-loading .emergency-bar,
+        body.pzw-loading .layout,
+        body.pzw-loading footer.site { visibility: visible !important; }
+      </style>
+    </noscript>
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23121212'/%3E%3Ccircle cx='50' cy='50' r='30' fill='none' stroke='%239B2C2C' stroke-width='8'/%3E%3Ccircle cx='50' cy='50' r='9' fill='%23B7A369'/%3E%3Cpath d='M50 16 Q44 34 50 42 Q56 34 50 16Z' fill='%23B7A369'/%3E%3Cpath d='M22 70 Q40 60 46 50 Q33 50 22 70Z' fill='%23B7A369'/%3E%3Cpath d='M78 70 Q60 60 54 50 Q67 50 78 70Z' fill='%23B7A369'/%3E%3C/svg%3E"
@@ -44,8 +55,19 @@
       crossorigin="anonymous"
     ></script>
   </head>
-  <body>
+  <body class="pzw-loading">
     <div class="scanlines" aria-hidden="true"></div>
+    <div class="loading-buffer" id="loadingBuffer" role="status" aria-live="polite">
+      <div class="loading-panel">
+        <div class="loading-mark">PZ</div>
+        <div class="loading-copy">
+          <span class="loading-kicker">Knox Emergency Broadcast</span>
+          <strong>Loading survival records</strong>
+          <span>Checking barricades, radio, sidebars and route notes...</span>
+        </div>
+        <div class="loading-meter" aria-hidden="true"><span></span></div>
+      </div>
+    </div>
 
     <!-- pzw:header -->
 
@@ -153,7 +175,7 @@
     </figure>
             <p class="lore">Muldraugh is the classic survival proving ground — strung along a highway, generous with loot, unforgiving of laziness.</p>
             <h3>Town Layout</h3><p>Muldraugh stretches along a main road, which means loot is plentiful but so is exposure. Buildings cluster near the highway, and the road itself funnels both you and the zombies.</p><h3>Loot Quality</h3><p>Muldraugh is rich in warehouses, stores and industrial sites. The famous large warehouse is a serious supply haul — and a serious zombie commitment. Plan the approach and the exit before you go.</p><h3>Base Locations</h3><p>Side streets set back from the highway offer quieter base options. The trade-off is constant: proximity to loot versus proximity to zombie density. Pick the quiet street and drive to the loot.</p><h3>Beginner Viability</h3><p>Muldraugh is survivable for newer players who stay disciplined, but it punishes over-looting and noise harder than Rosewood does. Treat it as the step up after a Rosewood run, not a first attempt.</p>
-            <div class="survivor-tip"><span class="st-label">Survivor Tip</span><p>&ldquo;Walk, do not run. Exhaustion kills more survivors than zombies.&rdquo;</p></div>
+            <div class="survivor-tip"><span class="st-label">Survivor Tip</span><p>&ldquo;Clear your escape route before looting any building.&rdquo;</p></div>
             
             <aside class="source-notes" aria-label="Sources and update notes">
       <div class="src-head">Sources &amp; Update Notes</div>
@@ -206,7 +228,7 @@
         <li><a href="/vehicles">Vehicles</a></li>
       </ul>
       <h3>Survivor Tip</h3>
-      <p class="qd">&ldquo;Fight along fences so zombies reach you one at a time.&rdquo;</p>
+      <p class="qd">&ldquo;Mechanics XP gets much easier once you understand repetitive part removal.&rdquo;</p>
       <h3>Build 42 News</h3>
       <p class="qd">Build 42 — Unstable &mdash; the largest update in the game&rsquo;s history. <a href="/patches">Read more.</a></p>
       

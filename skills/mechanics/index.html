@@ -26,6 +26,7 @@
 
 
 
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -33,6 +34,16 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/css/style.css" />
+    <noscript>
+      <style>
+        .loading-buffer { display: none !important; }
+        body.pzw-loading { overflow: auto !important; }
+        body.pzw-loading header.site,
+        body.pzw-loading .emergency-bar,
+        body.pzw-loading .layout,
+        body.pzw-loading footer.site { visibility: visible !important; }
+      </style>
+    </noscript>
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23121212'/%3E%3Ccircle cx='50' cy='50' r='30' fill='none' stroke='%239B2C2C' stroke-width='8'/%3E%3Ccircle cx='50' cy='50' r='9' fill='%23B7A369'/%3E%3Cpath d='M50 16 Q44 34 50 42 Q56 34 50 16Z' fill='%23B7A369'/%3E%3Cpath d='M22 70 Q40 60 46 50 Q33 50 22 70Z' fill='%23B7A369'/%3E%3Cpath d='M78 70 Q60 60 54 50 Q67 50 78 70Z' fill='%23B7A369'/%3E%3C/svg%3E"
@@ -44,8 +55,19 @@
       crossorigin="anonymous"
     ></script>
   </head>
-  <body>
+  <body class="pzw-loading">
     <div class="scanlines" aria-hidden="true"></div>
+    <div class="loading-buffer" id="loadingBuffer" role="status" aria-live="polite">
+      <div class="loading-panel">
+        <div class="loading-mark">PZ</div>
+        <div class="loading-copy">
+          <span class="loading-kicker">Knox Emergency Broadcast</span>
+          <strong>Loading survival records</strong>
+          <span>Checking barricades, radio, sidebars and route notes...</span>
+        </div>
+        <div class="loading-meter" aria-hidden="true"><span></span></div>
+      </div>
+    </div>
 
     <!-- pzw:header -->
 
@@ -195,7 +217,7 @@
       </ul>
       
       <h3>Survivor Tip</h3>
-      <p class="qd">&ldquo;A bored survivor makes reckless decisions. Keep books, a radio and a routine.&rdquo;</p>
+      <p class="qd">&ldquo;Walk, do not run. Exhaustion kills more survivors than zombies.&rdquo;</p>
       <h3>Build 42 News</h3>
       <p class="qd">Build 42 — Unstable &mdash; the largest update in the game&rsquo;s history. <a href="/patches">Read more.</a></p>
       

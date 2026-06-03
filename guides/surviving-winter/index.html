@@ -26,6 +26,7 @@
 
 
 
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -33,6 +34,16 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/css/style.css" />
+    <noscript>
+      <style>
+        .loading-buffer { display: none !important; }
+        body.pzw-loading { overflow: auto !important; }
+        body.pzw-loading header.site,
+        body.pzw-loading .emergency-bar,
+        body.pzw-loading .layout,
+        body.pzw-loading footer.site { visibility: visible !important; }
+      </style>
+    </noscript>
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23121212'/%3E%3Ccircle cx='50' cy='50' r='30' fill='none' stroke='%239B2C2C' stroke-width='8'/%3E%3Ccircle cx='50' cy='50' r='9' fill='%23B7A369'/%3E%3Cpath d='M50 16 Q44 34 50 42 Q56 34 50 16Z' fill='%23B7A369'/%3E%3Cpath d='M22 70 Q40 60 46 50 Q33 50 22 70Z' fill='%23B7A369'/%3E%3Cpath d='M78 70 Q60 60 54 50 Q67 50 78 70Z' fill='%23B7A369'/%3E%3C/svg%3E"
@@ -44,8 +55,19 @@
       crossorigin="anonymous"
     ></script>
   </head>
-  <body>
+  <body class="pzw-loading">
     <div class="scanlines" aria-hidden="true"></div>
+    <div class="loading-buffer" id="loadingBuffer" role="status" aria-live="polite">
+      <div class="loading-panel">
+        <div class="loading-mark">PZ</div>
+        <div class="loading-copy">
+          <span class="loading-kicker">Knox Emergency Broadcast</span>
+          <strong>Loading survival records</strong>
+          <span>Checking barricades, radio, sidebars and route notes...</span>
+        </div>
+        <div class="loading-meter" aria-hidden="true"><span></span></div>
+      </div>
+    </div>
 
     <!-- pzw:header -->
 
@@ -151,7 +173,7 @@
     </figure>
         <p class="lore">Winter does not chase you. It just waits for the unprepared to run out of calories.</p>
         <h3>Calories</h3><p>Cold weather increases how fast you burn calories. A survivor who maintained weight comfortably in autumn can slide into underweight territory in winter doing the same activities. Going into the cold months you want a calorie surplus banked as body weight and a deep pantry of shelf-stable food.</p><h3>Insulation</h3><p>Layered, warm clothing is not cosmetic. The cold moodle slows you, hurts your mood, and at the extreme end causes real harm. Hats, gloves, a warm jacket and proper trousers should be assembled long before the first frost — looting for a coat while already freezing is a bad position to be in.</p><h3>Farming Problems</h3><p>Most crops will not grow through winter, so the farm that fed you all autumn goes quiet. Plan for that gap. Either bank a preserved-food reserve from your autumn harvest or lean on winter-viable food sources rather than expecting the garden to carry you.</p><h3>Fishing And Foraging Changes</h3><p>Foraging yields drop sharply in winter and the forage categories shift. Fishing remains one of the more reliable cold-weather protein sources if you set up near water. Build 42's expanded wilderness systems make hunting a genuine winter food strategy — see the Animals &amp; Hunting page.</p><h3>Generator Usage</h3><p>A generator keeps a chest freezer running, which means a stored winter's worth of meat stays edible. But generators are loud and thirsty. Run one in a sealed room away from your sleeping area, keep the noise consequence in mind, and never let fuel planning become an afterthought.</p><h3>Fuel Planning</h3><p>Winter fuel demand is real: generators, vehicle heating, and the simple need to drive to distant loot. Siphon and stockpile fuel through autumn. Running dry in February, miles from a pump, with a freezer full of thawing meat, is a self-inflicted disaster.</p>
-        <div class="survivor-tip"><span class="st-label">Survivor Tip</span><p>&ldquo;Do not trust a single queasy moodle. Stress feels a lot like infection.&rdquo;</p></div>
+        <div class="survivor-tip"><span class="st-label">Survivor Tip</span><p>&ldquo;Clear your escape route before looting any building.&rdquo;</p></div>
         
         <aside class="source-notes" aria-label="Sources and update notes">
       <div class="src-head">Sources &amp; Update Notes</div>
@@ -191,7 +213,7 @@
       </ul>
       
       <h3>Survivor Tip</h3>
-      <p class="qd">&ldquo;A working car changes the entire game — make finding one an early priority.&rdquo;</p>
+      <p class="qd">&ldquo;Fill every water container before the water shutoff arrives.&rdquo;</p>
       <h3>Build 42 News</h3>
       <p class="qd">Build 42 — Unstable &mdash; the largest update in the game&rsquo;s history. <a href="/patches">Read more.</a></p>
       

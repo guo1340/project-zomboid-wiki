@@ -26,6 +26,7 @@
 
 
 
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -33,6 +34,16 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/css/style.css" />
+    <noscript>
+      <style>
+        .loading-buffer { display: none !important; }
+        body.pzw-loading { overflow: auto !important; }
+        body.pzw-loading header.site,
+        body.pzw-loading .emergency-bar,
+        body.pzw-loading .layout,
+        body.pzw-loading footer.site { visibility: visible !important; }
+      </style>
+    </noscript>
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23121212'/%3E%3Ccircle cx='50' cy='50' r='30' fill='none' stroke='%239B2C2C' stroke-width='8'/%3E%3Ccircle cx='50' cy='50' r='9' fill='%23B7A369'/%3E%3Cpath d='M50 16 Q44 34 50 42 Q56 34 50 16Z' fill='%23B7A369'/%3E%3Cpath d='M22 70 Q40 60 46 50 Q33 50 22 70Z' fill='%23B7A369'/%3E%3Cpath d='M78 70 Q60 60 54 50 Q67 50 78 70Z' fill='%23B7A369'/%3E%3C/svg%3E"
@@ -44,8 +55,19 @@
       crossorigin="anonymous"
     ></script>
   </head>
-  <body>
+  <body class="pzw-loading">
     <div class="scanlines" aria-hidden="true"></div>
+    <div class="loading-buffer" id="loadingBuffer" role="status" aria-live="polite">
+      <div class="loading-panel">
+        <div class="loading-mark">PZ</div>
+        <div class="loading-copy">
+          <span class="loading-kicker">Knox Emergency Broadcast</span>
+          <strong>Loading survival records</strong>
+          <span>Checking barricades, radio, sidebars and route notes...</span>
+        </div>
+        <div class="loading-meter" aria-hidden="true"><span></span></div>
+      </div>
+    </div>
 
     <!-- pzw:header -->
 
@@ -152,7 +174,7 @@
         <p class="lore">Blacksmithing is one of Build 42’s flagship new crafting paths — the route to forging your own tools and weapons when looting is no longer an option.</p>
         <div class="callout build42"><span class="callout-label">Build 42 Warning</span>Build 42 is still changing. Systems, numbers, recipes, traits, occupations, animal behaviour and crafting requirements may shift between unstable patches. This guide focuses on practical survival patterns rather than fragile exact values.</div>
         <h3>Forge Setup</h3><p>Blacksmithing begins with a working forge and the right station equipment. Establishing that setup is an investment, but it unlocks genuine independence from looted metal tools.</p><h3>Material Gathering</h3><p>Forging consumes metal, fuel for the forge, and time. A blacksmithing operation needs a steady materials pipeline — scrap metal, fuel — feeding it, so plan the supply chain alongside the forge itself.</p><h3>Crafting Priorities</h3><p>Early on, prioritise forging tools and durable melee weapons that directly extend your survival. Decorative or marginal items can wait until the core toolkit is secure.</p><h3>Repair Economy</h3><p>The deeper value of blacksmithing is repair and renewal. A survivor who can forge and refurbish metal gear is no longer on a countdown timer toward broken tools — the run becomes genuinely self-sustaining.</p>
-        <div class="survivor-tip"><span class="st-label">Survivor Tip</span><p>&ldquo;Fill every water container before the water shutoff arrives.&rdquo;</p></div>
+        <div class="survivor-tip"><span class="st-label">Survivor Tip</span><p>&ldquo;The helicopter event punishes players who settle too early and too loudly.&rdquo;</p></div>
         
         <aside class="source-notes" aria-label="Sources and update notes">
       <div class="src-head">Sources &amp; Update Notes</div>
