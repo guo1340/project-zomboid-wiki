@@ -158,6 +158,10 @@
           "body": "<p>Use this guide as a checklist before you leave the safehouse. Ask three questions: can I leave fast, can I fight one zombie safely, and can I abandon the loot without feeling committed? If the answer to any of those is no, the trip is already too risky.</p><p>The most practical habit is to make every action reversible. Park the car facing out. Open curtains before looting a room. Clear the yard before sleeping. Drop heavy loot in a pile instead of carrying it through a fight. Mark dangerous streets on the map and come back later. Project Zomboid rewards the player who can retreat without improvising.</p>"
         },
         {
+          "h": "Common Mistakes",
+          "body": "<p>The big beginner mistakes are not isolated trivia. They usually chain together: sprinting creates exhaustion, exhaustion makes combat worse, bad combat causes wounds, wounds create panic, and panic leads to worse route choices. The safest fix is to break the chain early.</p><p>Use the sections below as warning signs. If you catch yourself doing two of them at once, stop the run's momentum and reset: leave the building, drop weight, walk away, eat, rest, or mark the location for later.</p>"
+        },
+        {
           "h": "Mistake 1: Running Everywhere",
           "body": "<p>Sprinting feels natural because zombies are frightening. It is also one of the fastest ways to die. Running creates noise, burns endurance, and often carries you into a second group while the first one is still following. Once exhaustion stacks, your swings get worse, your movement gets worse, and a fight you could have handled becomes a spiral.</p><p>The better habit is to walk. Default zombies can usually be out-walked, and walking keeps enough stamina in reserve to climb a fence, shove a zombie, or jog for a short burst when it actually matters. Run only to break line of sight, cross a dangerous open gap, or escape a mistake you already made.</p>"
         },
