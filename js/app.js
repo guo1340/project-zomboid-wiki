@@ -406,7 +406,7 @@
     const beginner = D.guides.filter((g) => g.category === 'beginner');
     const advanced = D.guides.filter((g) => g.category === 'advanced');
     const cardFor = (g) => `
-      <a class="card" href="/guides/${esc(g.id)}">
+      <a class="card" href="/guides/${esc(g.id)}/">
         <h4>${esc(g.title)}</h4>
         <p>${esc(g.summary)}</p>
       </a>`;
@@ -452,7 +452,7 @@
       ? `<tr><td colspan="5"><div class="empty-result">No traits match.</div></td></tr>`
       : rows.map((t) => `
         <tr>
-          <td><a href="/traits/${esc(t.id)}" class="row-link">${esc(t.name)}</a></td>
+          <td><a href="/traits/${esc(t.id)}/" class="row-link">${esc(t.name)}</a></td>
           <td>${tag(t.polarity, t.polarity === 'positive' ? 'good' : 'bad')}</td>
           <td class="num">${esc(t.cost)}</td>
           <td>${esc(t.difficulty)}</td>
@@ -541,7 +541,7 @@
             <div class="callout tip">${esc(t.worthIt)}</div>
             <h3>Best Occupation Pairings</h3>
             <div class="chip-list">
-              ${pairings.length ? pairings.map((o) => `<a class="chip" href="/occupations/${esc(o.id)}">${esc(o.name)}</a>`).join('') : '<span class="qd">Flexible — works with any occupation.</span>'}
+              ${pairings.length ? pairings.map((o) => `<a class="chip" href="/occupations/${esc(o.id)}/">${esc(o.name)}</a>`).join('') : '<span class="qd">Flexible — works with any occupation.</span>'}
             </div>
             <h3>Community Verdict</h3><p>${esc(t.communityVerdict)}</p>
             ${relatedBlock(t)}
@@ -573,7 +573,7 @@
         <p>Your occupation is a bundle of pre-spent skill points and, sometimes, a unique capability. Pick the one that fixes the weakness your playstyle cannot afford.</p>
         <div class="cards">
           ${D.occupations.map((o) => `
-            <a class="card" href="/occupations/${esc(o.id)}">
+            <a class="card" href="/occupations/${esc(o.id)}/">
               <h4>${esc(o.name)} ${tag('Beginner: ' + o.beginnerFriendly, o.beginnerFriendly === 'High' ? 'good' : '')}</h4>
               <p>${esc(o.summary)}</p>
             </a>`).join('')}
@@ -631,7 +631,7 @@
           <tbody>
             ${D.skills.map((s) => `
               <tr>
-                <td><a href="/skills/${esc(s.id)}" class="row-link">${esc(s.name)}</a></td>
+                <td><a href="/skills/${esc(s.id)}/" class="row-link">${esc(s.name)}</a></td>
                 <td>${esc(s.overview)}</td>
               </tr>`).join('')}
           </tbody>
@@ -729,7 +729,7 @@
         ${id === 'electrical' ? '' : `<h3>Build 42 Changes</h3><p>${esc(s.build42Changes)}</p>`}
         <h3>Recommended Pairings</h3>
         <div class="chip-list">
-          ${pairings.length ? pairings.map((p) => `<a class="chip" href="/skills/${esc(p.id)}">${esc(p.name)}</a>`).join('') : '<span class="qd">Pairs broadly with any build.</span>'}
+          ${pairings.length ? pairings.map((p) => `<a class="chip" href="/skills/${esc(p.id)}/">${esc(p.name)}</a>`).join('') : '<span class="qd">Pairs broadly with any build.</span>'}
         </div>
         ${relatedBlock(s)}
         ${sourceNotes(s)}
@@ -746,7 +746,7 @@
       ? `<tr><td colspan="4"><div class="empty-result">No weapons match.</div></td></tr>`
       : rows.map((w) => `
         <tr>
-          <td><a href="/weapons/${esc(w.id)}" class="row-link">${esc(w.name)}</a></td>
+          <td><a href="/weapons/${esc(w.id)}/" class="row-link">${esc(w.name)}</a></td>
           <td>${tag(w.weaponType, w.weaponType === 'ranged' ? 'bad' : '')}</td>
           <td>${tag(w.class)}</td>
           <td>${esc((w.bestSituations || '').split(/[;.]/)[0])}</td>
@@ -833,7 +833,7 @@
             <h3>Repairability</h3><p>${esc(w.repairability)}</p>
             <h3>Skill Synergies</h3>
             <div class="chip-list">
-              ${syn.length ? syn.map((s) => `<a class="chip" href="/skills/${esc(s.id)}">${esc(s.name)}</a>`).join('') : '<span class="qd">None.</span>'}
+              ${syn.length ? syn.map((s) => `<a class="chip" href="/skills/${esc(s.id)}/">${esc(s.name)}</a>`).join('') : '<span class="qd">None.</span>'}
             </div>
             <h3>Best Situations</h3>
             <div class="callout tip">${esc(w.bestSituations)}</div>
@@ -871,7 +871,7 @@
         <p>Where you survive matters as much as how. These guides rate towns by danger, loot quality and beginner viability — and tell you where to actually put your base.</p>
         <div class="cards">
           ${D.maps.map((m) => `
-            <a class="card" href="/maps/${esc(m.id)}">
+            <a class="card" href="/maps/${esc(m.id)}/">
               <h4>${esc(m.name)} ${tag(m.dangerRating, dangerClass(m.dangerRating))}</h4>
               <p>${esc(m.tone)}</p>
             </a>`).join('')}
@@ -924,7 +924,7 @@
         <p>Build 42.23 reached the stable branch on 14 December 2026. Before loading a modded world, review <a href="/patches">save compatibility and branch changes</a>. If you live near other buildings, try disconnecting unused fridges and checking the <a href="/skills/electrical#generator">generator runtime calculator</a>.</p>
         <div class="cards">
           ${D.build42.map((b) => `
-            <a class="card" href="/build42/${esc(b.id)}">
+            <a class="card" href="/build42/${esc(b.id)}/">
               <h4>${esc(b.name)}</h4>
               <p>${esc(b.intro)}</p>
             </a>`).join('')}
@@ -966,7 +966,7 @@
         <p>A working car is storage, shelter and an escape plan in one. These guides cover getting one running and choosing the right one for the job.</p>
         <div class="cards">
           ${D.vehicles.map((v) => `
-            <a class="card" href="/vehicles/${esc(v.id)}">
+            <a class="card" href="/vehicles/${esc(v.id)}/">
               <h4>${esc(v.name)}</h4>
               <p>${esc(v.intro)}</p>
             </a>`).join('')}
@@ -1007,7 +1007,7 @@
         <p>Project Zomboid has one of the most active modding communities in survival gaming. These guides cover the mods survivors most often reach for — and the compatibility traps to avoid.</p>
         <div class="cards">
           ${D.mods.map((m) => `
-            <a class="card" href="/mods/${esc(m.id)}">
+            <a class="card" href="/mods/${esc(m.id)}/">
               <h4>${esc(m.name)}</h4>
               <p>${esc(m.intro)}</p>
             </a>`).join('')}
@@ -1058,7 +1058,7 @@
         <p>Surviving alongside other people is a different game. These guides cover server configuration and the social rules that keep a community alive.</p>
         <div class="cards">
           ${D.multiplayer.map((mp) => `
-            <a class="card" href="/multiplayer/${esc(mp.id)}">
+            <a class="card" href="/multiplayer/${esc(mp.id)}/">
               <h4>${esc(mp.name)}</h4>
               <p>${esc(mp.intro)}</p>
             </a>`).join('')}
@@ -1241,6 +1241,11 @@
 
   const searchIndex = buildSearchIndex();
 
+  // Use directory URLs in live search and filter results as well as in static pages.
+  function pageHref(href) {
+    return href.replace(/^(\/[\w-]+(?:\/[\w-]+)*)(?=[?#]|$)/, '$1/');
+  }
+
   function runSearch(q) {
     if (!q) { searchResults.classList.remove('open'); return; }
     const ql = q.toLowerCase();
@@ -1248,7 +1253,7 @@
       .filter((it) => it.title.toLowerCase().includes(ql) || it.sub.toLowerCase().includes(ql))
       .slice(0, 12);
     searchResults.innerHTML = matches.length
-      ? matches.map((m) => `<a href="${esc(m.href)}">${esc(m.title)}<span class="cat">${esc(m.sub)}</span></a>`).join('')
+      ? matches.map((m) => `<a href="${esc(pageHref(m.href))}">${esc(m.title)}<span class="cat">${esc(m.sub)}</span></a>`).join('')
       : '<div class="empty">No survival records match.</div>';
     searchResults.classList.add('open');
   }

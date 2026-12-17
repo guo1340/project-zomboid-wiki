@@ -1445,6 +1445,12 @@ code {
   .page h1 {
     font-size: 25px;
   }
+  .page > table.data {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
   table.data {
     font-size: 13px;
   }

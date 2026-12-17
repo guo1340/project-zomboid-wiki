@@ -180,6 +180,11 @@ function jsonLdBlock(route) {
   return `<script type="application/ld+json" id="pzw-jsonld">${ld}</script>`;
 }
 
+// Directory pages are served at the trailing-slash URL. Leave files and fragments intact.
+function directPageLinks(html) {
+  return html.replace(/(<a\b[^>]*?\shref=["'])(\/[\w-]+(?:\/[\w-]+)*)(?=["'?#])/gi, '$1$2/');
+}
+
 function buildPage(template, route) {
   const rendered = renderRoute(route);
   let html = template.replace(/\s*<script defer src="\/js\/hub-news\.js"><\/script>/g, '');
@@ -217,7 +222,7 @@ function buildPage(template, route) {
     /<\/main>\s*<aside class="right" id="rightNav">[\s\S]*?<\/aside>\s*<\/div>/,
     "</main>\n      <aside class=\"right\" id=\"rightNav\">" + rendered.right + "</aside>\n    </div>",
   );
-  return html.replace(/[ \t]+$/gm, '');
+  return directPageLinks(html).replace(/[ \t]+$/gm, '');
 }
 
 function sitemapPriority(route) {
