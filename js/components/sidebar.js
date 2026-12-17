@@ -90,7 +90,7 @@
     const tip = tips[Array.from(route || '/').reduce((total, char) => total + char.charCodeAt(0), 1) % tips.length];
     const ad = typeof adSlot === 'function' ? adSlot('rectangle') : '';
     return `
-      <h3>Most Searched</h3>
+      <h3>Guide Shortcuts</h3>
       <ul>
         <li><a href="/traits">Best Beginner Traits</a></li>
         <li><a href="/guides/common-beginner-mistakes">Common Beginner Mistakes</a></li>

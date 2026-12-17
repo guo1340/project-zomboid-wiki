@@ -34,9 +34,9 @@
       "id": "electrical",
       "name": "Electrical",
       "overview": "Electrical helps with generator connections, repairing equipment and hotwiring cars. A generator can keep a freezer cold when the grid goes down.",
-      "whyItMatters": "A character with Electrical 3 in Build 42 can connect a generator without spending another day hunting for the magazine. You can also read How to Use Generators or start as an Electrician.",
-      "fastestXP": "Read the Electrical skill book for your level. With a screwdriver, dismantle spare watches and radios as you loot. Set aside a working radio for broadcasts and save electronic scrap for maintenance.",
-      "bestBooks": "Electrical skill books boost training. The magazine How to Use Generators teaches a particular interaction. Check the generator menu before making a special trip for either.",
+      "whyItMatters": "If you can already connect the generator, spend your next trip finding fuel and spare parts. If the connection recipe is missing, the Electrical 3 route in Build 42.12 and later gives you an alternative to searching for the magazine.",
+      "fastestXP": "Keep a working radio for broadcasts. With a screwdriver, check the dismantling recipe for a spare radio or camera. The Build 42.22 recipes award Electrical XP and produce Scrap Electronics. Keep some scrap for generator repairs and check the XP gain in your own save.",
+      "bestBooks": "Choose the Electrical volume for the level you are training. For example, volume I boosts XP toward levels 1 and 2. The magazine How to Use Generators teaches the connection recipe directly.",
       "commonMistakes": "If the freezer has stopped cooling, verify it is connected and listed in Generator Info. Check the machine’s condition as well as its fuel. A full tank cannot compensate for a breakdown.",
       "pairings": [
         "mechanics"
@@ -48,8 +48,33 @@
       },
       "sources": [
         "build4223",
+        {
+          "label": "The Indie Stone · Build 42.12.0 notes",
+          "url": "https://theindiestone.com/forums/topic/86939-build-42120-unstable-released/",
+          "note": "Introduction of automatic generator knowledge at Electrical 3."
+        },
         "generator",
-        "power42"
+        {
+          "label": "Zomboid Gang · Generator fuel display",
+          "url": "https://www.zomboidgang.com/help/power",
+          "note": "Percentage readings only. This server also describes modded generator behavior."
+        },
+        {
+          "label": "PZwiki · Skill books",
+          "url": "https://pzwiki.net/wiki/Skill_book",
+          "note": "Electrical volumes and the levels they cover."
+        },
+        {
+          "label": "ProjectZom · Dismantle Electronic Device",
+          "url": "https://projectzom.com/recipes/dismantle-electronic-device.html",
+          "note": "Radio recipe, screwdriver and scrap output in Build 42.22."
+        },
+        {
+          "label": "ProjectZom · Dismantle Simple Electronic Item",
+          "url": "https://projectzom.com/recipes/dismantle-simple-electronic-item.html",
+          "note": "Camera recipe, tool and Electrical XP in Build 42.22."
+        },
+        "pcgamerHotwire"
       ],
       "related": [
         {

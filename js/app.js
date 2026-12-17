@@ -354,7 +354,7 @@
 
       <div class="home-grid">
         <div class="page">
-          <h2>Most Searched Pages</h2>
+          <h2>Featured Guides</h2>
           <div class="breadcrumb">The pages survivors come back to.</div>
           <ul class="link-list">
             ${mostSearched.map((m) => `<li><a href="${m.href}">${esc(m.t)}</a></li>`).join('')}
@@ -644,24 +644,24 @@
   function generatorGuide() {
     return `<section id="generator" class="generator-guide" aria-labelledby="generator-heading">
       <h2 id="generator-heading">Generator fuel calculator</h2>
-      <p>Will your freezer stay powered until you get back? Open <strong>Generator Info</strong> in Project Zomboid. Record fuel twice with the same appliances running, without refuelling. Use the in-game clock and fuel percentage, not machine condition.</p>
+      <p>How long can you leave the freezer running? Open <strong>Generator Info</strong> in Project Zomboid. Note the fuel percentage and the in-game time. Leave the same appliances running, then take a second reading several hours later without refuelling. Keep the condition reading separate.</p>
       <form id="generator-form">
         <div class="fuel-grid">
           <label>Earlier fuel (%)<input type="number" name="startFuel" min="0" max="100" step="0.1" required value="90"></label>
           <label>Fuel now (%)<input type="number" name="currentFuel" min="0" max="100" step="0.1" required value="78"></label>
-          <label>In-game hours elapsed<input type="number" name="elapsed" min="0.1" step="0.1" required value="6"></label>
+          <label>In-game hours elapsed<input type="number" name="elapsed" min="0.1" max="1000000" step="0.1" required value="6"></label>
           <label>Reserve to keep (%)<input type="number" name="reserve" min="0" max="100" step="0.1" required value="10"></label>
         </div>
         <output aria-live="polite">Example readings give 34 in-game hours to reserve and 39 hours to empty.</output>
         <button class="btn" type="reset">Restore example</button>
       </form>
       <noscript>Enable JavaScript to recalculate the estimate or use the example below.</noscript>
-      <p>At 90% at 06:00 and 78% at noon, the generator has used 12 percentage points in six hours. Divide the fuel above your reserve (78 − 10) by the hourly drop (2). That gives 34 in-game hours. A 24-hour trip leaves about ten hours for delays.</p>
-      <p>The estimate assumes constant use. Rounded readings can make a short test misleading. Measure across several hours, then repeat after adding appliances or changing sandbox settings. Check condition separately before leaving.</p>
+      <p>Suppose fuel drops from 90% at 06:00 to 78% at noon. That works out to 12 ÷ 6 = 2 percentage points per in-game hour. With a 10% reserve, you have (78 − 10) ÷ 2 = <strong>34 hours</strong> before refuelling, or 78 ÷ 2 = 39 hours until empty. A 24-hour trip leaves about ten hours before you reach the reserve.</p>
+      <p>This estimate assumes steady use and a working generator. Times round down to tenths of an hour. Small changes in rounded fuel readings can skew the result. Measure again after changing appliances or sandbox settings, and check condition separately before leaving.</p>
       <h3>Connecting a generator in Build 42</h3>
       <ol>
-        <li>Check whether your survivor knows how to connect it. If the option is unavailable, read <em>How to Use Generators</em> or reach Electrical 3. Electricians already know the procedure.</li>
-        <li>Place the unit outdoors near the building. Never run it indoors. The in-game exhaust can injure your survivor even in a different room.</li>
+        <li>Check whether your survivor knows how to connect it. Electricians start with this knowledge. Reading <em>How to Use Generators</em> also teaches it. The skill route at Electrical 3 was added in Build 42.12.</li>
+        <li>Place the unit outdoors near the building. Running one indoors can hurt survivors in that building.</li>
         <li>Right-click the machine, connect it, add fuel with the engine off and start it. Open Generator Info and confirm your stocked freezer is on the list.</li>
       </ol>
       <h3>Which freezer should stay on?</h3>
@@ -673,25 +673,35 @@
     const form = document.getElementById('generator-form');
     if (!form) return;
     const result = form.querySelector('output');
-    const hours = value => value > 0 && value < 0.1 ? 'under 0.1' : String(Math.floor(value * 10 + 1e-8) / 10);
     function calculate() {
       if (!form.checkValidity()) {
-        result.textContent = 'Enter fuel and reserve from 0 to 100 and at least 0.1 elapsed hours. Use up to one decimal place.';
+        result.textContent = 'Enter 0 to 100% for fuel and reserve, and 0.1 to 1,000,000 in-game hours. Use up to one decimal place.';
         return;
       }
       const { startFuel, currentFuel, elapsed, reserve } = form.elements;
-      const remaining = currentFuel.valueAsNumber;
-      const target = reserve.valueAsNumber;
-      const rate = (startFuel.valueAsNumber - remaining) / elapsed.valueAsNumber;
-      if (rate <= 0) {
+      // Integer tenths keep threshold decisions exact. The largest product is 10^10.
+      const tenths = field => Math.round(field.valueAsNumber * 10);
+      const remaining = tenths(currentFuel);
+      const target = tenths(reserve);
+      const drop = tenths(startFuel) - remaining;
+      const elapsedTenths = tenths(elapsed);
+      if (remaining === 0) {
+        result.textContent = 'The fuel reading is 0%. Refuel now. Estimated time to empty is 0 in-game hours.';
+        return;
+      }
+      if (drop <= 0) {
         result.textContent = 'The second reading must be lower. Wait for a visible drop or measure again after refuelling.';
         return;
       }
-      const timeLeft = hours(remaining / rate);
+      function duration(fuel) {
+        const ticks = Math.floor(fuel * elapsedTenths / drop);
+        if (!ticks) return 'under 0.1 in-game hours';
+        return `${ticks / 10} in-game hour${ticks === 10 ? '' : 's'}`;
+      }
       const refill = remaining <= target
         ? 'Refuel now. You have reached your reserve.'
-        : `About ${hours((remaining - target) / rate)} in-game hours to reserve.`;
-      result.textContent = `${refill} Estimated time to empty is ${timeLeft} in-game hours.`;
+        : `Estimated time to reserve is ${duration(remaining - target)}.`;
+      result.textContent = `${refill} Estimated time to empty is ${duration(remaining)}.`;
     }
     form.addEventListener('input', calculate);
     form.addEventListener('reset', () => setTimeout(calculate, 0));
@@ -711,7 +721,7 @@
         ${id === 'electrical' ? generatorGuide() : ''}
         <h3>Overview</h3><p>${esc(s.overview)}</p>
         <h3>Why It Matters</h3><p>${esc(s.whyItMatters)}</p>
-        <h3>Fastest XP Methods</h3><p>${esc(s.fastestXP)}</p>
+        <h3>${id === 'electrical' ? 'Training while looting' : 'Fastest XP Methods'}</h3><p>${esc(s.fastestXP)}</p>
         <h3>Best Books</h3><p>${esc(s.bestBooks)}</p>
         ${s.vhsPriority ? `<h3>VHS Priority</h3><p>${esc(s.vhsPriority)}</p>` : ''}
         <h3>Common Mistakes</h3>
