@@ -63,12 +63,12 @@
     },
     {
       "title": "Weak Stomach",
-      "sub": "Trait",
+      "sub": "Trait · Food illness and Iron Gut",
       "href": "/traits/weak-stomach"
     },
     {
       "title": "Lucky",
-      "sub": "Trait",
+      "sub": "Trait · Removed in Build 42 · Unlucky and foraging",
       "href": "/traits/lucky"
     },
     {
@@ -113,7 +113,7 @@
     },
     {
       "title": "High Thirst",
-      "sub": "Trait",
+      "sub": "Trait · Autodrink and Low Thirst",
       "href": "/traits/high-thirst"
     },
     {

@@ -145,13 +145,19 @@ function escText(s) {
 function traitGuide(route, main) {
   const guides = D.traits.filter((t) => t.sections);
   if (route === "/traits") {
-    const names = guides.map((t) => escText(t.name)).join(", ");
+    const names = guides.filter((t) => t.polarity !== "removed").map((t) => escText(t.name)).join(", ");
+    const removed = guides.filter((t) => t.polarity === "removed").map((t) => escText(t.name)).join(", ");
     return main.replace(/<p>Traits are [^<]*<\/p>/,
       '<p><strong>Build 42.23 guides</strong> · ' + names + '</p>' +
-      '<p>Positive traits spend points and negative traits give points back. Difficulty and recommendations are our estimates. Other rows are older guides. Check their prices and availability on your character screen.</p>');
+      (removed ? '<p><strong>Removed traits</strong> · ' + removed + '. A dash in the Points column means the trait is unavailable.<span class="trait-filter-hint"> Choose All to include removed traits.</span></p>' : '') +
+      '<p>Positive traits cost points and negative traits give points back. Difficulty and recommendations are our estimates. Other rows are older guides. Check their prices and availability on your character screen.</p>');
   }
   const trait = guides.find((t) => route === "/traits/" + t.id);
   if (!trait) return main;
+  if (trait.polarity === "removed") {
+    main = main.replaceAll('class="tag bad"', 'class="tag removed"')
+      .replace('class="infobox-head neg"', 'class="infobox-head removed"');
+  }
   const sections = trait.sections.map((s) =>
     "<h3>" + escText(s.h) + "</h3>" +
     s.paragraphs.map((p) => "<p>" + escText(p) + "</p>").join("")

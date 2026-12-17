@@ -972,6 +972,63 @@ table.data .row-link:hover {
   color: var(--highlight);
 }
 
+@media (scripting: none) {
+  #traitsTb,
+  .trait-filter-hint {
+    display: none;
+  }
+}
+
+/* The interactive list reuses the negative badge style for nonpositive rows. */
+#traitsBody tr:has(a[href="/traits/lucky/"]) .tag {
+  color: var(--muted);
+  background: var(--bg-3);
+  border-color: var(--border-light);
+}
+
+/* Keep the trait status, price and advice together on narrow screens. */
+@media (max-width: 900px) {
+  #traitsTb + table.data {
+    display: block;
+  }
+  #traitsTb + table.data thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  #traitsBody {
+    display: block;
+  }
+  #traitsBody tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: baseline;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  #traitsBody tr td {
+    padding: 4px 0;
+    border: 0;
+    text-align: left;
+  }
+  #traitsBody td:nth-child(even) {
+    text-align: right;
+  }
+  #traitsBody td:nth-child(3)::before {
+    content: "Points ";
+    color: var(--muted);
+  }
+  #traitsBody td:nth-child(4)::before {
+    content: "Difficulty ";
+    color: var(--muted);
+  }
+  #traitsBody td:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
 .empty-result {
   text-align: center;
   padding: 40px 20px;

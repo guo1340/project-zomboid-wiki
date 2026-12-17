@@ -31,7 +31,7 @@
 
   const LIST_DESC = {
     guides: 'Practical Project Zomboid survival guides — first day, infection, first week, winter, helicopter events and long-term strategy.',
-    traits: 'Compare Smoker, Athletic and Strong for Project Zomboid 42.23. For older guides in the list, check prices against your character screen.',
+    traits: 'Compare Smoker, Athletic, Strong, Weak Stomach and High Thirst in Project Zomboid 42.23. Find out why Lucky is missing from character creation.',
     occupations: 'Project Zomboid occupations compared — bonuses, beginner-friendliness and the best build for each playstyle.',
     skills: 'Project Zomboid skill guides — what each skill governs, the fastest XP methods, the best books and common mistakes.',
     weapons: 'Project Zomboid weapon guides — durability, damage, noise, endurance and the best and worst situations for each.',

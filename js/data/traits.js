@@ -282,40 +282,199 @@
       "id": "weak-stomach",
       "name": "Weak Stomach",
       "polarity": "negative",
-      "cost": "+3",
-      "difficulty": "Easy",
-      "tone": "Weak Stomach sounds terrifying until you realise most experienced players avoid dangerous food entirely anyway.",
-      "whyPlayersTake": "It increases the chance of getting sick from questionable food — but if your food discipline is good, that chance rarely gets a chance to fire.",
-      "earlyImpact": "Low, provided you do not eat rotten or borderline food. Early on you usually have fresh loot, so the downside almost never triggers.",
-      "midImpact": "Manageable. Once you cook properly and keep an eye on freshness, the trait is mostly theoretical. Good cooking practice neutralises it.",
-      "lateImpact": "Effectively free on a disciplined run. A survivor who never gambles on sketchy food never pays the Weak Stomach tax.",
-      "hidden": "The trait punishes a behaviour good players already avoid. You are essentially being paid 3 points to keep a habit you should keep regardless.",
-      "worthIt": "Yes for experienced players. Risky for brand-new players who have not built food discipline yet.",
-      "occupationPairings": [
-        "unemployed",
-        "carpenter",
-        "engineer"
+      "cost": "+2",
+      "difficulty": "Moderate",
+      "worthIt": "Keep a backup meal",
+      "tone": "Weak Stomach gives 2 points in Build 42.23 and raises the chance of food illness. Skip it on a run where you expect to eat whatever you find. Take it if you can afford to leave a meal behind.",
+      "sidebarTip": "Check the can opener before you count a sealed tin as your backup meal.",
+      "summaryRows": [
+        [
+          "Excludes",
+          "Iron Gut"
+        ],
+        [
+          "Watch",
+          "Food condition and water quality"
+        ]
       ],
-      "communityVerdict": "Considered near-free points by veterans; the consensus caveat is that beginners should learn food management first."
+      "sections": [
+        {
+          "h": "Pack a meal you can still use after a delay",
+          "paragraphs": [
+            "The power is out and you find three things in the kitchen. Leave the rotten meal. Hover over the raw meat to check for an illness warning. If it is still good and you have a heat source, cook it until it reads Cooked. Burnt food can make your survivor sick too.",
+            "A sealed can keeps until you open it. Many cans need an opener, so pack one or bring something ready to eat, such as beef jerky. Save that backup for the trip when your first choice spoils."
+          ]
+        },
+        {
+          "h": "What if Queasy appears after eating?",
+          "paragraphs": [
+            "Queasy is the first stage of the Sick icon. Check what you drank as well as what you ate. Tainted water can cause sickness even if every meal was fine.",
+            "Time near rotting corpses and a zombie infection can trigger the same icon. If you were hurt recently, review the wound separately before blaming dinner."
+          ]
+        },
+        {
+          "h": "What happens if you switch to Iron Gut?",
+          "paragraphs": [
+            "Older builds may show a 3-point refund. The 42.16.0 test update reduced the bonus. On stable 42.23, Weak Stomach gives 2 points and blocks Iron Gut.",
+            "Suppose you finish at zero with Weak Stomach. Removing it puts you 2 points short. Buying Iron Gut for its lower chance of food illness costs 2 more, leaving a 4-point deficit. If you can only free up 2 points, leave both traits off."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "label": "Check the wound and the Sick icon",
+          "href": "/guides/how-infection-works/"
+        },
+        {
+          "label": "Plan meals after a power cut",
+          "href": "/guides/first-week/"
+        },
+        {
+          "label": "Keep drinking water on hand",
+          "href": "/traits/high-thirst/"
+        },
+        {
+          "label": "Report a correction",
+          "href": "/contact/"
+        }
+      ],
+      "buildStatus": "Build 42.23 stable · PC single-player",
+      "lastUpdated": "2026-12-18",
+      "sources": [
+        {
+          "label": "PinDrop · Build 42.23 character files",
+          "note": "Refund, Iron Gut price, food illness effects and the conflict between the two traits.",
+          "url": "https://pindrop.gg/project-zomboid/traits"
+        },
+        {
+          "label": "The Indie Stone · 42.16.0 Unstable",
+          "note": "The balance changes reduced the Weak Stomach bonus.",
+          "url": "https://theindiestone.com/forums/topic/93251-42160-unstable-released/"
+        },
+        {
+          "label": "Yosharian · Older character plans",
+          "note": "The Build 41 examples use the old 3-point refund.",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2691971477"
+        },
+        {
+          "label": "PZwiki · Food",
+          "note": "Spoilage, canned food and the risk of leaving food in the oven too long.",
+          "url": "https://pzwiki.net/wiki/Food"
+        },
+        {
+          "label": "PinDrop · Causes of sickness",
+          "note": "Raw and spoiled food, tainted water, corpse exposure and infection.",
+          "url": "https://pindrop.gg/project-zomboid/injuries"
+        },
+        {
+          "label": "PinDrop · Status icons",
+          "note": "Queasy is the first level of Sick and can have several causes.",
+          "url": "https://pindrop.gg/project-zomboid/moodles"
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "note": "Stable release on 14 December 2026.",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/"
+        }
+      ],
+      "seo": {
+        "title": "Weak Stomach in Project Zomboid 42.23 | Food illness",
+        "description": "Weak Stomach gives 2 points and rules out Iron Gut. Learn which foods to pass up, what to pack instead and why Queasy alone can’t tell you the cause."
+      }
     },
     {
       "id": "lucky",
       "name": "Lucky",
-      "polarity": "positive",
-      "cost": "-4",
-      "difficulty": "Easy",
-      "tone": "Lucky is a small, quiet trait that improves the texture of every loot run you ever do.",
-      "whyPlayersTake": "It nudges loot tables and foraging in your favour. No single pickup feels different, but the cumulative effect over hundreds of containers is genuine.",
-      "earlyImpact": "Subtle. You will not notice it on any one house, but a slightly better stream of useful loot helps the fragile early game.",
-      "midImpact": "Pairs well with foraging and scavenging playstyles where you open a large number of loot sources and small probability shifts add up.",
-      "lateImpact": "Marginal but never negative. It is points spent on consistency rather than power.",
-      "hidden": "Because the effect is statistical and invisible, players routinely under- or over-rate it. Treat it as a cheap consistency tax, not a power pick.",
-      "worthIt": "Situational. Fine as a points filler; never a priority over survivability traits.",
-      "occupationPairings": [
-        "burglar",
-        "unemployed"
+      "polarity": "removed",
+      "cost": "—",
+      "difficulty": "—",
+      "worthIt": "Removed in Build 42",
+      "tone": "You can’t pick Lucky in unmodded Project Zomboid 42.23. Unlucky is gone too. If an old character plan uses either one, leave it off the sheet and check the other prices before spending anything.",
+      "sidebarTip": "If your old plan used both Lucky and High Thirst, check the refund before spending those four points again.",
+      "summaryRows": [
+        [
+          "Build 42.23",
+          "Unavailable"
+        ],
+        [
+          "Build 41",
+          "Cost 4 in single-player"
+        ]
       ],
-      "communityVerdict": "Generally seen as a low-impact but harmless filler trait — pleasant, not transformative."
+      "sections": [
+        {
+          "h": "Why older guides show Lucky",
+          "paragraphs": [
+            "In Build 41 single-player, Lucky cost 4 points and could improve your chances of finding loot. The 41.66 patch notes already excluded Lucky and Unlucky from multiplayer. Switching to single-player today won’t bring them back."
+          ]
+        },
+        {
+          "h": "Why your balance may stay the same",
+          "paragraphs": [
+            "Take just two lines from an old Build 41 plan. High Thirst gave 6 points and Lucky spent 4, leaving a net gain of 2. In 42.23, High Thirst gives 2 by itself. You lose the old bonus from Lucky and have exactly the same two points to spend.",
+            "If you used Unlucky to fund the build instead, remove its refund as well. Start with the occupation shown on your current character screen and add each available trait again."
+          ]
+        },
+        {
+          "h": "What to buy if you still have four points",
+          "paragraphs": [
+            "With Custom Occupation, consider what you want on the next trip. Organized costs 4 and makes room in containers. Herbalist costs 4 and starts you with +1 Foraging and the ability to find medicinal herbs. Neither choice restores Lucky’s old loot effect.",
+            "If you also want Trapping, Hiker gives +1 Foraging and +1 Trapping for 5 points. A four-point budget leaves you one short."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "label": "Recheck the High Thirst refund",
+          "href": "/traits/high-thirst/"
+        },
+        {
+          "label": "Compare container space and carrying capacity",
+          "href": "/traits/strong/"
+        },
+        {
+          "label": "Report a correction",
+          "href": "/contact/"
+        }
+      ],
+      "buildStatus": "Build 42.23 stable · PC single-player",
+      "lastUpdated": "2026-12-18",
+      "sources": [
+        {
+          "label": "PinDrop · Build 42.23 changes",
+          "note": "Lucky and Unlucky are absent from the character scripts. High Thirst now gives 2 points.",
+          "url": "https://pindrop.gg/project-zomboid/guides/best-traits"
+        },
+        {
+          "label": "PinDrop · Character creation",
+          "note": "Current prices and starting benefits for Organized, Herbalist and Hiker.",
+          "url": "https://pindrop.gg/project-zomboid/traits"
+        },
+        {
+          "label": "PZwiki · Lucky",
+          "note": "Historical cost and loot effect. The page marks Lucky as removed.",
+          "url": "https://pzwiki.net/wiki/Lucky"
+        },
+        {
+          "label": "The Indie Stone · Build 41.66",
+          "note": "Multiplayer change for Lucky and Unlucky.",
+          "url": "https://theindiestone.com/forums/topic/49523-4166-released/"
+        },
+        {
+          "label": "Yosharian · Build 41 examples",
+          "note": "The B41 section shows High Thirst at +6 and Unlucky at +4.",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2691971477"
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "note": "Stable release on 14 December 2026.",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/"
+        }
+      ],
+      "seo": {
+        "title": "Where did Lucky go in Project Zomboid Build 42?",
+        "description": "Lucky is missing from the unmodded 42.23 trait list. Rebuild a Build 41 character and compare four-point options for carrying loot or foraging."
+      }
     },
     {
       "id": "brave",
@@ -476,20 +635,116 @@
       "id": "high-thirst",
       "name": "High Thirst",
       "polarity": "negative",
-      "cost": "+6",
+      "cost": "+2",
       "difficulty": "Moderate",
-      "tone": "High Thirst is generous points for a problem that water solves — until water stops being free.",
-      "whyPlayersTake": "It grants 6 points for needing to drink more often. Water is everywhere early, so the cost feels imaginary at first.",
-      "earlyImpact": "Almost zero. Taps run, bottles are everywhere, and drinking is trivial.",
-      "midImpact": "Rises after the water shutoff. You now manage a faster-draining thirst bar against rain collectors and stored water.",
-      "lateImpact": "Fully manageable with rain collectors and a riverside base — the infrastructure makes the trait a non-issue.",
-      "hidden": "The trait is really a test of whether you prepared for the water shutoff. Prepared survivors barely notice it; unprepared ones get a harsh reminder.",
-      "worthIt": "Yes if you commit to a proper water setup; otherwise it can bite mid-game.",
-      "occupationPairings": [
-        "carpenter",
-        "engineer"
+      "worthIt": "Plan the return trip",
+      "tone": "High Thirst gives 2 points in Build 42.23. Your survivor needs more water and can’t take Low Thirst. Choose it if you can carry enough clean water to get home even when a planned refill falls through.",
+      "sidebarTip": "Keep plain water in your main inventory. Check the contents of a refilled bottle before relying on Autodrink.",
+      "summaryRows": [
+        [
+          "Excludes",
+          "Low Thirst"
+        ],
+        [
+          "Autodrink",
+          "Plain water in main inventory"
+        ]
       ],
-      "communityVerdict": "Seen as good value for players who build rain collectors early, and a nuisance for those who do not."
+      "sections": [
+        {
+          "h": "Why am I thirsty with a full bottle?",
+          "paragraphs": [
+            "Check that Autodrink is on. Move a full water bottle out of your backpack into your main inventory. Look at the contents, too. The 42.19.0 test update restricted Autodrink to 100% water. Try a separate bottle of plain drinking water if you have been mixing liquids.",
+            "Watch for the Slightly Thirsty warning and check whether the water level changes. If the warning persists, stop somewhere safe to drink and inspect the bottle before going farther."
+          ]
+        },
+        {
+          "h": "Set a turnaround point",
+          "paragraphs": [
+            "Suppose you leave with 2 litres and want 0.5 litres in reserve. That leaves 1.5 litres for the route. Allow equal amounts each way and your outward limit is 0.75 litres. Turn back with 1.25 litres left.",
+            "If you reach the first house with only 1 litre, you have already used 0.25 litres more than your outward limit. Find a safe refill or shorten the route. These are example readings. Use what your own survivor drinks to plan the next trip."
+          ]
+        },
+        {
+          "h": "Where to refill after shutoff",
+          "paragraphs": [
+            "The Water Shutoff setting affects when the supply ends. A sink can still hold some water after that, but it runs out. Mark the empty ones on your route.",
+            "Treat collected rain and river water as tainted. Boil it in a pot over a campfire before filling your drinking bottle. Keep untreated water separate from your return reserve."
+          ]
+        },
+        {
+          "h": "Why the old point totals disagree",
+          "paragraphs": [
+            "Build 41 examples can show 6 points for High Thirst. Early Build 42 plans may show 1. The 42.17.0 test patch raised it from 1 to 2. If you budgeted around the old 6, your 42.23 character needs another 4 points from somewhere else."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "label": "Prepare for a water shutoff",
+          "href": "/guides/first-week/"
+        },
+        {
+          "label": "Separate drinking water from garden water",
+          "href": "/guides/long-term-survival/"
+        },
+        {
+          "label": "Check other causes of sickness",
+          "href": "/traits/weak-stomach/"
+        },
+        {
+          "label": "Report a correction",
+          "href": "/contact/"
+        }
+      ],
+      "buildStatus": "Build 42.23 stable · PC single-player",
+      "lastUpdated": "2026-12-18",
+      "sources": [
+        {
+          "label": "PinDrop · Build 42.23 character files",
+          "note": "High Thirst refund, increased water needs and the Low Thirst conflict.",
+          "url": "https://pindrop.gg/project-zomboid/traits"
+        },
+        {
+          "label": "PinDrop · Thirst warnings",
+          "note": "Slightly Thirsty is the first warning.",
+          "url": "https://pindrop.gg/project-zomboid/moodles"
+        },
+        {
+          "label": "The Indie Stone · 42.19.0 Unstable",
+          "note": "Autodrink change for mixed fluids.",
+          "url": "https://theindiestone.com/forums/topic/95733-build-42190-unstable-released/"
+        },
+        {
+          "label": "PZwiki · Survival Guide",
+          "note": "Bottle placement, water sources and boiling in a pot.",
+          "url": "https://pzwiki.net/wiki/Survival_Guide"
+        },
+        {
+          "label": "PZwiki · Custom Sandbox",
+          "note": "Water Shutoff settings and remaining water in sinks.",
+          "url": "https://pzwiki.net/wiki/Custom_Sandbox"
+        },
+        {
+          "label": "The Indie Stone · 42.17.0 Unstable",
+          "note": "The refund changed from 1 point to 2.",
+          "url": "https://theindiestone.com/forums/topic/94253-build-42170-unstable-released/"
+        },
+        {
+          "label": "Yosharian · Old build examples",
+          "note": "The B41 section shows +6 and the early B42 examples show +1.",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2691971477"
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "note": "Stable release on 14 December 2026.",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/"
+        }
+      ],
+      "seo": {
+        "title": "High Thirst in Project Zomboid 42.23 | Water and points",
+        "description": "High Thirst gives 2 points. Check why your survivor is still thirsty with a full bottle, plan a return reserve and find water after shutoff."
+      }
     },
     {
       "id": "hearty-appetite",
