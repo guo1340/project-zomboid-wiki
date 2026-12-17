@@ -75,31 +75,88 @@
     {
       "id": "how-infection-works",
       "category": "beginner",
-      "title": "How Infection Actually Works",
-      "tagline": "The game lies to you constantly. A nervous wreck moodle does not mean you are dead. A bite usually does.",
-      "summary": "Scratches, lacerations and bites carry very different risk. Learn to read real symptoms from fake ones.",
+      "title": "How Knox Infection Works",
+      "tagline": "A scratch from broken glass and a scratch from a zombie can look alike in the Health panel. Only the zombie scratch can transmit Knox. Start with what caused the injury.",
+      "summary": "Compare bites, scratches and lacerations. Find out what the Infected label means and what a bandage can change.",
+      "heroImage": "/assets/images/guides/how-infection-works.jpg",
+      "heroAlt": "An armed survivor outside the Louisville Police Department at night with zombies nearby.",
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Stable 42.23 · Unmodded single-player",
+      "seo": {
+        "title": "Project Zomboid Infection Chances and Wound Care | Build 42.23",
+        "description": "Check Knox infection odds for a scratch, laceration or bite, see what Infected and Queasy mean, and decide how to treat your survivor in Project Zomboid."
+      },
       "sections": [
         {
-          "h": "Scratch vs Laceration vs Bite",
-          "body": "<p>Not all zombie wounds are equal, and conflating them gets survivors killed — emotionally if not literally. A <strong>bite</strong> is, under default settings, a death sentence: effectively a 100% transmission chance. A <strong>laceration</strong> carries a moderate chance. A <strong>scratch</strong> carries a low chance. The wound is rolled the moment you take it; nothing you do afterward changes the result.</p>\n          <p>This is why bite-only infection is a kinder sandbox setting for new players — it removes the runs that end to a single unlucky scratch you never had a chance to prevent.</p>"
+          "h": "Stop the bleeding first",
+          "body": "<p>Get clear of the fight and open Health. Cover a bleeding scratch with a clean bandage or a ripped sheet. Keep a clean replacement ready for when the dressing turns dirty. Make a note of any zombie wounds before covering them.</p><p>If a wound shows <strong>Infected</strong>, that label refers to an ordinary wound infection. Disinfectant or antibiotics can help with that. The Health panel has no label that confirms or rules out Knox.</p>"
         },
         {
-          "h": "Fake Symptoms vs Real Infection",
-          "body": "<p>The game floods you with moodles that <em>look</em> like infection but are not. Panic, nausea, anxiety and a \"nervous wreck\" status can all come from stress, a foul mood, bad food, or simply seeing too many zombies. Beginners feel one queasy moodle, assume they are turning, and throw the run away.</p>\n          <p>Real Knox infection follows a timeline. If you were never bitten or wounded, those moodles are stress and exhaustion — manageable, not terminal.</p>"
+          "h": "Check the wound against your transmission setting",
+          "body": "<p>On Apocalypse with <strong>Blood and Saliva</strong>, a single scratch from a zombie carries a <strong>7%</strong> chance of Knox infection. A zombie laceration carries <strong>25%</strong>. A zombie bite transmits it <strong>100%</strong> of the time. The game decides when the injury happens. Dressing it later cannot change the result.</p><p>If you remember a swipe but missed the wound type, check the injury before assuming the worst. A laceration raises the chance by 18 percentage points over a scratch. Neither injury alone makes infection certain.</p>"
         },
         {
-          "h": "Moodles Explained",
-          "body": "<p>Moodles are status icons in the top-right. The ones that matter for infection are the sickness moodle progressing through queasy, nauseous and then sick. But the same icons appear from food poisoning and from being near corpses too long. Context is everything: a clean survivor who ate questionable food is sick, not infected.</p>"
+          "h": "What if you feel Queasy?",
+          "body": "<p>Queasy is the first stage of the Sick moodle. Food sickness and time near corpses can also trigger it. Think through what you ate and where you rested before blaming the last scratch.</p><p>Suppose your only injury came from a broken window and now it says Infected. Treat that wound and check other causes of sickness. If a zombie also scratched you earlier, that separate exposure still matters, even if the scratch looks clean.</p>"
         },
         {
-          "h": "How Long Infection Takes",
-          "body": "<p>Knox infection is not instant. After an infecting wound there is a delay — often a couple of days — before symptoms appear, then a further decline before death. That window is enough time to get home, secure your base, write down your stash locations, and set up your next character so the bloodline of progress continues.</p>"
-        },
-        {
-          "h": "Can You Survive It?",
-          "body": "<p>Under default rules: no. Once the Knox infection is rolled in, it does not break. Antibiotics, rest and good food slow generic illness, not the zombie virus. Some players run sandbox settings that make infection survivable or disable it — that is a legitimate choice, not cheating. But on default settings, an infected character's job changes from \"survive\" to \"set up the next one.\"</p>"
+          "h": "What changes after a bite?",
+          "body": "<p>On Apocalypse the default Infection Mortality setting is 2–3 in-game days. There is no cure for Knox under these rules. If you want to leave supplies for a future survivor, put your keys and useful tools somewhere you can find again while you still have time.</p><p>In Custom Sandbox, check both settings. <strong>Saliva Only</strong> limits transmission to bites. <strong>None</strong> disables wound transmission. Setting Infection Mortality to <strong>Never</strong> changes the lethal outcome separately.</p>"
         }
-      ]
+      ],
+      "fieldNote": "After a fight, record the cause and type of each wound. A later Infected label cannot tell you whether a zombie caused the original injury.",
+      "sidebarTip": "A clean dressing helps the wound. It cannot reverse Knox transmission.",
+      "related": [
+        {
+          "href": "/guides/first-day-survival/",
+          "label": "Choose a shelter with a second exit"
+        },
+        {
+          "href": "/guides/common-beginner-mistakes/",
+          "label": "Check your load before leaving"
+        },
+        {
+          "href": "/guides/helicopter-event/",
+          "label": "Check the helicopter warning"
+        },
+        {
+          "href": "/contact/",
+          "label": "Report a correction"
+        }
+      ],
+      "sources": [
+        {
+          "label": "PinDrop · Injuries",
+          "url": "https://pindrop.gg/project-zomboid/injuries",
+          "note": "Build 42 server data on transmission, the wound roll and treatment."
+        },
+        {
+          "label": "PinDrop · Moodles",
+          "url": "https://pindrop.gg/project-zomboid/moodles",
+          "note": "How the Sick icon combines several causes."
+        },
+        {
+          "label": "PinDrop · 42.23 sandbox data",
+          "url": "https://pindrop.gg/project-zomboid/sandbox-settings",
+          "note": "Game presets and settings from the dedicated server files."
+        },
+        {
+          "label": "PZwiki · Health",
+          "url": "https://pzwiki.net/wiki/Health",
+          "note": "Build 42.15.3 reference for bandages and ordinary infection."
+        },
+        {
+          "label": "PZwiki · Knox Infection",
+          "url": "https://pzwiki.net/wiki/Knox_Infection",
+          "note": "Build 42.13.1 cross-check for transmission risks."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "Stable build announcement."
+        }
+      ],
+      "modNote": "Odds apply to individual zombie wounds on the stated settings. Check your sandbox options and any mods that alter transmission or add cures."
     },
     {
       "id": "first-week",
@@ -324,66 +381,184 @@
     {
       "id": "long-term-survival",
       "category": "advanced",
-      "title": "Long-Term Survival Strategy",
-      "tagline": "Most runs do not end because of zombies. They end because players stop respecting routine.",
-      "summary": "Months-long survival is about boredom, renewable resources and discipline — not combat.",
+      "title": "Long-Term Survival After the Shutoffs",
+      "tagline": "The first seeds you plant will not cover dinner tomorrow. Count the meals you can still use if the fridge loses power tonight, then compare that supply with the time left to harvest.",
+      "summary": "Plan water after shutoff and use a radish crop to work out how many more days of food to gather.",
+      "heroImage": "/assets/images/guides/long-term-survival.jpg",
+      "heroAlt": "Crop rows beside a house and white fence with zombies nearby.",
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Stable 42.23 · Unmodded single-player",
+      "seo": {
+        "title": "Project Zomboid Long-Term Survival and Food Planning | Build 42.23",
+        "description": "Plan drinking water after shutoff, count food you can use without power and work out how much to gather before your first radish harvest in Project Zomboid."
+      },
       "sections": [
         {
-          "h": "Boredom Management",
-          "body": "<p>Once your base is secure, the threat shifts from zombies to your own psychology — both the character's and yours. Unhappiness and boredom moodles tank your mood, which tanks everything else. Keep books, a radio, hobbies and variety in your routine. A bored survivor makes reckless decisions just to feel something.</p>"
+          "h": "Separate drinking water from garden water",
+          "body": "<p>Water and electricity can fail independently. Fill drinking containers while the taps work. After shutoff, the water left in sinks is a limited reserve. Find a well or arrange to collect rain before you use it up.</p><p>Keep water for crops separate from the supply for your survivor. In the game, boil tainted rainwater in a pot over a heat source such as a campfire. Check that the Tainted label has cleared before drinking.</p>"
         },
         {
-          "h": "Food Sustainability",
-          "body": "<p>Looted food runs out. A run that intends to last must transition to renewable food: farming, fishing, trapping, foraging and — in Build 42 — animal husbandry. The day you stop depending on cans is the day the run becomes genuinely stable.</p>"
+          "h": "Count the food you can actually use",
+          "body": "<p>Refrigeration slows spoilage. Use perishables first and set aside unopened cans, which keep until opened. Check which cans need an opener and store one with them. Leave anything you cannot open out of the count.</p><p>Use your recent meals to estimate how many days your usable stock will last. Count chilled food only if you can eat it before it spoils. If you depend on backup power, <a href=\"/skills/electrical/#generator\">estimate generator runtime</a> with the appliances you intend to leave on.</p>"
         },
         {
-          "h": "Renewable Resources",
-          "body": "<p>Water from rain collectors, food from the farm, planks from a sustainable cutting routine, and a base layout that does not need constant repair. Build systems, not stockpiles. A stockpile is a countdown timer; a system is a survivor.</p>"
+          "h": "Work backward from the first harvest",
+          "body": "<p>Radishes take about <strong>30 in-game days</strong> to reach harvest at the default Apocalypse farming speed under good conditions. Sowing month and water matter. Check the crop’s Info window for growth and water level. Waiting for seed takes longer.</p><p>Suppose you sow today, have 22 days of food and want 3 days in reserve at harvest. Your target is 30 + 3 = 33 days. Subtract the 22 you already have and you need <strong>11 more days of food</strong>. A four-day delay raises that gap to 15 days if nothing else changes.</p>"
         },
         {
-          "h": "Ammo Conservation",
-          "body": "<p>Firearms are finite. Treat every round as irreplaceable. Late-game survival runs almost entirely on melee, with guns reserved for emergencies — a horde at the base, a helicopter event gone wrong, a rescue. Burning ammo on routine clearing is borrowing against a debt you cannot repay.</p>"
-        },
-        {
-          "h": "Base Migration",
-          "body": "<p>Sometimes the smart move is to abandon a base. Loot in the surrounding area gets exhausted, a horde event reshapes the neighbourhood, or you simply outgrow the original spot. Plan migrations deliberately — scout the destination, move in stages, and never burn the old base until the new one is genuinely livable.</p>"
+          "h": "Close the gap before the pantry runs low",
+          "body": "<p>If you have a fishing rod and bait, try a nearby stretch of water. Aim at ripples and count only the fish you actually bring home and can use. If the trip yields nothing, keep the full shortfall on your next supply list.</p><p>Recount after each trip and whenever the crop falls behind. At harvest, check what you actually picked and plan the next meals. A harvest date alone tells you nothing about how long the produce will feed you.</p>"
         }
-      ]
+      ],
+      "fieldNote": "Write down three numbers after each supply trip. How many days until harvest, how many days of reserve you want and how many days of usable food you have. Gather any shortfall first.",
+      "sidebarTip": "Use your own meal history to estimate days of food. The example assumes one survivor with a steady routine.",
+      "related": [
+        {
+          "href": "/guides/first-week/",
+          "label": "Prepare for shutoffs"
+        },
+        {
+          "href": "/skills/electrical/#generator",
+          "label": "Check generator runtime"
+        },
+        {
+          "href": "/guides/common-beginner-mistakes/",
+          "label": "Check your load before leaving"
+        },
+        {
+          "href": "/contact/",
+          "label": "Report a correction"
+        }
+      ],
+      "sources": [
+        {
+          "label": "PinDrop · Farming",
+          "url": "https://pindrop.gg/project-zomboid/farming",
+          "note": "Build 42.23 radish timing, sowing months and seed stage."
+        },
+        {
+          "label": "PinDrop · 42.23 sandbox data",
+          "url": "https://pindrop.gg/project-zomboid/sandbox-settings",
+          "note": "Game presets and settings from the dedicated server files."
+        },
+        {
+          "label": "PZwiki · Agriculture",
+          "url": "https://pzwiki.net/wiki/Agriculture",
+          "note": "Build 42.18.0 crop inspection and watering notes."
+        },
+        {
+          "label": "PZwiki · Food",
+          "url": "https://pzwiki.net/wiki/Food",
+          "note": "Build 42.20.0 reference for refrigeration and canned food."
+        },
+        {
+          "label": "PZwiki · Custom Sandbox",
+          "url": "https://pzwiki.net/wiki/Custom_Sandbox",
+          "note": "Build 42.22.2 utility settings and residual water."
+        },
+        {
+          "label": "PZwiki · Survival Guide",
+          "url": "https://pzwiki.net/wiki/Survival_Guide",
+          "note": "Build 42.20.4 water sources and boiling instructions."
+        },
+        {
+          "label": "PZwiki · Fishing",
+          "url": "https://pzwiki.net/wiki/Fishing",
+          "note": "Build 42.18.0 rod, bait and casting tips."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "Stable build announcement."
+        }
+      ],
+      "modNote": "Example for Apocalypse at Farming Speed 1. The reserve and food supply are planning assumptions. Change the dates for other growth settings, poor conditions or a later planting."
     },
     {
       "id": "helicopter-event",
       "category": "advanced",
-      "title": "Helicopter Event Guide",
-      "tagline": "The helicopter event punishes players who settled too early and too loudly.",
-      "summary": "A roaming helicopter drags every nearby zombie toward your position. Survive it by moving, not hiding in place.",
+      "title": "Surviving the Helicopter Event",
+      "tagline": "If you hear “Air Activity detected.” after the weather report, postpone the supply run. On a warning day, a stocked room is worth more than a car parked across the street.",
+      "summary": "Find your emergency radio frequency, count the nights and decide whether to stay inside or keep moving.",
+      "heroImage": "/assets/images/guides/helicopter-event.jpg",
+      "heroAlt": "Vehicle mechanics panel open beside a purple van in a garage.",
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Stable 42.23 · Unmodded single-player",
+      "seo": {
+        "title": "Project Zomboid Helicopter Event and AEBS Warning | Build 42.23",
+        "description": "When to listen for the helicopter, how to find the AEBS frequency in your save, and what to do if the helicopter catches you outside on Apocalypse."
+      },
       "sections": [
         {
-          "h": "Timing",
-          "body": "<p>The helicopter event triggers within the first week or two of the in-game timeline. It is not random punishment — it is a scheduled stress test of your base and your routine. Knowing it is coming means you can be somewhere defensible, or somewhere far from the herds, when it starts.</p>"
+          "h": "Count nights since the world started",
+          "body": "<p>On Apocalypse the game picks a time after <strong>6 to 9 nights</strong> for the helicopter event. Count the nights the world has run rather than the days your current survivor has lived. Aim to have a day of food and water indoors by the end of night five.</p><p>Check the Helicopter option if you play another preset. Apocalypse, Outbreak and Six Months Later use <strong>Once</strong>. Rising uses <strong>Never</strong>. Extinction uses <strong>Sometimes</strong>, so keep the radio handy after the first visit.</p>"
         },
         {
-          "h": "How Zombies React",
-          "body": "<p>The helicopter is an enormous, mobile noise source. It draws zombies toward wherever it is, and it tends to track <em>you</em>. The result is that every zombie within earshot of the chopper starts converging on your location. A base that felt safe can be surrounded within in-game hours.</p>"
+          "h": "Find the AEBS frequency in this save",
+          "body": "<p>Right-click a radio, open <strong>Device Options</strong> and check its presets for the Automated Emergency Broadcast System (AEBS). Try another radio if it is missing. The frequency varies between saves. Write it down when you find one.</p><p>Tune in at the top of the hour and keep listening for a few seconds after the weather. The warning applies to that day. It can still play after the helicopter leaves, so a repeat announcement tells you little about its current location.</p>"
         },
         {
-          "h": "Hiding Strategies",
-          "body": "<p>You cannot out-quiet the helicopter, but you can avoid being its anchor. Get indoors, away from windows, stay still and stay quiet once it is overhead — your own noise stacks on top of it. The goal is to not be the loudest interesting thing once the chopper moves on.</p>"
+          "h": "Stay inside if you are still unseen",
+          "body": "<p>Close the curtains ahead of time and spend the day away from windows. Bring a skill book and leave a second way out. The helicopter draws zombies toward its sound even if it never spots you.</p><p>No radio yet? Treat the mornings after nights 6, 7, 8 and 9 as possible warning days on Apocalypse. If the trip can wait, use that time to sort supplies indoors.</p>"
         },
         {
-          "h": "Mobile Survival",
-          "body": "<p>Many veterans prefer to simply not be home. If you have a car and fuel, the event is far easier to ride out on the move, well away from town density, than barricaded inside a base that is about to become a zombie magnet.</p>"
-        },
-        {
-          "h": "Common Panic Mistakes",
-          "list": [
-            "Sprinting outside to \"see\" the helicopter — you just announced yourself",
-            "Opening fire on the approaching horde and tripling the noise",
-            "Abandoning a perfectly defensible base mid-event and getting caught in the open",
-            "Forgetting the event ends — you only have to outlast it, not win a war"
-          ],
-          "body": "<p>The helicopter event feels like an emergency. It is really an endurance check. Stay calm, stay quiet, and let it pass.</p>"
+          "h": "If it finds you outside",
+          "body": "<p>If the helicopter follows you and you already have a working, fueled vehicle on a clear road, drive away from your shelter. Pick a turnoff before you reach a crowd. Avoid leading the noise back to the front door.</p><p>A lull can be temporary. Even with Once selected, the helicopter can make another pass during the event. Check the street and your usual exits again before unloading or heading back out. Zombies may have moved into places you cleared.</p>"
         }
-      ]
+      ],
+      "fieldNote": "Decide where you will spend the day before the broadcast. If the car is outside and you are still hidden, crossing the yard to reach it adds a new risk.",
+      "sidebarTip": "Stay tuned through the forecast. The helicopter warning comes afterward.",
+      "related": [
+        {
+          "href": "/guides/first-day-survival/",
+          "label": "Choose a shelter with a second exit"
+        },
+        {
+          "href": "/guides/first-week/",
+          "label": "Prepare for shutoffs"
+        },
+        {
+          "href": "/guides/long-term-survival/",
+          "label": "Plan food until the first harvest"
+        },
+        {
+          "href": "/contact/",
+          "label": "Report a correction"
+        }
+      ],
+      "sources": [
+        {
+          "label": "PinDrop · Helicopter event",
+          "url": "https://pindrop.gg/project-zomboid/helicopter-event",
+          "note": "Build 42 server timing, warning text and repeat settings."
+        },
+        {
+          "label": "PinDrop · 42.23 sandbox data",
+          "url": "https://pindrop.gg/project-zomboid/sandbox-settings",
+          "note": "Game presets and settings from the dedicated server files."
+        },
+        {
+          "label": "PZwiki · Emergency broadcast",
+          "url": "https://pzwiki.net/wiki/Automated_Emergency_Broadcast_System",
+          "note": "Build 42.13.2 notes on frequency and hourly announcements."
+        },
+        {
+          "label": "PZwiki · Radio",
+          "url": "https://pzwiki.net/wiki/Radio",
+          "note": "Build 42.0.2 instructions for the tuning controls."
+        },
+        {
+          "label": "PZwiki · Helicopter",
+          "url": "https://pzwiki.net/wiki/Helicopter",
+          "note": "Build 42.17.0 observations on detection, return passes and zombie movement."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "Stable build announcement."
+        }
+      ],
+      "modNote": "This plan assumes the standard single-player event. Custom frequency settings or helicopter mods can change when you need to prepare."
     }
   ]
 });})();

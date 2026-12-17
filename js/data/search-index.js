@@ -12,8 +12,8 @@
       "href": "/guides/first-day-survival"
     },
     {
-      "title": "How Infection Actually Works",
-      "sub": "Guide",
+      "title": "How Knox Infection Works",
+      "sub": "Guide · Knox infection, bites, scratches and Queasy",
       "href": "/guides/how-infection-works"
     },
     {
@@ -32,13 +32,13 @@
       "href": "/guides/surviving-winter"
     },
     {
-      "title": "Long-Term Survival Strategy",
-      "sub": "Guide",
+      "title": "Long-Term Survival After the Shutoffs",
+      "sub": "Guide · Radishes, water and food reserves",
       "href": "/guides/long-term-survival"
     },
     {
-      "title": "Helicopter Event Guide",
-      "sub": "Guide",
+      "title": "Surviving the Helicopter Event",
+      "sub": "Guide · AEBS radio and air activity",
       "href": "/guides/helicopter-event"
     },
     {
