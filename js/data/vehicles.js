@@ -247,213 +247,297 @@
     {
       "id": "vehicle-maintenance",
       "name": "Vehicle Maintenance",
-      "intro": "Vehicle maintenance does not feel urgent until the car fails during a horde escape. By then, the lesson is usually permanent.",
-      "heroAlt": "A Project Zomboid garage scene representing vehicle repair and maintenance",
+      "intro": "A battery can be in good condition and still be flat. Open Vehicle Mechanics and read the remaining charge before looking for a replacement.",
+      "heroImage": "/assets/images/guides/helicopter-event.jpg",
+      "heroAlt": "Vehicle inspection panel beside cars in a Project Zomboid garage",
       "seo": {
-        "title": "Vehicle Maintenance Guide | Project Zomboid Survival Wiki",
-        "description": "Learn how to maintain vehicles in Project Zomboid, what parts matter most, and how the Mechanics skill affects long-term survival.",
+        "title": "Project Zomboid Vehicle Maintenance | Batteries, Engines and Tires",
+        "description": "Check why your car will not start, distinguish battery charge from condition and decide whether to pump or replace a worn tire.",
         "keywords": [
           "project zomboid mechanics",
-          "project zomboid vehicle repair",
-          "project zomboid car maintenance"
+          "car battery charger",
+          "engine quality",
+          "tire pressure"
         ]
       },
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Build 42.23 stable · PC single-player",
       "sections": [
         {
-          "h": "Maintenance Is Boring Until It Saves Your Life",
-          "body": "<p>A neglected car is a countdown timer. The trip where it finally matters is rarely a calm one — it is the horde escape, the long supply run, the rainy night far from base. Maintenance is how you make sure the timer never runs out at the worst moment.</p>"
+          "h": "Check a car that will not start",
+          "body": "<p>Walk up to the hood and press <strong>E</strong> with default controls. In Vehicle Mechanics, check whether the battery is present and how much charge remains. Confirm the car also has <a href=\"/vehicles/fuel-guide/\">gasoline in the tank</a>.</p><p>A running engine recharges the battery. Lights and the radio can drain it with the engine off. Switch them off before leaving the car.</p><p>Leave room to stand beside the part you want to fix. Build 42.23 corrected hood and trunk repairs so your survivor walks up to the vehicle and faces it.</p>"
         },
         {
-          "h": "Parts To Watch",
-          "list": [
-            "Engine condition",
-            "Battery charge",
-            "Tyre condition",
-            "Brakes",
-            "Suspension",
-            "Windshield and windows",
-            "Trunk condition"
-          ],
-          "body": "<p>Engine and tyres are the survival-critical pair. The rest degrade your control and protection, which still gets people killed — just more slowly.</p>"
+          "h": "Recharge or replace the battery",
+          "body": "<p>For a flat battery, use a screwdriver to remove it. Put the battery in your main inventory, place a Car Battery Charger on a powered tile, then right-click the charger and choose the battery charging option.</p><p>Suppose the battery has 62% condition and 10% charge. Charging to 80% adds <strong>70 percentage points</strong> of charge. Condition stays at 62%. If you bring a replacement, match the vehicle class. A sport battery will not fit a standard car.</p>"
         },
         {
-          "h": "Mechanics XP Strategy",
-          "body": "<p>Read <a href=\"/skills/mechanics\">Mechanics</a> skill books when you find them, inspect vehicles regularly, and remove and reinstall parts you can safely handle to build XP. Practise in a cleared area, never beside a horde — a failed part job under pressure is how a routine task becomes a death.</p>"
+          "h": "Compare engine condition and quality",
+          "body": "<p>Select the engine and check its quality separately from its condition. Spare Engine Parts can restore condition, but the engine keeps the quality it rolled when the vehicle spawned. Quality affects the chance of a successful start.</p><p>Check the repair requirements before you spend parts. The engine repair action checks for a wrench, engine parts and enough Mechanics skill for that vehicle. If the car needs a trip back to your garage, <a href=\"/vehicles/towing-guide/\">line up a tow</a>.</p>"
         },
         {
-          "h": "Long-Term Vehicle Setup",
-          "list": [
-            "Spare gas cans",
-            "A spare battery",
-            "Spare tyres",
-            "Tools",
-            "Emergency food and water",
-            "A backup weapon",
-            "Medical supplies"
-          ],
-          "body": "<p>Keep this kit in the trunk of any vehicle you rely on. A car is also a mobile cache, and the day something goes wrong far from base you will be glad it was stocked.</p>"
-        },
-        {
-          "h": "Survivor Tip",
-          "tip": "A survivor with two decent cars is safer than a survivor with one perfect car."
+          "h": "Decide what to do with a low tire",
+          "body": "<p>Check pressure and condition separately. For low pressure, have a Tire Pump ready and right-click the wheel in Vehicle Mechanics to inflate it. Watch the pressure reading as you work.</p><p>A worn tire loses grip. For a replacement, bring a tire of the same vehicle class, a jack and a lug wrench. If you also need to reach the brake or suspension on that wheel, do that work while the tire is off.</p>"
         }
       ],
+      "survivorTip": "Before taking a spare from a donor car, compare the vehicle classes. A charged battery from the wrong class still leaves you stranded.",
+      "sidebarTip": "Charging a battery increases its remaining charge. Check condition separately.",
       "related": [
         {
-          "href": "/skills/mechanics",
-          "label": "Mechanics Skill"
+          "href": "/vehicles/fuel-guide/",
+          "label": "Check the pump and siphoning kit"
         },
         {
-          "href": "/skills/electrical",
-          "label": "Electrical Skill"
+          "href": "/vehicles/towing-guide/",
+          "label": "Bring a stranded vehicle home"
         },
         {
-          "href": "/vehicles/best-vehicles",
-          "label": "Best Vehicles"
+          "href": "/skills/electrical/#generator",
+          "label": "Estimate generator runtime"
         },
         {
-          "href": "/occupations/mechanic",
-          "label": "Mechanic Occupation"
+          "href": "/contact/",
+          "label": "Report a correction"
         }
       ],
       "sources": [
-        "steamStore",
-        "pzwiki"
-      ]
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "Stable release on December 14, 2026."
+        },
+        {
+          "label": "The Indie Stone · 42.23 notes",
+          "url": "https://theindiestone.com/forums/topic/104075-42230-released-patch-notes/",
+          "note": "Hood and trunk repair interactions."
+        },
+        {
+          "label": "PZwiki · Mechanics",
+          "url": "https://pzwiki.net/wiki/Mechanics",
+          "note": "Build 42.18 inspection and engine repairs."
+        },
+        {
+          "label": "Vehicle Mechanics · Build 42.22",
+          "url": "https://raw.githubusercontent.com/Project-Zomboid-Community-Modding/ProjectZomboid-Vanilla-Lua/3b21e63fe4905a0a300a4021d05d01a9bb534729/client/Vehicles/ISUI/ISVehicleMechanics.lua",
+          "note": "Charge display, quality, tools and repair checks."
+        },
+        {
+          "label": "PZwiki · Car Battery",
+          "url": "https://pzwiki.net/wiki/Car_Battery",
+          "note": "Starting, class matching and screwdriver removal."
+        },
+        {
+          "label": "PZwiki · Car Battery Charger",
+          "url": "https://pzwiki.net/wiki/Car_Battery_Charger",
+          "note": "Powered tile and charge versus condition."
+        },
+        {
+          "label": "PZwiki · Engine",
+          "url": "https://pzwiki.net/wiki/Engine",
+          "note": "Condition, quality and starting."
+        },
+        {
+          "label": "PZwiki · Tire",
+          "url": "https://pzwiki.net/wiki/Tire",
+          "note": "Grip, part classes and replacement tools."
+        },
+        {
+          "label": "PZwiki · Tire Pump",
+          "url": "https://pzwiki.net/wiki/Tire_Pump",
+          "note": "Inflating from the wheel menu."
+        }
+      ],
+      "modNote": "Unmodded vehicles. The panel and tool checks use the 42.22 menu and earlier Build 42 part references. Check the requirements on the selected part in your save."
     },
     {
       "id": "fuel-guide",
-      "lastUpdated": "2026-12-17",
       "name": "Fuel Guide",
-      "intro": "Fuel is not just for cars. It supports generators, loot runs, base relocation and long-term survival. Once the power shuts off, fuel access becomes one of the most important map-control problems you have.",
-      "heroAlt": "An abandoned Project Zomboid gas station used for the fuel survival guide",
+      "intro": "If the pump will fill a gas can but your car has no refuel option, check the cap side and your parking distance first.",
+      "heroImage": "/assets/images/build42/crafting-overhaul.jpg",
+      "heroAlt": "A car on a dark road in Project Zomboid",
       "seo": {
-        "title": "Fuel Guide | Project Zomboid Survival Wiki",
-        "description": "Learn how fuel works in Project Zomboid, how to manage gas stations, generators, gas cans, and long-term vehicle survival.",
+        "title": "Project Zomboid Fuel Guide | Gas Pumps and Siphoning",
+        "description": "Find the fuel cap, check power at a gas station, siphon gasoline with a hose and plan a fuel run around your generator reserve.",
         "keywords": [
-          "project zomboid fuel",
           "project zomboid gas station",
-          "project zomboid generator fuel"
+          "siphon gasoline",
+          "rubber hose",
+          "generator fuel"
         ]
       },
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Build 42.23 stable · PC single-player",
       "sections": [
         {
-          "h": "Fuel Is A Strategic Resource",
-          "body": "<p>Treat fuel like ammunition: finite, valuable and worth planning around. Cars, generators, base relocation and far-flung loot runs all draw on the same shrinking pool once the pumps stop working.</p>"
+          "h": "Line up the fuel cap",
+          "body": "<p>Stop the engine and check that the tank has room. The arrow on the fuel gauge points to the cap side. Park with that side close to the pump and keep the path to the cap clear.</p><p>Stand beside the car, open the vehicle menu with <strong>V</strong> and look for the pump refuel action. If it is missing, try filling an empty gas can at the same pump. A successful fill points you back to the car. You can also pour that gasoline into the tank.</p>"
         },
         {
-          "h": "Early Fuel Priorities",
-          "list": [
-            "Find and keep gas cans",
-            "Mark nearby gas stations on your mental map",
-            "Find or move a generator",
-            "Secure a safe route to a fuel source",
-            "Avoid wasting fuel on unnecessary trips"
-          ]
+          "h": "Get a pump working after the power shuts off",
+          "body": "<p>Check <strong>Generator Working in Exterior</strong> in the sandbox settings. A generator can power outdoor pump tiles when that setting is enabled. Pumps can also start empty, so try another pump before spending more fuel on a dry one.</p><p>Bring starting fuel and check that your survivor knows how to connect a generator. Place it outdoors near the pumps, connect it and add fuel while it is off. Start it and check Generator Info for the pump. Keep enough gasoline for the return drive separate.</p>"
         },
         {
-          "h": "Gas Station Strategy",
-          "body": "<p>A gas station near your base is valuable, but it also concentrates risk. If zombies gather around the pumps, clearing the area safely matters more than rushing one more refill. After the grid fails you can power a pump with a generator. Bring enough fuel to start it and to get home if that station runs dry.</p>"
+          "h": "Siphon from a parked car",
+          "body": "<p>Bring a <strong>rubber hose</strong> and an empty gas can. Leave room in your inventory. With the donor engine off, open the vehicle menu beside a car that still has gasoline and choose the siphon action.</p><p>Build 42.23 puts away a hose or fluid container after use if it was unequipped when you started. Check the can’s contents before repeating the action.</p><p>If your car has fuel but still refuses to start, <a href=\"/vehicles/vehicle-maintenance/\">check the battery charge</a>.</p>"
         },
         {
-          "h": "Generator Connection",
-          "body": "<p>Keep the generator outside and check the powered devices before heading out. The <a href=\"/skills/electrical#generator\">generator runtime calculator</a> uses two fuel readings to estimate the time you have before reaching your reserve. Allow extra time for the drive back, a blocked road or a night away.</p>"
-        },
-        {
-          "h": "Beginner Mistake",
-          "mistake": "Do not drive everywhere just because you can. Every trip spends fuel, creates noise, and risks vehicle damage. Walk the short trips; save the tank for the trips that matter."
+          "h": "How long can you leave the generator at home?",
+          "body": "<p>Suppose the fuel reading drops from 52% to 46% over four in-game hours with the same appliances running. That is six percentage points in four hours, or 1.5 points per hour. Keeping a 16% reserve leaves 30 points to spend.</p><p>At that rate, <strong>30 ÷ 1.5 = 20</strong> in-game hours remain before the reserve. An 18-hour round trip leaves two hours for delays. Try your own readings in the <a href=\"/skills/electrical/#generator\">generator fuel calculator</a>. Measure again if the load changes.</p>"
         }
       ],
+      "survivorTip": "Keep an empty can handy at the station. It lets you test the pump without moving the car again.",
+      "sidebarTip": "Check which side of the car has the fuel cap before pulling up to the pump.",
       "related": [
         {
-          "href": "/skills/electrical",
-          "label": "Electrical Skill"
+          "href": "/skills/electrical/#generator",
+          "label": "Estimate generator runtime"
         },
         {
-          "href": "/vehicles/best-vehicles",
-          "label": "Best Vehicles"
+          "href": "/vehicles/vehicle-maintenance/",
+          "label": "Check the battery and tires"
         },
         {
-          "href": "/guides/surviving-winter",
-          "label": "How To Survive Winter"
+          "href": "/vehicles/towing-guide/",
+          "label": "Bring a stranded vehicle home"
         },
         {
-          "href": "/maps/best-base-locations",
-          "label": "Best Base Locations"
+          "href": "/contact/",
+          "label": "Report a correction"
         }
       ],
       "sources": [
-        "generator",
-        "power42",
-        "pzwiki"
-      ]
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "Stable release on December 14, 2026."
+        },
+        {
+          "label": "The Indie Stone · 42.23 notes",
+          "url": "https://theindiestone.com/forums/topic/104075-42230-released-patch-notes/",
+          "note": "Changes after siphoning or filling a container."
+        },
+        {
+          "label": "PinDrop · Build 42.23 settings",
+          "url": "https://pindrop.gg/project-zomboid/sandbox-settings",
+          "note": "Exterior generators and the chance of an empty pump."
+        },
+        {
+          "label": "PZwiki · Gas pump",
+          "url": "https://pzwiki.net/wiki/Gas_pump",
+          "note": "Pump power and fuel availability."
+        },
+        {
+          "label": "PZwiki · Generator",
+          "url": "https://pzwiki.net/wiki/Generator",
+          "note": "Connection, outdoor use and the info panel."
+        },
+        {
+          "label": "PZwiki · Vehicle",
+          "url": "https://pzwiki.net/wiki/Vehicle",
+          "note": "Build 42.16 vehicle controls, fuel gauge and towing."
+        },
+        {
+          "label": "Vehicle menu · Build 42.22",
+          "url": "https://raw.githubusercontent.com/Project-Zomboid-Community-Modding/ProjectZomboid-Vanilla-Lua/3b21e63fe4905a0a300a4021d05d01a9bb534729/client/Vehicles/ISUI/ISVehicleMenu.lua",
+          "note": "Archived game script for fuel and towing options."
+        },
+        {
+          "label": "PZwiki · Rubber Hose",
+          "url": "https://pzwiki.net/wiki/Rubber_Hose",
+          "note": "The siphoning tool."
+        },
+        {
+          "label": "PZwiki · Gas Can",
+          "url": "https://pzwiki.net/wiki/Gas_Can",
+          "note": "Filling a can and adding gasoline to a vehicle."
+        }
+      ],
+      "modNote": "The fuel menu steps use the 42.22 script and earlier Build 42 references. The equipment change is from 42.23. The runtime estimate assumes steady use and a working generator."
     },
     {
       "id": "towing-guide",
       "name": "Towing Guide",
-      "intro": "Towing lets you move wrecks, rescue broken cars and bring useful vehicles back to base. It also makes driving slower, louder and harder to control.",
-      "heroAlt": "A Project Zomboid vehicle towing another car along a rural road",
+      "intro": "Back your tow car toward the front of the stranded car. Get out, stand between them and open the vehicle menu with V. No tow rope is required.",
+      "heroImage": "/assets/images/vehicles/towing-guide.jpg",
+      "heroAlt": "A group of vehicles outside storefronts at night in Project Zomboid",
       "seo": {
-        "title": "Towing Guide | Project Zomboid Survival Wiki",
-        "description": "Learn when towing is worth it in Project Zomboid, how to move broken cars, and what mistakes make towing dangerous.",
+        "title": "How to Tow a Car in Project Zomboid | Attach and Detach",
+        "description": "Line up two cars, find the attach action in the vehicle menu, fix a blocked hitch and plan the return trips for multiple cars.",
         "keywords": [
           "project zomboid towing",
-          "project zomboid tow car",
-          "project zomboid move vehicles"
+          "attach a car",
+          "detach vehicle",
+          "hitch access"
         ]
       },
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Build 42.23 stable · PC single-player",
       "sections": [
         {
-          "h": "Towing Is Useful, But Not Always Safe",
-          "body": "<p>Towing is a genuine tool — it clears roads, rescues stranded vehicles and lets you build a fleet. But a towed load turns every handling weakness into a bigger one. Plan towing trips; never improvise them under pressure.</p>"
+          "h": "Connect the two cars",
+          "body": "<p>Start with both cars facing the same way. Put the rear of the working car close to the front of the other one. Leave the survivor a way into the gap from the side.</p><p>Face the tow car and press <strong>V</strong>. Choose the attach option marked with a plus sign. Check the vehicle names before confirming, especially if another car is parked close by. Wait for the attachment action to finish before driving.</p>"
         },
         {
-          "h": "Good Uses For Towing",
-          "list": [
-            "Clearing a blocked road near your base",
-            "Moving a good car that has no fuel or a dead battery",
-            "Bringing a repair project home",
-            "Removing wrecks from access points",
-            "Moving storage vehicles into a fenced compound"
-          ]
+          "h": "Why is the plus sign missing?",
+          "body": "<p>If the menu offers <strong>Detach</strong>, one of the cars is already linked. Disconnect the existing pair before trying another car.</p><p>If there is no attach option, line up the ends again and move closer in small steps. If you can select the action but your survivor cannot reach the connection, clear a path on either side of the hitch. The game checks both sides for a place to stand.</p>"
         },
         {
-          "h": "Bad Uses For Towing",
-          "list": [
-            "Towing through dense urban streets",
-            "Towing while tired or panicked",
-            "Towing without scouting the route first",
-            "Towing through unknown zombie density",
-            "Towing during helicopter-event chaos"
-          ]
+          "h": "Test the pull and disconnect",
+          "body": "<p>Try a short, straight pull before taking the car across town. Low tire pressure on either car can slow the tow. <a href=\"/vehicles/vehicle-maintenance/\">Check both sets of tires</a> before changing tow cars.</p><p>Stop at the destination with space to walk between the vehicles. Get out, return to the connection and open the vehicle menu. Choose the detach action marked with a minus sign. Check that the cars are separate before parking.</p>"
         },
         {
-          "h": "Survivor Tip",
-          "tip": "Scout the route first. Towing turns every mistake into a slower mistake — and slow mistakes are the ones zombies catch up to."
+          "h": "Count the return trips",
+          "body": "<p>One tow car can pull one other car at a time. Suppose you start beside three stranded cars and want all three at the same garage. With one tow car you need three loaded trips and two solo returns to the pickup point.</p><p>That makes <strong>3 + 2 = 5</strong> one-way legs. The last trip ends at the garage. If you only have time for two legs, you can deliver the first car and return to the pickup point, but the second car still needs a trip.</p>"
         }
       ],
+      "survivorTip": "Clear a walking route beside the hitch at the garage before you park the first car. You will need that space to disconnect it.",
+      "sidebarTip": "An existing connection changes the vehicle menu. Look for Detach before trying a new tow.",
       "related": [
         {
-          "href": "/vehicles/vehicle-maintenance",
-          "label": "Vehicle Maintenance"
+          "href": "/vehicles/vehicle-maintenance/",
+          "label": "Check the battery and tires"
         },
         {
-          "href": "/skills/mechanics",
-          "label": "Mechanics Skill"
+          "href": "/vehicles/fuel-guide/",
+          "label": "Check the pump and siphoning kit"
         },
         {
-          "href": "/guides/helicopter-event",
-          "label": "Helicopter Event Guide"
+          "href": "/guides/helicopter-event/",
+          "label": "Check the helicopter warning before leaving"
         },
         {
-          "href": "/maps/best-base-locations",
-          "label": "Best Base Locations"
+          "href": "/contact/",
+          "label": "Report a correction"
         }
       ],
       "sources": [
-        "steamStore",
-        "pzwiki"
-      ]
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "Stable release on December 14, 2026."
+        },
+        {
+          "label": "PZwiki · Vehicle",
+          "url": "https://pzwiki.net/wiki/Vehicle",
+          "note": "Build 42.16 vehicle controls, fuel gauge and towing."
+        },
+        {
+          "label": "Vehicle menu · Build 42.22",
+          "url": "https://raw.githubusercontent.com/Project-Zomboid-Community-Modding/ProjectZomboid-Vanilla-Lua/3b21e63fe4905a0a300a4021d05d01a9bb534729/client/Vehicles/ISUI/ISVehicleMenu.lua",
+          "note": "Archived game script for fuel and towing options."
+        },
+        {
+          "label": "Hitch access · Build 42.22",
+          "url": "https://raw.githubusercontent.com/Project-Zomboid-Community-Modding/ProjectZomboid-Vanilla-Lua/3b21e63fe4905a0a300a4021d05d01a9bb534729/client/Vehicles/ISVehicleTrailerUtils.lua",
+          "note": "Nearby vehicles and access checks on both sides."
+        },
+        {
+          "label": "Attachment action · Build 42.22",
+          "url": "https://raw.githubusercontent.com/Project-Zomboid-Community-Modding/ProjectZomboid-Vanilla-Lua/3b21e63fe4905a0a300a4021d05d01a9bb534729/client/Vehicles/TimedActions/ISAttachTrailerToVehicle.lua",
+          "note": "How the timed connection starts and finishes."
+        }
+      ],
+      "modNote": "Two ordinary cars, single-player and default controls. Menu steps use the 42.22 game scripts and 42.16 vehicle reference. Server settings, wrecks and mods are outside this example."
     }
   ]
 });})();

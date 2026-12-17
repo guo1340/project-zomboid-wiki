@@ -333,17 +333,17 @@
     },
     {
       "title": "Vehicle Maintenance",
-      "sub": "Vehicles",
+      "sub": "Vehicles · Battery charge, engine quality and tire pressure",
       "href": "/vehicles/vehicle-maintenance"
     },
     {
       "title": "Fuel Guide",
-      "sub": "Vehicles",
+      "sub": "Vehicles · Gas pump, siphoning and rubber hose",
       "href": "/vehicles/fuel-guide"
     },
     {
       "title": "Towing Guide",
-      "sub": "Vehicles",
+      "sub": "Vehicles · Attach, detach and hitch access",
       "href": "/vehicles/towing-guide"
     },
     {
