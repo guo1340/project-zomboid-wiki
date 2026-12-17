@@ -143,7 +143,7 @@
   /* full SEO object for a route */
   function seoFor(route) {
     const info = routeInfo(route);
-    const canonical = S.baseUrl + (info.route === '/' ? '/' : info.route);
+    const canonical = S.baseUrl + (info.route.endsWith('/') || info.route.endsWith('.html') ? info.route : info.route + '/');
     let title, description, ogImage, keywords, ogType = 'website';
 
     if (info.kind === 'home') {

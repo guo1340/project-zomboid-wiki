@@ -243,9 +243,8 @@ function routeLastmod(route) {
 }
 
 function writeSitemap(routes) {
-  const base = D.site.baseUrl.replace(/\/$/, "");
   const body = routes.map((route) => {
-    const loc = base + (route === "/" ? "/" : route);
+    const loc = M.seoFor(route).canonical;
     return `  <url>
     <loc>${escText(loc)}</loc>
     <lastmod>${routeLastmod(route)}</lastmod>
