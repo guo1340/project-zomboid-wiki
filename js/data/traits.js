@@ -5,41 +5,169 @@
       "id": "smoker",
       "name": "Smoker",
       "polarity": "negative",
-      "cost": "+4",
-      "difficulty": "Easy",
-      "tone": "Smoker is practically free points once you understand cigarette spawns. The stress-management bonus is more useful than most beginners realise.",
-      "whyPlayersTake": "It hands you 4 points for a downside that barely exists in practice. Cigarettes are extremely common loot — gas stations, bedside tables, corpses, shops — so the \"need\" the trait creates is one the world keeps satisfying for free.",
-      "earlyImpact": "Negligible. You will trip over cigarettes before stress from nicotine withdrawal ever becomes a problem. Pick up every pack you see and the trait is invisible.",
-      "midImpact": "Slightly positive, oddly enough. Smoking a cigarette actively reduces stress and unhappiness, so a Smoker has an on-demand mood tool that a non-smoker does not.",
-      "lateImpact": "Stays neutral-to-positive as long as you keep a carton in reserve. The only real failure case is a long isolated run where you never restock — and even then, withdrawal stress is survivable.",
-      "hidden": "The trait is less \"a smoking addiction\" and more \"access to a consumable stress reducer.\" Veterans treat the 4 points as the real product and the cigarettes as a minor logistics line.",
-      "worthIt": "Yes, on almost every build. It is one of the most efficient negative traits in the game.",
-      "occupationPairings": [
-        "unemployed",
-        "burglar",
-        "veteran"
+      "cost": "+3",
+      "difficulty": "Moderate",
+      "worthIt": "Skip if you want Athletic",
+      "tone": "Smoker gives you 3 points in Build 42.23, but it rules out Athletic. Pass on it if you plan to spend long stretches away from your tobacco supply.",
+      "sidebarTip": "Remove Smoker before you look for Athletic. Adding more points cannot make the pair compatible.",
+      "summaryRows": [
+        [
+          "Excludes",
+          "Athletic"
+        ],
+        [
+          "Watch",
+          "Stress and unhappiness"
+        ]
       ],
-      "communityVerdict": "Widely considered one of the best value negative traits — close to free points for experienced players."
+      "sections": [
+        {
+          "h": "Can those three points pay for Strong?",
+          "paragraphs": [
+            "Start with Custom Occupation and no extra sandbox points. Its 8 points leave you 2 short of Strong, which costs 10. Add Smoker and the balance becomes 8 + 3 − 10 = 1 point left. You can leave that point unspent.",
+            "Try the same plan with Athletic and the price still fits, but the pair is forbidden. For a Fitness bonus that works with Smoker, Fit costs 6 points and adds 2 Fitness levels."
+          ]
+        },
+        {
+          "h": "Why is my survivor still stressed?",
+          "paragraphs": [
+            "The Stressed icon combines ordinary stress with nicotine withdrawal. Even if withdrawal clears, the other part can keep the warning on screen. Check the separate Unhappy icon before deciding whether the character’s mood has improved.",
+            "The trait description warns that going without tobacco can raise unhappiness. It also describes relief after smoking. In one player’s unmodded 42.23.0 debug test, a single cigarette cleared withdrawal, yet unhappiness only fell from 50 to 49.95. That’s a drop of just 0.05 points in that test. Don’t count on a cigarette to clear both warnings."
+          ]
+        },
+        {
+          "h": "Plan for the trip back",
+          "paragraphs": [
+            "Before leaving town, count the tobacco you can take and set some aside for the return trip. If a delay would send you searching unfamiliar buildings just for tobacco, shorten the trip. For a survivor who will live far from town, consider another drawback at character creation."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "label": "Compare Strong and Stout",
+          "href": "/traits/strong/"
+        },
+        {
+          "label": "Compare Fit and Athletic",
+          "href": "/traits/athletic/"
+        },
+        {
+          "label": "Report a correction",
+          "href": "/contact/"
+        }
+      ],
+      "buildStatus": "Build 42.23 stable · PC single-player",
+      "lastUpdated": "2026-12-18",
+      "sources": [
+        {
+          "label": "PinDrop · Build 42.23 character files",
+          "note": "Custom Occupation budget, Smoker description and conflicts, Strong and Fit costs, and the minimum final balance.",
+          "url": "https://pindrop.gg/project-zomboid/traits"
+        },
+        {
+          "label": "PinDrop · Status icons",
+          "note": "The Stressed warning includes nicotine stress. Unhappy has its own indicator.",
+          "url": "https://pindrop.gg/project-zomboid/moodles"
+        },
+        {
+          "label": "Amfysky · Smoker test on The Indie Stone forums",
+          "note": "Single-player debug output for a cigarette in stable 42.23.0. This is a player report.",
+          "url": "https://theindiestone.com/forums/topic/104149-4223-smoking-barely-reduces-unhappiness-for-smokers-005-instead-of-5/"
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "note": "Stable release on 14 December 2026.",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/"
+        }
+      ],
+      "seo": {
+        "title": "Smoker in Project Zomboid 42.23 | Points and withdrawal",
+        "description": "Smoker gives 3 points and rules out Athletic. See a build that can use the refund and why a cigarette may leave your survivor unhappy in Build 42.23."
+      }
     },
     {
       "id": "athletic",
       "name": "Athletic",
       "polarity": "positive",
-      "cost": "-6",
+      "cost": "-10",
       "difficulty": "Easy",
-      "tone": "Athletic quietly carries bad players harder than almost any trait in the game. Fitness decides whether you survive your own mistakes.",
-      "whyPlayersTake": "It starts you with high Fitness, and Fitness is one of the slowest, most painful skills to raise from scratch. Buying it at character creation skips dozens of hours of jogging in circles.",
-      "earlyImpact": "Enormous. Higher endurance means you can fight longer, run further and recover faster — exactly the margin that turns a fatal swarm into a clean escape on Day One.",
-      "midImpact": "Still strong. Endurance underpins every melee fight, and Fitness gates how hard your character can push before exhaustion makes swings miss.",
-      "lateImpact": "A non-Athletic survivor can eventually grind Fitness up, so the gap narrows over a very long run — but the early survival it buys is what gets you to \"late game\" at all.",
-      "hidden": "Fitness levels up far slower than Strength. That asymmetry is the entire reason Athletic costs more in practical terms than its point value suggests.",
-      "worthIt": "Yes. For new players it is arguably the single best survivability purchase available.",
-      "occupationPairings": [
-        "fire-officer",
-        "police-officer",
-        "veteran"
+      "worthIt": "For long runs on foot",
+      "tone": "Pick Athletic for +4 Fitness and longer runs before your survivor tires. It costs 10 points in Build 42.23. If the skill you want to raise is Running, check Runner instead.",
+      "sidebarTip": "Read both skill names on the character screen. Runner adds a Running level. Athletic adds Fitness.",
+      "summaryRows": [
+        [
+          "Skill",
+          "+4 Fitness"
+        ],
+        [
+          "Conflicts",
+          "Fit, Smoker and others"
+        ]
       ],
-      "communityVerdict": "Consistently rated a top-tier positive trait, especially for beginners who lean on it to survive bad decisions."
+      "sections": [
+        {
+          "h": "Two ways to spend 10 points",
+          "paragraphs": [
+            "Athletic’s description lists faster running and the ability to keep running longer. Take it when you want the larger Fitness bonus for a route with long gaps between places to stop.",
+            "Fit costs 6 points for +2 Fitness. Runner costs 4 for +1 Running. Together they cost 6 + 4 = 10 points. This trades two of Athletic’s starting Fitness levels for one Running level. Pick the combination if you want both skills on the sheet."
+          ]
+        },
+        {
+          "h": "When the character screen blocks your choice",
+          "paragraphs": [
+            "If Athletic is missing, check for conflicts first. You cannot pair it with Fit, Smoker, Out of Shape, Unfit, High Weight, Very High Weight or Very Low Weight. If you want to keep Smoker, Fit and Runner are compatible with it.",
+            "If Athletic is selected but the balance is negative, check the budget. Custom Occupation starts with 8 points without sandbox extras. Athletic alone puts you 2 points short. Slow Reader gives 2 back, so 8 + 2 − 10 = 0 points. That balance works if you can live with slower reading."
+          ]
+        },
+        {
+          "h": "What to do when you see Out of Breath",
+          "paragraphs": [
+            "Out of Breath warns that running and swinging a weapon are already difficult. If you reach it on the way to a building, find a safe place to rest before going inside. For the next run, choose a closer stopping point so you have room to retreat."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "label": "Check the Smoker tradeoff",
+          "href": "/traits/smoker/"
+        },
+        {
+          "label": "Read the warnings on a loot run",
+          "href": "/guides/common-beginner-mistakes/"
+        },
+        {
+          "label": "Report a correction",
+          "href": "/contact/"
+        }
+      ],
+      "buildStatus": "Build 42.23 stable · PC single-player",
+      "lastUpdated": "2026-12-18",
+      "sources": [
+        {
+          "label": "PinDrop · Build 42.23 character files",
+          "note": "Skill bonuses, prices, conflicts, Slow Reader and the zero-point finish.",
+          "url": "https://pindrop.gg/project-zomboid/traits"
+        },
+        {
+          "label": "PinDrop · Status icons",
+          "note": "The Out of Breath warning and its effect on running and weapon swings.",
+          "url": "https://pindrop.gg/project-zomboid/moodles"
+        },
+        {
+          "label": "PinDrop · Occupations in Build 42.23",
+          "note": "Custom Occupation starts with 8 points before other choices.",
+          "url": "https://pindrop.gg/project-zomboid/guides/best-occupations"
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "note": "Stable release on 14 December 2026.",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/"
+        }
+      ],
+      "seo": {
+        "title": "Athletic vs Fit and Runner | Project Zomboid 42.23",
+        "description": "Athletic costs 10 points for +4 Fitness. Compare it with Fit and Runner, check the Smoker conflict and balance a Custom Occupation build in 42.23."
+      }
     },
     {
       "id": "strong",
@@ -47,19 +175,88 @@
       "polarity": "positive",
       "cost": "-10",
       "difficulty": "Easy",
-      "tone": "Strong is the most expensive positive trait, and it earns the price tag in knockback, carry weight and stamina efficiency.",
-      "whyPlayersTake": "High starting Strength boosts melee damage, push/shove effectiveness and how much you can carry without slowing down. It makes the entire early game less fragile.",
-      "earlyImpact": "Major. More melee damage and stronger shoves mean fights end faster and you knock zombies down more reliably — the safest possible combat outcome.",
-      "midImpact": "Carry weight becomes the standout benefit. A Strong survivor hauls loot, builds bases and travels armed without constantly fighting the encumbrance moodle.",
-      "lateImpact": "Strength can be trained over time, so the gap closes — but it scales smoothly with everything you do, so the value never disappears.",
-      "hidden": "Strength governs stamina efficiency in melee. A Strong survivor tires slower in a fight, which compounds with endurance and quietly prevents exhaustion deaths.",
-      "worthIt": "Yes, if your point budget allows it. The 10-point cost is steep, but the survivability is real.",
-      "occupationPairings": [
-        "lumberjack",
-        "fire-officer",
-        "veteran"
+      "worthIt": "For heavier loads and knockback",
+      "tone": "Choose Strong if your survivor gets weighed down while there is still room in the bag. In Build 42.23 it costs 10 points for +4 Strength, more carrying capacity and extra melee weapon knockback.",
+      "sidebarTip": "Pack your usual kit first. Use the remaining carrying capacity to decide which loot is worth taking home.",
+      "summaryRows": [
+        [
+          "Skill",
+          "+4 Strength"
+        ],
+        [
+          "Excludes",
+          "Stout, Weak, Puny"
+        ]
       ],
-      "communityVerdict": "Rated alongside Athletic as a premier beginner-friendly positive trait; the only argument against it is the point cost."
+      "sections": [
+        {
+          "h": "Which limit are you hitting?",
+          "paragraphs": [
+            "If you see a Heavy Load warning, check how much the character is carrying. Stout also improves carrying capacity and melee knockback, but it costs 6 points and gives +2 Strength. You cannot stack Strong with Stout, Weak or Puny.",
+            "If the bag fills up while the character still has carrying capacity to spare, look at Organized. It costs 4 points and expands container capacity. With 10 points to spend, Stout plus Organized costs 6 + 4 = 10. You give up two starting Strength levels compared with Strong and gain room in containers."
+          ]
+        },
+        {
+          "h": "Leave a margin for the way back",
+          "paragraphs": [
+            "Suppose the character’s load reads 12 out of 15 after you equip your usual kit. That leaves 15 − 12 = 3 units. If the loot adds 4 to the displayed load, you are at 16, one over the limit. Leave behind enough to lower the reading by 2 and you return at 14, with one unit to spare.",
+            "Use your own inventory reading in place of these example numbers. An equipped backpack reduces the burden of its contents, so the space you fill in the bag can differ from the load you add to your survivor. The +4 on Strong counts skill levels. It doesn’t tell you how many more items will fit."
+          ]
+        },
+        {
+          "h": "When to settle for Stout",
+          "paragraphs": [
+            "If a normal haul already fits and you mainly want extra knockback, try budgeting for Stout first. Spending 6 instead of 10 leaves 4 points for another choice. Keep a route out of melee range even with Strong."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "label": "Read the warnings on a loot run",
+          "href": "/guides/common-beginner-mistakes/"
+        },
+        {
+          "label": "Compare bonuses for running",
+          "href": "/traits/athletic/"
+        },
+        {
+          "label": "Report a correction",
+          "href": "/contact/"
+        }
+      ],
+      "buildStatus": "Build 42.23 stable · PC single-player",
+      "lastUpdated": "2026-12-18",
+      "sources": [
+        {
+          "label": "PinDrop · Build 42.23 character files",
+          "note": "Strong, Stout and Organized prices, exclusions and tooltips.",
+          "url": "https://pindrop.gg/project-zomboid/traits"
+        },
+        {
+          "label": "PinDrop · Status icons",
+          "note": "Heavy Load warnings refer to the character’s carrying capacity.",
+          "url": "https://pindrop.gg/project-zomboid/moodles"
+        },
+        {
+          "label": "PinDrop · Strength skill",
+          "note": "The starting Strength bonuses from Strong and Stout.",
+          "url": "https://pindrop.gg/project-zomboid/skills/strength"
+        },
+        {
+          "label": "PZwiki · Containers in 42.23.0",
+          "note": "Bag capacity and how equipping a bag reduces the burden of its contents.",
+          "url": "https://pzwiki.net/wiki/Container"
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "note": "Stable release on 14 December 2026.",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/"
+        }
+      ],
+      "seo": {
+        "title": "Strong vs Stout and Organized | Project Zomboid 42.23",
+        "description": "Strong costs 10 points for +4 Strength. Compare Stout and Organized at the same price and check how much of your haul your character can carry."
+      }
     },
     {
       "id": "keen-hearing",

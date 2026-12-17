@@ -31,7 +31,7 @@
 
   const LIST_DESC = {
     guides: 'Practical Project Zomboid survival guides — first day, infection, first week, winter, helicopter events and long-term strategy.',
-    traits: 'Every Project Zomboid trait explained: point cost, early and late-game impact, hidden mechanics and whether it is worth taking.',
+    traits: 'Compare Smoker, Athletic and Strong for Project Zomboid 42.23. For older guides in the list, check prices against your character screen.',
     occupations: 'Project Zomboid occupations compared — bonuses, beginner-friendliness and the best build for each playstyle.',
     skills: 'Project Zomboid skill guides — what each skill governs, the fastest XP methods, the best books and common mistakes.',
     weapons: 'Project Zomboid weapon guides — durability, damage, noise, endurance and the best and worst situations for each.',

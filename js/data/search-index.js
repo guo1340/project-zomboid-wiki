@@ -43,17 +43,17 @@
     },
     {
       "title": "Smoker",
-      "sub": "Trait",
+      "sub": "Trait · Tobacco and withdrawal",
       "href": "/traits/smoker"
     },
     {
       "title": "Athletic",
-      "sub": "Trait",
+      "sub": "Trait · Fitness, Fit and Runner",
       "href": "/traits/athletic"
     },
     {
       "title": "Strong",
-      "sub": "Trait",
+      "sub": "Trait · Strength, Stout and Organized",
       "href": "/traits/strong"
     },
     {

@@ -140,6 +140,31 @@ function escText(s) {
     .replace(/>/g, "&gt;");
 }
 
+// The browser uses the static detail pages. Keep their shared links and
+// source notes, but let individual trait guides choose their own sections.
+function traitGuide(route, main) {
+  const guides = D.traits.filter((t) => t.sections);
+  if (route === "/traits") {
+    const names = guides.map((t) => escText(t.name)).join(", ");
+    return main.replace(/<p>Traits are [^<]*<\/p>/,
+      '<p><strong>Build 42.23 guides</strong> · ' + names + '</p>' +
+      '<p>Positive traits spend points and negative traits give points back. Difficulty and recommendations are our estimates. Other rows are older guides. Check their prices and availability on your character screen.</p>');
+  }
+  const trait = guides.find((t) => route === "/traits/" + t.id);
+  if (!trait) return main;
+  const sections = trait.sections.map((s) =>
+    "<h3>" + escText(s.h) + "</h3>" +
+    s.paragraphs.map((p) => "<p>" + escText(p) + "</p>").join("")
+  ).join("\n            ");
+  const details = trait.summaryRows.map(([label, value]) =>
+    "<dt>" + escText(label) + "</dt><dd>" + escText(value) + "</dd>"
+  ).join("\n              ");
+  const body = /<h3>Why Players Take It<\/h3>[\s\S]*?(?=<nav class="related")/;
+  const summary = /<dt>Difficulty<\/dt><dd>[^<]*<\/dd>/;
+  if (!body.test(main) || !summary.test(main)) throw new Error("Missing trait template for " + route);
+  return main.replace(body, () => sections + "\n            ").replace(summary, () => details);
+}
+
 function renderRoute(route) {
   CURRENT = route;
   delete require.cache[APP];
@@ -148,7 +173,7 @@ function renderRoute(route) {
   els.rightNav._html = "";
   require("./js/app.js");
   return {
-    main: els.main._html,
+    main: route.startsWith("/traits") ? traitGuide(route, els.main._html) : els.main._html,
     left: els.leftNav._html,
     right: els.rightNav._html,
   };
@@ -241,6 +266,9 @@ function sitemapFreq(route) {
 }
 
 function routeLastmod(route) {
+  if (route === "/traits") return "2026-12-18";
+  const trait = D.traits.find((t) => route === "/traits/" + t.id);
+  if (trait && trait.lastUpdated) return trait.lastUpdated;
   if (['/weapons', '/weapons/crowbar', '/weapons/axe', '/weapons/baseball-bat'].includes(route)) return '2026-12-17';
   if (['/vehicles', '/vehicles/how-to-hotwire-cars', '/vehicles/vehicle-maintenance', '/vehicles/towing-guide'].includes(route)) return '2026-12-17';
   if (['/', '/patches', '/contact', '/skills/electrical', '/guides/surviving-winter', '/build42', '/build42/build-42-overview', '/vehicles/fuel-guide'].includes(route)) return '2026-12-17';

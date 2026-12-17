@@ -90,7 +90,8 @@
     const weapon = (D.weapons || []).find((w) => route === '/weapons/' + w.id);
     const guide = (D.guides || []).find((g) => route === '/guides/' + g.id);
     const vehicle = (D.vehicles || []).find((v) => route === '/vehicles/' + v.id);
-    const tip = (vehicle && vehicle.sidebarTip) || (guide && guide.sidebarTip) || (weapon && weapon.fieldNote) || tips[Array.from(route || '/').reduce((total, char) => total + char.charCodeAt(0), 1) % tips.length];
+    const trait = (D.traits || []).find((t) => route === '/traits/' + t.id);
+    const tip = (trait && trait.sidebarTip) || (vehicle && vehicle.sidebarTip) || (guide && guide.sidebarTip) || (weapon && weapon.fieldNote) || tips[Array.from(route || '/').reduce((total, char) => total + char.charCodeAt(0), 1) % tips.length];
     const ad = typeof adSlot === 'function' ? adSlot('rectangle') : '';
     return `
       <h3>Guide Shortcuts</h3>
