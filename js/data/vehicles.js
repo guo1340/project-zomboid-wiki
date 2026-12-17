@@ -74,11 +74,11 @@
     {
       "id": "how-to-hotwire-cars",
       "name": "How To Hotwire Cars",
-      "intro": "Hotwiring is one of the biggest mobility upgrades in Project Zomboid. Once you can start cars without keys, every parking lot becomes a possible escape route, loot hauler, or emergency shelter.",
-      "heroAlt": "Project Zomboid vehicle dashboard representing hotwiring and vehicle startup",
+      "intro": "Sit in the driver’s seat, press V and choose Hotwire Engine. The Build 42.22 menu requires Electrical 1 and Mechanics 2 together, or Burglar. On 42.23, check the requirement shown in your save.",
+      "heroAlt": "Cars and vans outside shops at night in Project Zomboid",
       "seo": {
         "title": "How To Hotwire Cars | Project Zomboid Survival Wiki",
-        "description": "Learn how hotwiring works in Project Zomboid, what skills you need, why Burglar is useful, and how to avoid loud vehicle mistakes.",
+        "description": "Check hotwire requirements in Project Zomboid, reach the driver’s seat, use the vehicle menu and diagnose a car that still will not start.",
         "keywords": [
           "project zomboid hotwire",
           "project zomboid how to hotwire cars",
@@ -87,67 +87,86 @@
       },
       "sections": [
         {
-          "h": "Hotwiring Is Freedom",
-          "body": "<p>The ability to start a car without keys turns the whole map into transport. You stop depending on lucky key spawns and start treating any healthy vehicle as yours.</p>"
+          "h": "Can this character hotwire a car?",
+          "body": "<p>In the unmodded Build 42.22 vehicle menu, the <a href=\"/occupations/burglar\">Burglar</a> trait lets you attempt this immediately. Otherwise, check both skills. <a href=\"/skills/electrical\">Electrical</a> needs to be at least level 1 and <a href=\"/skills/mechanics\">Mechanics</a> at least level 2.</p><p>For example, at Electrical 2 and Mechanics 1, spend your next training session on Mechanics. The extra Electrical level cannot replace the missing Mechanics level. At Electrical 1 and Mechanics 2 you can try, but the attempt can still fail.</p><p><strong>Playing on 42.23?</strong> The release notes give no skill thresholds. In a stopped car with the engine off and no matching key, check the ignition option in the driver’s radial menu before spending time training. Follow the requirement your game displays.</p>"
         },
         {
-          "h": "Requirements",
-          "body": "<p>Historically the requirement has been one of two things: the <a href=\"/occupations/burglar\">Burglar</a> occupation, or enough <a href=\"/skills/mechanics\">Mechanics</a> and <a href=\"/skills/electrical\">Electrical</a> skill to hotwire. Until you meet one of those, hunt for car keys — they spawn on corpses, in nearby houses and inside the car itself.</p>",
-          "warn": "Build 42 Warning: exact hotwiring requirements can shift with Build 42 balance changes. Treat skill thresholds as patch-dependent and re-check after major updates."
+          "h": "From the parking lot to the driver’s seat",
+          "body": "<ol><li><strong>Check the area.</strong> Choose a car with a clear way out. Look on the ground nearby for a key. Once inside, check the ignition and glove box before starting a hotwire attempt.</li><li><strong>Take the wheel.</strong> With default keyboard controls, face an unlocked door and press <strong>E</strong>. If you entered on the passenger side, use <strong>Z</strong> to choose the front left seat. If a partition blocks the way, leave and try a front door.</li><li><strong>Open the vehicle menu.</strong> Press <strong>V</strong> from the driver’s seat. Choose <strong>Hotwire Engine</strong> and wait for the attempt to finish. Check the ignition icon on the dashboard for a change.</li><li><strong>Try to start the engine.</strong> After success, tap <strong>W</strong> with a clear path ahead. This is also the accelerator. Check the engine indicator before you set off.</li></ol>"
         },
         {
-          "h": "Why Burglar Is Beginner-Friendly",
-          "body": "<p>Burglar is not just a stealth role. It removes the early skill barrier for hotwiring and gives new players vehicle access from minute one. That changes how safely you can scout, loot and relocate before you have invested any points at all.</p>"
+          "h": "What does the ignition option show?",
+          "body": "<ul><li><strong>Seat options but no ignition action.</strong> Check you are in the driver’s seat. Standing beside the car or sitting in a passenger seat gives you different choices.</li><li><strong>A skill requirement.</strong> Read both levels. In 42.22 this appears in place of an active hotwire action when neither the skill combination nor the Burglar trait qualifies.</li><li><strong>Start Engine.</strong> Try starting normally. Look for the matching key in your inventory or in the ignition. Someone may already have hotwired the car. In 42.22 the <code>VehicleEasyUse</code> sandbox setting also hides the hotwire action.</li><li><strong>The attempt finished and Hotwire Engine is still available.</strong> Check your surroundings again before another attempt. Leave on foot if zombies are closing in.</li></ul>"
         },
         {
-          "h": "Safe Hotwiring Checklist",
+          "h": "The ignition changed but the car will not start",
+          "body": "<p>A successful hotwire removes the need for a key. The ignition icon alone cannot tell you whether the engine is running. If the icon changed, check these three things before making another attempt.</p><ul><li><strong>Fuel.</strong> Look at the fuel gauge. For an empty tank, plan a <a href=\"/vehicles/fuel-guide\">fuel run</a> or choose another car.</li><li><strong>Battery.</strong> Check the remaining charge separately from the battery’s condition. A battery in good condition can still be flat.</li><li><strong>Engine.</strong> Check the engine status on the dashboard. If it indicates a broken or missing engine, switch cars or inspect the vehicle before planning repairs.</li></ul>"
+        },
+        {
+          "h": "Before loading up",
           "list": [
-            "Clear zombies away from the driver-side door",
-            "Check the car has fuel",
-            "Check engine condition",
-            "Check tyre condition",
-            "Know your escape direction before you start",
-            "Do not hotwire while exhausted",
-            "Do not test the engine beside a large horde"
+            "Test the engine while you still have a clear retreat on foot.",
+            "Check that your planned exit from the lot is clear of wrecks and zombies.",
+            "Leave room to turn and keep a backup route in mind if the road is blocked."
           ]
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Finding a great car and forgetting it has no fuel",
-            "Starting a loud engine in the middle of town",
-            "Hotwiring while zombies are already pathing to the window",
-            "Driving off without checking the tyres",
-            "Crashing because panic made you floor it"
-          ]
-        },
-        {
-          "h": "Survivor Tip",
-          "tip": "The best car is not always the fastest car. The best car is the one that starts, has fuel, survives a bad turn, and gets you out before the street fills up."
         }
       ],
       "related": [
         {
-          "href": "/occupations/burglar",
-          "label": "Burglar Occupation"
+          "href": "/vehicles/fuel-guide",
+          "label": "Find fuel for an empty tank"
+        },
+        {
+          "href": "/vehicles/vehicle-maintenance",
+          "label": "Check the vehicle before a trip"
+        },
+        {
+          "href": "/skills/mechanics",
+          "label": "Mechanics skill"
         },
         {
           "href": "/skills/electrical",
-          "label": "Electrical Skill"
+          "label": "Electrical skill"
         },
         {
-          "href": "/vehicles/fuel-guide",
-          "label": "Fuel Guide"
+          "href": "/occupations/burglar",
+          "label": "Burglar occupation"
         },
         {
-          "href": "/vehicles/best-vehicles",
-          "label": "Best Vehicles"
+          "href": "/patches",
+          "label": "Build and save changes"
         }
       ],
       "sources": [
-        "pcgamerHotwire",
-        "steamStore"
-      ]
+        {
+          "label": "The Indie Stone · Build 42.23.0 patch notes",
+          "url": "https://theindiestone.com/forums/topic/104075-42230-released-patch-notes/",
+          "note": "Current release context. These notes do not specify hotwiring requirements."
+        },
+        {
+          "label": "Project Zomboid Community Modding · 42.22 vehicle menu",
+          "url": "https://github.com/Project-Zomboid-Community-Modding/ProjectZomboid-Vanilla-Lua/blob/3b21e63fe4905a0a300a4021d05d01a9bb534729/client/Vehicles/ISUI/ISVehicleMenu.lua#L109-L121",
+          "note": "The active menu checks for skills, Burglar, seat, key, engine state and sandbox settings."
+        },
+        {
+          "label": "PZwiki · Vehicle",
+          "url": "https://pzwiki.net/wiki/Vehicle",
+          "note": "Entry, seat controls, hotwiring, dashboard indicators and multiplayer access. Marked for 42.16."
+        },
+        {
+          "label": "PZwiki · Burglar",
+          "url": "https://pzwiki.net/wiki/Burglar",
+          "note": "The occupation grants the trait that bypasses the two skill requirements. Marked for 42.21."
+        },
+        {
+          "label": "PZwiki · Car Battery",
+          "url": "https://pzwiki.net/wiki/Car_Battery",
+          "note": "Charge and condition affect startup separately. Marked for 42.10."
+        }
+      ],
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "42.23 stable · Hotwire requirements checked against 42.22",
+      "survivorTip": "In multiplayer, other players can use a hotwired car without a key. Agree on a parking spot before leaving supplies inside."
     },
     {
       "id": "best-vehicles",

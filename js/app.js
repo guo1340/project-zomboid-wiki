@@ -987,7 +987,7 @@
         ${heroBlock('vehicles', v)}
         <p class="lore">${esc(v.intro)}</p>
         ${sectionsHTML(v.sections)}
-        ${tipBox()}
+        ${tipBox(v.survivorTip)}
         ${relatedBlock(v)}
         ${sourceNotes(v)}
       </div>
@@ -1090,8 +1090,8 @@
   /* ============================================================
      TIPS / PATCHES
      ============================================================ */
-  function tipBox() {
-    const tip = D.survivorTips[Array.from(parseRoute()).reduce((total, char) => total + char.charCodeAt(0), 0) % D.survivorTips.length];
+  function tipBox(articleTip) {
+    const tip = articleTip || D.survivorTips[Array.from(parseRoute()).reduce((total, char) => total + char.charCodeAt(0), 0) % D.survivorTips.length];
     return `<div class="survivor-tip"><span class="st-label">Survivor Tip</span><p>&ldquo;${esc(tip)}&rdquo;</p></div>`;
   }
 
