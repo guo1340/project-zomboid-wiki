@@ -8,7 +8,7 @@
     },
     {
       "title": "First Day Survival Guide",
-      "sub": "Guide",
+      "sub": "Guide · Shelter, windows and sleep",
       "href": "/guides/first-day-survival"
     },
     {
@@ -17,13 +17,13 @@
       "href": "/guides/how-infection-works"
     },
     {
-      "title": "How To Survive The First Week",
-      "sub": "Guide",
+      "title": "First Week Survival Guide",
+      "sub": "Guide · Water and power shutoffs",
       "href": "/guides/first-week"
     },
     {
-      "title": "Common Beginner Mistakes in Project Zomboid",
-      "sub": "Guide",
+      "title": "Common Beginner Mistakes on Loot Runs",
+      "sub": "Guide · Heavy load, exertion and tiredness",
       "href": "/guides/common-beginner-mistakes"
     },
     {

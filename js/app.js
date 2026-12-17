@@ -297,16 +297,18 @@
       { href: '/mods', icon: 'radio', label: 'Mods' },
       { href: '/build42', icon: 'flame', label: 'Build 42' }
     ];
-    const mostSearched = [
+    const featuredGuides = [
+      { href: '/guides/first-day-survival/', t: 'First day · Choose a place to sleep' },
+      { href: '/guides/common-beginner-mistakes/', t: 'Loot runs · Heavy load, exertion and tiredness' },
+      { href: '/guides/first-week/', t: 'First week · Prepare for water and power shutoffs' },
+      { href: '/skills/electrical/#generator', t: 'Generator fuel calculator · Plan your next trip' },
       { href: '/traits', t: 'Best Beginner Traits' },
-      { href: '/guides/common-beginner-mistakes', t: 'Common Beginner Mistakes' },
       { href: '/guides/how-infection-works', t: 'How Infection Works' },
       { href: '/vehicles/how-to-hotwire-cars', t: 'How To Hotwire Cars' },
       { href: '/maps/best-base-locations', t: 'Best Base Locations' },
       { href: '/weapons', t: 'Best Weapons' },
       { href: '/build42/build-42-overview', t: 'Build 42 Guide' },
       { href: '/skills/carpentry', t: 'Carpentry Guide' },
-      { href: '/skills/electrical#generator', t: 'Generator Guide & Fuel Calculator' },
       { href: '/guides/helicopter-event', t: 'How Helicopter Events Work' },
       { href: '/guides/surviving-winter', t: 'How To Survive Winter' }
     ];
@@ -332,7 +334,7 @@
           <p class="hero-sub">The practical survival guide for Build 42 and beyond.</p>
           <div class="hero-buttons">
             <a class="btn" href="https://gamewikihub.com/news/#project-zomboid" data-gwh-news="project-zomboid">Project Zomboid News &rarr;</a>
-            <a class="btn" href="/guides/first-day-survival">Beginner Guide</a>
+            <a class="btn" href="/guides/first-day-survival">First day survival guide</a>
             <a class="btn" href="/build42">Build 42 Changes</a>
             <a class="btn" href="/traits">Traits Guide</a>
             <a class="btn" href="/maps">Maps &amp; Locations</a>
@@ -355,9 +357,9 @@
       <div class="home-grid">
         <div class="page">
           <h2>Featured Guides</h2>
-          <div class="breadcrumb">The pages survivors come back to.</div>
+          <div class="breadcrumb">Start with a shelter, then plan your first supply run.</div>
           <ul class="link-list">
-            ${mostSearched.map((m) => `<li><a href="${m.href}">${esc(m.t)}</a></li>`).join('')}
+            ${featuredGuides.map((m) => `<li><a href="${m.href}">${esc(m.t)}</a></li>`).join('')}
           </ul>
         </div>
         <div class="page">
@@ -415,7 +417,7 @@
       <div class="page">
         <h1>Survival Guides</h1>
         <div class="breadcrumb">Home / Survival Guides</div>
-        <p>Field manuals written from the perspective of survivors who have been through it. Start with the beginner guides; graduate to advanced survival once your base holds.</p>
+        <p>Start with a first-night shelter. Before your next loot run, check what to carry and how to prepare for water and power shutoffs.</p>
         <h3>Beginner Guides</h3>
         <div class="cards">${beginner.map(cardFor).join('')}</div>
         <h3>Advanced Survival</h3>
@@ -436,7 +438,7 @@
         ${heroBlock('guides', g)}
         <p class="lore">${esc(g.tagline)}</p>
         ${sectionsHTML(g.sections)}
-        ${tipBox()}
+        ${tipBox(g.fieldNote)}
         ${relatedBlock(g)}
         ${sourceNotes(g)}
       </div>

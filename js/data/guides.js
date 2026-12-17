@@ -5,55 +5,72 @@
       "id": "first-day-survival",
       "category": "beginner",
       "title": "First Day Survival Guide",
-      "tagline": "Your first mistake is thinking food matters more than safety.",
-      "summary": "Noise management and escape routes keep you alive on Day One. Canned beans do not.",
+      "tagline": "Stay in your starting house tonight if you can check the rooms, cover the windows and reach a second way out. A stocked kitchen can wait if the only exit is blocked.",
+      "summary": "Choose a place to sleep, cover windows and plan a way out if the front door is blocked.",
+      "heroImage": "/assets/images/guides/first-day-survival.jpg",
+      "heroAlt": "A survivor on a dark pavement with two figures approaching from the right.",
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Stable 42.23 · Unmodded single-player",
+      "seo": {
+        "title": "Project Zomboid first day guide | Where to sleep tonight",
+        "description": "Decide whether to stay in your starting house, cover exposed windows and choose a second exit before sleeping in Project Zomboid."
+      },
       "sections": [
         {
-          "h": "What Actually Matters On Day One",
-          "body": "<p>New survivors burn their first day looting kitchens for food. That is the wrong instinct. On Day One you are not going to starve — the hunger system is slow, and almost every house has enough food to carry you through the first week. What kills you on Day One is noise, panic, and getting cornered.</p>\n          <p>Treat the first day as a reconnaissance run. Learn which direction the zombie density increases, find a house with two exits, and avoid drawing a crowd you cannot out-walk. A quiet, boring first day is a successful first day.</p>"
+          "h": "Can you get out if the front door goes?",
+          "body": "<p>Start at the bed or couch you plan to use. Walk back to the front door. Now imagine zombies in that hallway. Can you reach the yard without crossing it? Look for a back door or an accessible ground-floor window, then check what is outside.</p><p>Two doors opening onto the same crowded porch give you only one route past that crowd. A side window onto an empty yard may be more useful. Check again before relying on it.</p>"
         },
         {
-          "h": "Immediate Priorities",
-          "list": [
-            "A reliable melee weapon — even a kitchen knife or a sturdy branch beats bare hands",
-            "A water bottle you can refill before the water shuts off",
-            "A backpack or bag so you are not click-juggling loot",
-            "A safe temporary shelter with at least two ways out"
-          ],
-          "body": "<p>Notice what is <em>not</em> on that list: guns, cars, skill books. Those are Week One problems. Day One is about being mobile, hydrated, and armed enough to handle a single zombie without a fight becoming an event.</p>"
+          "h": "Check the rooms before you unpack",
+          "body": "<p>Approach a closed door with a weapon ready. Open it and step back so you can see what comes through. If a zombie gets close, try a shove with Space on the default keyboard controls. Use the gap to retreat. If several appear, leave the room instead of trying to loot around them.</p><p>Close curtains facing the street. With a sheet in your main inventory, right-click a bare window, choose <strong>Add Sheet</strong> and close the covering. This blocks the view through the window. Noise can still draw zombies, so walk while checking the house.</p>"
         },
         {
-          "h": "Combat Basics",
-          "list": [
-            "Shove to create space, then stomp downed zombies — this is your safest damage",
-            "Fight along fences so zombies funnel to you one at a time",
-            "Watch your endurance moodle; a tired survivor swings slow and misses",
-            "Never sprint unless you are already committed to running"
-          ],
-          "body": "<p>Experienced players repeat the same advice for a reason: walk, do not run. Sprinting drains endurance fast, makes noise, and turns a manageable group into a chase. Multi-hit (a sandbox option) is worth enabling while you learn — it lets one swing connect with a small cluster instead of getting you swarmed mid-animation.</p>"
+          "h": "Does a locked or broken window count as an exit?",
+          "body": "<p>Count it only after you can use it. A crowbar in your inventory can offer <strong>Force</strong> within reach of a locked, unbarricaded window. The attempt can fail. If you would have to force the window during a chase, choose another route.</p><p>A smashed frame can cut you when you climb through. With a weapon equipped, right-click the frame to remove the broken glass first. If you have no time to do that, keep moving toward a different exit.</p>"
         },
         {
-          "h": "Common Beginner Deaths",
-          "list": [
-            "Panic sprinting into a second group while fleeing the first",
-            "Fighting indoors where you cannot back up or see flankers",
-            "Letting the exhaustion moodle stack until swings whiff",
-            "Over-looting — staying in a building long after it stopped being worth it",
-            "Standing in the open during the helicopter event"
-          ],
-          "body": "<p>Almost every Day One death traces back to one of these. None of them are about bad luck. They are about staying somewhere too long or moving too fast.</p>"
-        },
-        {
-          "h": "Recommended Sandbox Settings",
-          "list": [
-            "Lower zombie population while you learn the combat rhythm",
-            "Multi-hit enabled so clusters are survivable",
-            "Easier car spawns and condition if you want early mobility",
-            "Bite-only infection so scratches stop ending runs you could have saved"
-          ],
-          "body": "<p>There is no shame in customising sandbox settings. Apocalypse difficulty is a specific, punishing experience — it is not the \"correct\" way to learn the game. Dial population and infection down, master shove-stomp and fence-fighting, then ramp the difficulty back up once the fundamentals are automatic.</p>"
+          "h": "What to do before sleep",
+          "body": "<p>If the taps work, fill a bottle. Set aside something to eat and put spare loot where you can find it tomorrow. Check the route from your bed once more. If the approach is drawing a crowd, move while you still have a clear way out.</p>"
         }
-      ]
+      ],
+      "fieldNote": "Try describing your escape route from the bed, with the front door off limits. If it starts with moving furniture or breaking glass, prepare it now.",
+      "sidebarTip": "If you leave the house, check the rooms again when you return.",
+      "related": [
+        {
+          "href": "/weapons/crowbar/",
+          "label": "Which entrances can a crowbar force?"
+        },
+        {
+          "href": "/guides/common-beginner-mistakes/",
+          "label": "Heavy load, exertion or tiredness?"
+        },
+        {
+          "href": "/guides/first-week/",
+          "label": "Prepare for water and power shutoffs"
+        },
+        {
+          "href": "/contact/",
+          "label": "Report a correction"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "Stable release and changes to the 28 Minutes Later challenge."
+        },
+        {
+          "label": "PZwiki · Survival guide",
+          "url": "https://pzwiki.net/wiki/Survival_guide",
+          "note": "Build 42.20.4 guidance on sheets, noise, broken windows, shoving and sleeping."
+        },
+        {
+          "label": "PZwiki · Crowbar",
+          "url": "https://pzwiki.net/wiki/Crowbar",
+          "note": "42.23.0 Force menu, blocked entrances and chance of failure."
+        }
+      ],
+      "modNote": "This shelter check uses earlier Build 42 survival guidance and assumes ordinary solo play. In 42.23 the 28 Minutes Later challenge triggers a starting-house alarm after 30 in-game minutes."
     },
     {
       "id": "how-infection-works",
@@ -87,162 +104,183 @@
     {
       "id": "first-week",
       "category": "beginner",
-      "title": "How To Survive The First Week",
-      "tagline": "The first week is where overconfidence quietly signs your death warrant.",
-      "summary": "Establish a base near water, secure a working car, stock skill books, and resist the urge to push your luck.",
+      "title": "First Week Survival Guide",
+      "tagline": "Water and electricity can shut off separately. Fill containers while the taps work and keep food that needs no cooling. Your sandbox settings matter more than the day on the calendar.",
+      "summary": "Prepare for either utility to fail first and work out how long you can leave a powered freezer.",
+      "heroImage": "/assets/images/guides/first-week.jpg",
+      "heroAlt": "An overhead view of a rooftop and a cluttered room beside it in fog.",
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Stable 42.23 · Unmodded single-player",
+      "seo": {
+        "title": "Project Zomboid first week | Water and power shutoff plan",
+        "description": "Prepare for either utility to fail first. Find leftover tap water, protect perishable food and estimate generator fuel before leaving your Project Zomboid base."
+      },
       "sections": [
         {
-          "h": "Establishing A Temporary Base",
-          "body": "<p>Your first base does not need to be your forever base. It needs to be defensible, near supplies, and somewhere you can sleep without a wandering horde finding you. A single-storey house with a fenced yard on the edge of town is worth ten \"perfect\" houses deep in a zombie-dense neighbourhood.</p>"
+          "h": "While both utilities work",
+          "body": "<p>Check <strong>Water Shutoff</strong> and <strong>Electricity Shutoff</strong> in your sandbox settings if you have them. The two windows can differ. Treat these as tasks for your first week, even if the lights are still on at the end of it.</p><p>Fill a bottle for the next run and a spare pot for your shelter. Sort your food into what needs cooling and what can stay on a shelf. Use fresh perishables first and set aside shelf-stable food for an outage.</p>"
         },
         {
-          "h": "Water Shutdown Preparation",
-          "body": "<p>Roughly two weeks in, the water and power infrastructure fails. Survivors who ignore this are suddenly very thirsty. Within the first week, start filling every container you own, and ideally relocate near a permanent water source — a river, lake, or a spot you can place rain collector barrels once your carpentry is up.</p>"
+          "h": "If the taps go first",
+          "body": "<p>Check sinks before setting out on a long water run. A sink can still hold some water after the mains stop. That supply runs out, so keep track of which fixtures you have already drained.</p><p>If you have only one bottle, take it to the next building, fill it from an unused sink if water remains and bring it back. Make the next trip about finding a second container.</p>"
         },
         {
-          "h": "Food Priorities",
-          "body": "<p>Eat the food that spoils first. Once power dies, fridges stop working and perishables rot fast. Burn through fresh and frozen food early; save canned goods, dried pasta and rice for later. A freezer full of meat is worthless the day the grid goes down.</p>"
+          "h": "If the power goes first",
+          "body": "<p>Grid-powered refrigerators lose power. Cold storage slows spoilage, so check the food itself before deciding what to use. If you have no backup power, plan meals around the shelf-stable supplies you set aside.</p><p>If you already have a working outdoor generator, check <strong>Generator Info</strong> for the unit you want to keep cold. In 42.23 you can disconnect unused fridges and freezers from the generator. Consolidate food first and measure fuel use again after changing the load.</p>"
         },
         {
-          "h": "Skill Books",
-          "body": "<p>Skill books multiply XP gain for their skill and tier. Carpentry, cooking, farming and electrical books are the ones that pay you back. Loot bookstores, schools and houses for them in Week One and read them <em>before</em> grinding the skill — reading after the fact wastes the multiplier.</p>"
-        },
-        {
-          "h": "Vehicle Priorities",
-          "body": "<p>A working car changes the entire game. It is storage, a mobile safe room, an escape tool and a way to reach loot you would never walk to. Prioritise a vehicle with a healthy engine and enough fuel to matter. You do not need a fast car — you need a running one.</p>"
-        },
-        {
-          "h": "Avoiding Overconfidence",
-          "body": "<p>Week One survivors get comfortable. They clear a few houses, win a few fights, and decide they are ready for the town centre or a gun store. That decision ends most promising runs. The first week should end with you <em>more</em> cautious than you started — you now have something to lose.</p>"
+          "h": "Can you leave the freezer for a day?",
+          "body": "<p>Suppose fuel falls from 80% to 68% in 6 in-game hours. That is 12 percentage points in 6 hours, or 2 points an hour. Keeping a 20% reserve leaves 48 points to spend. At that rate you have <strong>24 in-game hours</strong> until you hit the reserve.</p><p>A full day away would use the entire margin above your reserve. A 16-hour trip leaves 8 hours for delays. Check condition separately and use the <a href=\"/skills/electrical/#generator\">generator fuel calculator</a> with your own readings before you leave.</p>"
         }
-      ]
+      ],
+      "fieldNote": "If you change what the generator powers, start a fresh pair of readings. Mixing the old and new loads can give a misleading estimate.",
+      "sidebarTip": "Mark the sinks you have emptied so the next water run starts somewhere new.",
+      "related": [
+        {
+          "href": "/skills/electrical/#generator",
+          "label": "Calculate generator fuel runtime"
+        },
+        {
+          "href": "/guides/common-beginner-mistakes/",
+          "label": "Heavy load, exertion or tiredness?"
+        },
+        {
+          "href": "/guides/first-day-survival/",
+          "label": "Check a first-night shelter"
+        },
+        {
+          "href": "/contact/",
+          "label": "Report a correction"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "Stable release and fridge and freezer disconnection."
+        },
+        {
+          "label": "PZwiki · Custom Sandbox",
+          "url": "https://pzwiki.net/wiki/Custom_Sandbox",
+          "note": "Build 42.22.2 shutoff settings, remaining tap water and refrigerators."
+        },
+        {
+          "label": "PZwiki · Survival guide",
+          "url": "https://pzwiki.net/wiki/Survival_guide",
+          "note": "Build 42.20.4 independent shutoffs and filling containers."
+        },
+        {
+          "label": "PZwiki · Food",
+          "url": "https://pzwiki.net/wiki/Food",
+          "note": "Build 42.20.0 storage, perishability and cooling."
+        },
+        {
+          "label": "PZwiki · Generator",
+          "url": "https://pzwiki.net/wiki/Generator",
+          "note": "Build 42.13.1 outdoor placement, Generator Info and condition."
+        },
+        {
+          "label": "Zomboid Gang · Power",
+          "url": "https://www.zomboidgang.com/help/power",
+          "note": "Fuel percentage display only. This server also runs mods."
+        }
+      ],
+      "modNote": "Utility guidance draws on earlier Build 42 references. The example assumes a working generator, steady consumption and no refuelling. Rounded readings can affect the estimate."
     },
     {
       "id": "common-beginner-mistakes",
       "category": "beginner",
-      "title": "Common Beginner Mistakes in Project Zomboid",
-      "tagline": "Most new survivors do not die because Knox County is unfair. They die because they keep giving the game extra chances to punish them.",
-      "summary": "The most common Project Zomboid beginner mistakes, why they happen, how experienced players avoid them, and what to do instead during your first week.",
+      "title": "Common Beginner Mistakes on Loot Runs",
+      "tagline": "Heavy Load means you should shed weight. For exertion, get somewhere safe and rest. If you are drowsy, make a plan to sleep. You can have all three warnings at once.",
+      "summary": "Read the warning icons and decide what to leave behind, when to rest and when to sleep.",
       "heroImage": "/assets/images/guides/first-day-survival.jpg",
-      "heroAlt": "A Project Zomboid survivor moving carefully through Knox County while avoiding beginner mistakes",
-      "lastUpdated": "2026-06-02",
-      "buildFocus": "Beginner tips for Build 41 and early Build 42",
-      "sourcesChecked": [
-        "redditCommunity",
-        "pzwiki",
-        "officialBlog",
-        "steamNews"
-      ],
+      "heroAlt": "A survivor on a dark pavement with two figures approaching from the right.",
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Stable 42.23 · Unmodded single-player",
       "seo": {
-        "title": "Common Beginner Mistakes in Project Zomboid | Survival Guide",
-        "description": "Avoid the Project Zomboid beginner mistakes that end most early runs: sprinting, over-looting, bad fights, infection panic, poor base choices and weak planning.",
-        "keywords": [
-          "project zomboid beginner mistakes",
-          "project zomboid beginner guide",
-          "project zomboid common deaths",
-          "project zomboid tips",
-          "project zomboid first week"
-        ]
+        "title": "Project Zomboid heavy load, exertion and tiredness explained",
+        "description": "Learn when to drop loot, rest or head home to sleep. Compare the base weights of a crowbar and firefighter axe before your next Project Zomboid trip."
       },
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Project Zomboid is brutally honest about one thing: every run ends. The useful question is whether the death taught you something. Most beginner deaths follow a pattern. A new player sprints because the horde looks scary, fights indoors because the loot looks useful, grabs too much because every item feels important, then panics when the first sickness moodle appears.</p><p>The mistake is treating each danger as a separate emergency. Experienced survivors think in systems: noise, endurance, escape routes, line of sight, food timing, water timing, and risk budget. If one of those systems is already stressed, they stop adding more risk. That one habit is the difference between surviving a messy first week and turning a promising run into a corpse in a kitchen.</p>"
+          "h": "Mistake 1 · Taking every tool you find",
+          "body": "<p>Heavy Load means you are over your carrying capacity. It slows you down and makes it harder to recover endurance. If the street is clear, leave a spare tool in a container you can find again. Check the load indicator before you head home.</p><p>Suppose you allow <strong>4 units of base weight</strong> for tools. A crowbar uses 2 and a firefighter axe uses 3. Together they total 5, one over budget. Take the bar alone and you have 2 left. Take the axe alone and you have 1 left.</p><p>Use that comparison when packing. Equipped items and bags can change what you actually carry, so check your inventory total after swapping gear.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Beginner mistakes are expensive because Project Zomboid has very little mercy after the first bad decision. You can survive one poor fight, one late loot run, or one bad scratch. You usually cannot survive all three stacked together while tired, panicked, over-encumbered and far from an exit.</p><p>This is why veteran advice often sounds boring: walk more, loot less, fight outside, clear your exit first. Those are not slogans. They are risk controls. The player who follows them gets more days to learn. The player who ignores them is forced to relearn character creation.</p>"
+          "h": "Mistake 2 · Trying to outrun exertion",
+          "body": "<p>Sprinting, vaulting fences and swinging a weapon use endurance. With high exertion, movement and attacks slow down. A lighter bag helps with load, but you still need a pause. Once clear of pursuit, try resting on furniture or sitting on the ground.</p><p>If Heavy Load is also showing, deal with it as soon as it is safe. At very heavy loads even standing still can fail to restore endurance.</p>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>Use this guide as a checklist before you leave the safehouse. Ask three questions: can I leave fast, can I fight one zombie safely, and can I abandon the loot without feeling committed? If the answer to any of those is no, the trip is already too risky.</p><p>The most practical habit is to make every action reversible. Park the car facing out. Open curtains before looting a room. Clear the yard before sleeping. Drop heavy loot in a pile instead of carrying it through a fight. Mark dangerous streets on the map and come back later. Project Zomboid rewards the player who can retreat without improvising.</p>"
+          "h": "Mistake 3 · Treating drowsiness like a short sprint",
+          "body": "<p>Drowsy is a fatigue warning. Fatigue reduces endurance recovery and can narrow your vision. You may feel ready to walk again after resting and still need sleep. Skip the next building and return to a checked sleeping spot.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "body": "<p>The big beginner mistakes are not isolated trivia. They usually chain together: sprinting creates exhaustion, exhaustion makes combat worse, bad combat causes wounds, wounds create panic, and panic leads to worse route choices. The safest fix is to break the chain early.</p><p>Use the sections below as warning signs. If you catch yourself doing two of them at once, stop the run's momentum and reset: leave the building, drop weight, walk away, eat, rest, or mark the location for later.</p>"
-        },
-        {
-          "h": "Mistake 1: Running Everywhere",
-          "body": "<p>Sprinting feels natural because zombies are frightening. It is also one of the fastest ways to die. Running creates noise, burns endurance, and often carries you into a second group while the first one is still following. Once exhaustion stacks, your swings get worse, your movement gets worse, and a fight you could have handled becomes a spiral.</p><p>The better habit is to walk. Default zombies can usually be out-walked, and walking keeps enough stamina in reserve to climb a fence, shove a zombie, or jog for a short burst when it actually matters. Run only to break line of sight, cross a dangerous open gap, or escape a mistake you already made.</p>"
-        },
-        {
-          "h": "Mistake 2: Fighting Indoors",
-          "body": "<p>Indoor fights kill beginners because the room hides information. Zombies behind doors, around corners, or pressed against windows can surprise you at exactly the moment your weapon animation locks you in place. Even one extra zombie can turn a clean fight into a bite if you have no space to back up.</p><p>Experienced players drag fights outside whenever possible. Knock on a window, shout from a safe distance, or open a door and retreat before committing. A driveway or yard gives you camera visibility and room to kite. A hallway gives the zombie a chance to be closer than you thought.</p>"
-        },
-        {
-          "h": "Mistake 3: Over-Looting",
-          "body": "<p>New players loot like they are trying to win the house. The real goal is to survive the trip. Carrying four frying pans, six books, three radios and every can in the kitchen makes you slower right when speed matters. Encumbrance is not just inconvenience; it is a combat penalty waiting to become a death.</p><p>Loot by priority. On the first day, take water, a bag, a weapon, basic food, medical supplies and a few essential tools. Skill books, furniture, decoration and extra canned food can wait. If you find more than you can carry safely, make a stash and come back with a car. The item is not yours until you get home alive.</p>"
-        },
-        {
-          "h": "Mistake 4: Treating Guns Like A Solution",
-          "body": "<p>Firearms feel powerful, and they are. They are also loud enough to turn a small problem into a neighborhood problem. A beginner who fires a shotgun in town often survives the first minute and dies to everything the sound pulled in afterward.</p><p>Use guns when you understand the noise consequence and have an exit plan. They are best for planned horde clearing, emergency base defense, or multiplayer roles where teammates can cover you. For ordinary early looting, a quiet melee weapon is usually safer than a loud victory.</p>"
-        },
-        {
-          "h": "Mistake 5: Ignoring Water, Power, And The Calendar",
-          "body": "<p>The early game has a hidden timer. Water and power will eventually shut off, fresh food will spoil, and the helicopter event will test whatever routine you have built. Beginners often spend the first week collecting random loot while ignoring the systems that actually change the run.</p><p>Fill containers before you need them. Eat perishables before canned food. Read skill books before grinding skills. Know where a water source is. Do not build your entire plan around a fridge that will stop working. The first week is not just about surviving today; it is about avoiding a crisis you can already see coming.</p>"
-        },
-        {
-          "h": "Strengths Of The Safer Beginner Approach",
-          "list": [
-            "You survive long enough to learn combat, vehicles, traits and maps instead of restarting constantly.",
-            "You build habits that still work on harder sandbox settings.",
-            "You waste fewer supplies because you fight fewer unnecessary fights.",
-            "You have time to scout base locations instead of settling in the first house that feels quiet.",
-            "You become less dependent on lucky loot because your route planning improves."
-          ],
-          "body": "<p>The conservative approach can feel slow, but slow is how you get information. Information is the strongest resource in Project Zomboid because it prevents the surprise that kills you.</p>"
-        },
-        {
-          "h": "Weaknesses And Tradeoffs",
-          "body": "<p>Playing safely has a cost. You will loot fewer buildings per day, delay exciting weapon runs, and sometimes abandon a trip that probably would have been fine. That restraint can feel inefficient, especially after you have watched experienced players clear entire streets with confidence.</p><p>The tradeoff is worth it while you are learning. Speed becomes valuable only after your fundamentals are automatic. Once you can judge zombie spacing, endurance, weapon durability and escape routes instinctively, you can take bigger risks. Until then, patience is not cowardice; it is training.</p>"
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Across community discussions, the most repeated beginner advice is remarkably consistent: stop sprinting, stop fighting indoors, stop treating every wound as instant doom, and stop being ashamed to adjust sandbox settings. Players disagree about traits, towns and weapon favorites, but they usually agree that most early deaths are self-inflicted by impatience.</p><p>There is also a strong community split around difficulty purity. Some players insist Apocalypse-style settings are the real experience. Many long-time players push back on that and recommend easier sandbox settings while learning combat and map flow. The practical recommendation is simple: learn the game on settings that let you practice, then make it harder when the deaths are educational rather than random-feeling.</p>"
-        },
-        {
-          "h": "Recommendations",
-          "list": [
-            "Start in a lower-density town such as Rosewood or Riverside if you are still learning.",
-            "Take beginner-friendly traits that buy survival margin, especially Athletic, Strong or Keen Hearing if your point budget allows it.",
-            "Use Smoker, Weak Stomach and similar manageable negative traits only if you understand the habit they require.",
-            "Prioritize a working vehicle, but do not risk your run for a car parked in a dense street.",
-            "Treat the helicopter event as a scheduled disruption, not a surprise apocalypse.",
-            "Make your first base temporary; your first safehouse is a staging area, not a forever home."
-          ],
-          "body": "<p>If I were starting fresh today, I would build a survivor around endurance and awareness, loot only enough for two days, establish a temporary edge-of-town safehouse, and spend the first week learning the local roads. The best beginner strategy is not heroic. It is boring, repeatable and easy to recover from when something goes wrong.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "body": "<p>Read the <a href=\"/guides/first-day-survival\">First Day Survival Guide</a> for a day-one checklist, then the <a href=\"/guides/first-week\">First Week Guide</a> for water, food and vehicle priorities. If wounds are confusing, go straight to <a href=\"/guides/how-infection-works\">How Infection Actually Works</a>. For character planning, compare <a href=\"/traits\">Traits</a> and <a href=\"/occupations\">Occupations</a>. For route planning, use <a href=\"/maps/best-base-locations\">Best Base Locations</a> and the <a href=\"/vehicles\">Vehicle Guides</a>.</p>"
+          "h": "What if two warnings appear at the shop?",
+          "body": "<p>Say you pick up the axe and see Heavy Load while already drowsy. In a clear room, put the axe back and check the load again. Even if that warning clears, the sleep problem remains. Head back while the route is familiar and save the axe for a separate trip.</p>"
         }
       ],
+      "fieldNote": "If you came for one particular tool, decide what you will put down before picking it up.",
+      "sidebarTip": "On the way out, notice where you could stop to rest on the return trip.",
       "related": [
         {
-          "label": "First Day Survival Guide",
-          "href": "/guides/first-day-survival"
+          "href": "/weapons/axe/",
+          "label": "Compare the firefighter axe and hatchet"
         },
         {
-          "label": "How To Survive The First Week",
-          "href": "/guides/first-week"
+          "href": "/weapons/crowbar/",
+          "label": "Which entrances can a crowbar force?"
         },
         {
-          "label": "How Infection Actually Works",
-          "href": "/guides/how-infection-works"
+          "href": "/guides/first-day-survival/",
+          "label": "Check a first-night shelter"
         },
         {
-          "label": "Best Base Locations",
-          "href": "/maps/best-base-locations"
+          "href": "/guides/first-week/",
+          "label": "Prepare for water and power shutoffs"
         },
         {
-          "label": "Traits Guide",
-          "href": "/traits"
-        },
-        {
-          "label": "Vehicle Guides",
-          "href": "/vehicles"
+          "href": "/contact/",
+          "label": "Report a correction"
         }
-      ]
+      ],
+      "sources": [
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "Stable branch for this guide."
+        },
+        {
+          "label": "PZwiki · Heavy load",
+          "url": "https://pzwiki.net/wiki/Encumbrance",
+          "note": "Build 42.12.3 carrying limits, movement and recovery."
+        },
+        {
+          "label": "PZwiki · Endurance",
+          "url": "https://pzwiki.net/wiki/Endurance",
+          "note": "Build 42.12.3 causes of exertion and ways to rest."
+        },
+        {
+          "label": "PZwiki · Tired",
+          "url": "https://pzwiki.net/wiki/Tired",
+          "note": "Build 42.20.4 fatigue, endurance recovery and sleep."
+        },
+        {
+          "label": "PZwiki · Survival guide",
+          "url": "https://pzwiki.net/wiki/Survival_guide",
+          "note": "Build 42.20.4 equipment and bag weight reductions."
+        },
+        {
+          "label": "PZ Mod Wiki · Crowbar",
+          "url": "https://pzmodwiki.net/game/items/Base.Crowbar/",
+          "note": "Base.Crowbar weight in 42.23.0 game data."
+        },
+        {
+          "label": "PZ Mod Wiki · Firefighter axe",
+          "url": "https://pzmodwiki.net/game/items/Base.Axe/",
+          "note": "Base.Axe weight in 42.23.0 game data."
+        }
+      ],
+      "modNote": "The packing limit is an example. The warning descriptions come from earlier Build 42 references. Check the icons in your own save, especially with mods or different sleep settings."
     },
     {
       "id": "surviving-winter",
