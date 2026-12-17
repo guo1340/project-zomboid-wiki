@@ -222,7 +222,7 @@
       "href": "/weapons/crowbar"
     },
     {
-      "title": "Axe",
+      "title": "Firefighter Axe",
       "sub": "Weapon",
       "href": "/weapons/axe"
     },

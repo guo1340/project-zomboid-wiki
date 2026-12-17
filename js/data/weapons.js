@@ -5,41 +5,188 @@
       "id": "crowbar",
       "name": "Crowbar",
       "weaponType": "melee",
-      "class": "Blunt",
-      "tone": "The Crowbar is less flashy than the Axe, but it survives long enough to become your retirement plan.",
-      "overview": "A long, durable blunt weapon and the textbook choice for long-term survival. It trades burst damage for reliability you can count on for months.",
-      "durability": "Exceptional. The Crowbar lasts far longer than most melee weapons and rarely breaks mid-fight — the single biggest reason veterans favour it.",
-      "damage": "Moderate. It will not delete zombies the way an axe does, but it kills consistently and knocks targets down reliably.",
-      "noise": "Low. As a melee weapon it draws no extra attention beyond the fight itself.",
-      "endurance": "Efficient. It does not drain stamina as aggressively as heavy weapons, so you fight longer before exhaustion.",
-      "multiTarget": "Decent. With multi-hit enabled it handles small clusters acceptably, though it is not a dedicated crowd-clearer.",
-      "repairability": "Rarely an issue — it lasts so long that repair almost never comes up. It is also extremely common loot.",
-      "skillSynergies": [
-        "strength",
-        "fitness"
+      "class": "Long Blunt",
+      "tone": "Try a locked door before a window if you want to keep the glass intact. A failed crowbar attempt can break the window.",
+      "seo": {
+        "title": "Crowbar guide for locked doors and windows | Project Zomboid"
+      },
+      "bestSituations": "Removing planks and forcing ordinary locked doors",
+      "fieldNote": "Keep a second way out in mind before you risk your only crowbar.",
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Stable 42.23 · Base game",
+      "facts": [
+        [
+          "Base weight",
+          "2"
+        ],
+        [
+          "Base damage",
+          "0.6–1.15"
+        ],
+        [
+          "Max condition",
+          "15"
+        ],
+        [
+          "Weapon grip",
+          "Two-handed"
+        ]
       ],
-      "bestSituations": "Long-term survival, sustained fighting, players who want one weapon they never have to think about replacing.",
-      "worstSituations": "Moments that demand burst damage to drop a threat instantly — an axe or blade does that job better."
+      "sections": [
+        {
+          "heading": "How to get the Force option",
+          "paragraphs": [
+            "Carry a crowbar, move within reach and right-click the locked door or window. Choose Force when you’re ready. The character keeps trying until you cancel, the attempt succeeds or fails, or the entrance or tool breaks.",
+            "If Force is missing, check the entrance before looking for another crowbar. Unlocked doors don’t need forcing. A barricade blocks the action, so pry off any planks first. Security doors and prison cell doors are excluded. Ordinary locked garage doors are eligible."
+          ]
+        },
+        {
+          "heading": "Which entrance would you try?",
+          "paragraphs": [
+            "Imagine a garage with a locked roll-up door, a boarded-up locked window and a security door. Only the garage door is a candidate right away. Removing the boards would give you a second option if the window is still locked.",
+            "I’d try the garage door first. After a failed attempt you can retry an intact door. A failed window attempt breaks the glass. Check the crowbar before trying again because a failure can damage it and the base-game tool cannot be repaired."
+          ]
+        },
+        {
+          "heading": "Where to look for a spare",
+          "paragraphs": [
+            "Check tool-store shelves or a fire station garage if either is on your route. Both appear in the loot tables for Base.Crowbar. A listed location is a lead, never a guaranteed find.",
+            "The item’s maximum condition is 15. Treat that as the upper limit on the condition bar. It gives you no fixed number of swings or forced entries."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/weapons/axe/",
+          "label": "Firefighter Axe"
+        },
+        {
+          "href": "/weapons/baseball-bat/",
+          "label": "Baseball Bat"
+        },
+        {
+          "href": "/contact/",
+          "label": "Report a correction"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pzwiki.net/wiki/Crowbar",
+          "label": "PZwiki · Crowbar",
+          "note": "42.23.0 guide to Force, failed attempts, barricades, weapon class and repair limits."
+        },
+        {
+          "url": "https://pzmodwiki.net/game/items/Base.Crowbar/",
+          "label": "PZ Mod Wiki · Crowbar",
+          "note": "42.23.0 base-game item values and loot tables."
+        },
+        {
+          "url": "https://projectzomboid.com/blog/news/2026/10/moving-on-up-42-22-pre-release/",
+          "label": "The Indie Stone · 42.22 preview",
+          "note": "Original announcement of the right-click action and excluded doors. The current guide above covers the detailed outcomes."
+        },
+        {
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "label": "The Indie Stone · Build 42.23",
+          "note": "Stable release announcement."
+        }
+      ]
     },
     {
       "id": "axe",
-      "name": "Axe",
+      "name": "Firefighter Axe",
       "weaponType": "melee",
       "class": "Axe",
-      "tone": "Axes are incredible until exhaustion turns your character into a walking corpse.",
-      "overview": "The premier high-damage melee weapon. An axe drops zombies in very few hits — but every swing costs real endurance.",
-      "durability": "Good, though not Crowbar-tier. It will need repair or replacement over a long run.",
-      "damage": "Excellent — among the best melee damage available. It frequently one-shots or two-shots ordinary zombies.",
-      "noise": "Low as a melee weapon; the fights it ends quickly are quieter than drawn-out brawls with a weaker weapon.",
-      "endurance": "Heavy. Axe swings drain stamina fast, and a tired survivor with an axe is in real danger.",
-      "multiTarget": "Strong burst on single targets; with multi-hit it clears clusters fast, but the endurance cost compounds.",
-      "repairability": "Repairable, and the related occupations (Fire Officer, Lumberjack) make it even more effective.",
-      "skillSynergies": [
-        "strength",
-        "fitness"
+      "tone": "Choose the Firefighter Axe for a trip that combines clearing trees and taking down barricades. For a lighter tree-cutting kit, take a Hatchet.",
+      "seo": {
+        "title": "Firefighter Axe, Hatchet or Wood Axe? | Project Zomboid"
+      },
+      "bestSituations": "Chopping trees and removing barricades on the same trip",
+      "fieldNote": "Check your inventory for Firefighter Axe. Older guides may call the same item Axe.",
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Stable 42.23 · Base game",
+      "facts": [
+        [
+          "Base weight",
+          "3"
+        ],
+        [
+          "Base damage",
+          "0.8–2"
+        ],
+        [
+          "Max condition",
+          "13"
+        ],
+        [
+          "Weapon grip",
+          "Two-handed"
+        ]
       ],
-      "bestSituations": "Clearing fights quickly, dangerous single targets, players with high Fitness to pay the endurance bill.",
-      "worstSituations": "Long grinding fights on low endurance — that is where the axe gets you killed."
+      "sections": [
+        {
+          "heading": "Which axe did you find?",
+          "paragraphs": [
+            "The item older guides call Axe is now the Firefighter Axe. Its item ID is still Base.Axe. Look for it in a fire station garage or on the equipment room shelves. Both appear in the loot tables, so check nearby stations without counting on a drop."
+          ]
+        },
+        {
+          "heading": "Pick a tool for the route",
+          "paragraphs": [
+            "Firefighter Axe (Base.Axe) weighs 3 in the item data. It can chop trees, cut plants and remove barricades. Pack it if you need one tool for an overgrown approach and a boarded entrance.",
+            "Hatchet (Base.HandAxe) weighs 1.5 and also cuts plants and chops trees. For a supply run where clearing a tree is the only planned axe job, I’d leave the heavier tool at home.",
+            "Wood Axe (Base.WoodAxe) weighs 3 and requires both hands. It can chop trees and cut plants. If you need a hand free, set the Wood Axe aside. All three tools can be sharpened."
+          ]
+        },
+        {
+          "heading": "A packing example",
+          "paragraphs": [
+            "Suppose you budget 4 units of base item weight for axes. A Firefighter Axe leaves 1 unit. Adding a Hatchet brings the pair to 4.5, half a unit over budget. Switching to the Hatchet alone leaves 2.5 units.",
+            "That example adds the listed item weights before any equipment or container effects. Check your inventory after packing. The base damage range also describes the item alone, so don’t plan a fight around a guaranteed number of hits."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/weapons/crowbar/",
+          "label": "Crowbar"
+        },
+        {
+          "href": "/weapons/baseball-bat/",
+          "label": "Baseball Bat"
+        },
+        {
+          "href": "/contact/",
+          "label": "Report a correction"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pzmodwiki.net/game/items/Base.Axe/",
+          "label": "PZ Mod Wiki · Firefighter Axe",
+          "note": "42.23.0 item values, uses, sharpening and fire station loot tables."
+        },
+        {
+          "url": "https://pzmodwiki.net/game/items/Base.HandAxe/",
+          "label": "PZ Mod Wiki · Hatchet",
+          "note": "42.23.0 weight, item ID and cutting tasks."
+        },
+        {
+          "url": "https://pzmodwiki.net/game/items/Base.WoodAxe/",
+          "label": "PZ Mod Wiki · Wood Axe",
+          "note": "42.23.0 weight, cutting tasks and requirement for both hands."
+        },
+        {
+          "url": "https://pzwiki.net/wiki/Firefighter_Axe",
+          "label": "PZwiki · Firefighter Axe",
+          "note": "Older guide used for the Build 42 name change and Axe skill. Current values come from the item records above."
+        },
+        {
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "label": "The Indie Stone · Build 42.23",
+          "note": "Stable release announcement."
+        }
+      ]
     },
     {
       "id": "spear",
@@ -65,21 +212,96 @@
       "id": "baseball-bat",
       "name": "Baseball Bat",
       "weaponType": "melee",
-      "class": "Blunt",
-      "tone": "The Baseball Bat is the crowd-pleaser — strong knockback, satisfying swings, and easy to find.",
-      "overview": "A long blunt weapon with excellent knockback. It does not kill especially fast, but it controls space superbly.",
-      "durability": "Moderate. It will wear down over time but is common enough that replacement is easy.",
-      "damage": "Moderate. Its strength is control, not raw killing speed.",
-      "noise": "Low as a melee weapon.",
-      "endurance": "Reasonable — lighter on stamina than an axe, heavier than a short weapon.",
-      "multiTarget": "Good. Strong knockback plus multi-hit makes it effective at keeping a small group off you.",
-      "repairability": "Easy to simply replace given how common bats are.",
-      "skillSynergies": [
-        "strength",
-        "fitness"
+      "class": "Long Blunt",
+      "tone": "Carpentry 2 meets the crafting requirement for a can-reinforced Baseball Bat. You also need to know the recipe and have the right materials.",
+      "seo": {
+        "title": "How to reinforce a Baseball Bat with cans | Project Zomboid"
+      },
+      "bestSituations": "A Long Blunt weapon you can reinforce with cans",
+      "fieldNote": "If the can recipe is missing, check whether your character has learned it before collecting more screws.",
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Stable 42.23 · Base game",
+      "facts": [
+        [
+          "Base weight",
+          "2"
+        ],
+        [
+          "Base damage",
+          "0.8–1.1"
+        ],
+        [
+          "Max condition",
+          "15"
+        ],
+        [
+          "Weapon grip",
+          "Two-handed"
+        ]
       ],
-      "bestSituations": "Crowd control, creating space, beginners who value knockback safety over kill speed.",
-      "worstSituations": "When you specifically need a target dead immediately — the bat keeps zombies down, not dead."
+      "sections": [
+        {
+          "heading": "Is the upgrade worth a stop?",
+          "paragraphs": [
+            "For a plain Baseball Bat (Base.BaseballBat), try sporting goods stores or baseball equipment storage. These locations can roll a bat. Check what you have before making a second trip for parts.",
+            "The can-reinforced version raises maximum condition from 15 to 20 and shifts base damage from 0.8–1.1 to 0.9–1.2. Both bats have a listed weight of 2 and maximum range of 1.25. I’d upgrade for the higher condition limit. The extra 5 points don’t guarantee five more swings."
+          ]
+        },
+        {
+          "heading": "Check the recipe before collecting parts",
+          "paragraphs": [
+            "Look for Can-Reinforce Long Weapon. You need Carpentry 2 to craft it. Automatic learning happens at Carpentry 4 or Long Blunt 5. A character who learns it through Long Blunt still needs Carpentry 2 to make the bat.",
+            "For the plain bat route, set aside 1 Baseball Bat, 3 eligible tin cans and 3 screws. Add 3 rags, 3 denim strips or 3 leather strips. Bring a screwdriver. Check the crafting panel for accepted items and the work surface. The 42.23.0 recipe data lists a chopping block."
+          ]
+        },
+        {
+          "heading": "Enough for two bats?",
+          "paragraphs": [
+            "With 2 plain bats, 6 suitable cans, 6 rags and 5 screws, you have materials for one upgrade. The first uses 3 screws, leaving 2. Bring back 1 more screw for the second bat if you still have a working screwdriver and a suitable workstation."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/weapons/crowbar/",
+          "label": "Crowbar"
+        },
+        {
+          "href": "/weapons/axe/",
+          "label": "Firefighter Axe"
+        },
+        {
+          "href": "/contact/",
+          "label": "Report a correction"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pzmodwiki.net/game/recipes/Base.CanReinforceLongWeapon/",
+          "label": "PZ Mod Wiki · Can-Reinforce Long Weapon",
+          "note": "42.23.0 recipe inputs, learning thresholds, crafting skill and listed workstation."
+        },
+        {
+          "url": "https://pzmodwiki.net/game/items/Base.BaseballBat/",
+          "label": "PZ Mod Wiki · Baseball Bat",
+          "note": "42.23.0 plain item values and loot tables."
+        },
+        {
+          "url": "https://pzmodwiki.net/game/items/Base.BaseballBat_Can/",
+          "label": "PZ Mod Wiki · Can-Reinforced Bat",
+          "note": "42.23.0 upgraded item values."
+        },
+        {
+          "url": "https://pzwiki.net/wiki/Baseball_Bat",
+          "label": "PZwiki · Baseball Bat",
+          "note": "42.22.2 guide used for the Long Blunt skill name. It uses the broader term “crafting surface”, so confirm the workstation in your build."
+        },
+        {
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "label": "The Indie Stone · Build 42.23",
+          "note": "Stable release announcement."
+        }
+      ]
     },
     {
       "id": "hand-axe",

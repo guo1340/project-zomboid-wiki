@@ -241,6 +241,7 @@ function sitemapFreq(route) {
 }
 
 function routeLastmod(route) {
+  if (['/weapons', '/weapons/crowbar', '/weapons/axe', '/weapons/baseball-bat'].includes(route)) return '2026-12-17';
   if (route === '/vehicles' || route === '/vehicles/how-to-hotwire-cars') return '2026-12-17';
   if (['/', '/patches', '/contact', '/skills/electrical', '/guides/surviving-winter', '/build42', '/build42/build-42-overview', '/vehicles/fuel-guide'].includes(route)) return '2026-12-17';
   if (route === "/guides/common-beginner-mistakes") return "2026-06-02";

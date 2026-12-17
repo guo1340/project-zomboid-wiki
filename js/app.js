@@ -815,7 +815,7 @@
     const w = byId(D.weapons, id);
     if (!w) return render404(id);
     const syn = (w.skillSynergies || []).map((sid) => byId(D.skills, sid)).filter(Boolean);
-    const stat = (label, val) => `<dt>${label}</dt><dd>${esc(val)}</dd>`;
+    const stat = (label, val) => `<dt>${esc(label)}</dt><dd>${esc(val)}</dd>`;
     main.innerHTML = `
       ${adSlot('banner')}
       <div class="page">
@@ -824,7 +824,9 @@
           <div class="article">
             <h1>${esc(w.name)} ${tag(w.weaponType, w.weaponType === 'ranged' ? 'bad' : '')}</h1>
             <p class="lore">${esc(w.tone)}</p>
-            <h3>Weapon Overview</h3><p>${esc(w.overview)}</p>
+            ${w.sections ? w.sections.map((section) =>
+              `<h2>${esc(section.heading)}</h2>${section.paragraphs.map((p) => `<p>${esc(p)}</p>`).join('')}`
+            ).join('') : `<h3>Weapon Overview</h3><p>${esc(w.overview)}</p>
             <h3>Durability</h3><p>${esc(w.durability)}</p>
             <h3>Damage</h3><p>${esc(w.damage)}</p>
             <h3>Noise</h3><p>${esc(w.noise)}</p>
@@ -838,7 +840,7 @@
             <h3>Best Situations</h3>
             <div class="callout tip">${esc(w.bestSituations)}</div>
             <h3>Worst Situations</h3>
-            <div class="callout warn">${esc(w.worstSituations)}</div>
+            <div class="callout warn">${esc(w.worstSituations)}</div>`}
             ${relatedBlock(w)}
             ${sourceNotes(w)}
           </div>
@@ -846,7 +848,7 @@
             <div class="infobox-head">${esc(w.name)}</div>
             <dl>
               ${stat('Type', titleCase(w.weaponType))}
-              ${stat('Class', w.class)}
+              ${stat('Class', w.class)}${(w.facts || []).map(([label, value]) => stat(label, value)).join('')}
             </dl>
           </div>
         </div>
