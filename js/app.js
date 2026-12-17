@@ -46,16 +46,14 @@
     return `<div class="ico ${esc(kind)}">${SVG[kind] || SVG.biohazard}</div>`;
   }
 
-  /* -------------------- ad slot --------------------
-     Inert until you fill in your AdSense publisher + slot
-     IDs in index.html and uncomment the <ins> below.
-  ----------------------------------------------------- */
+  /* Ad slots */
   function adSlot(format) {
+    if (['/about', '/privacy-policy', '/contact', '/404.html'].includes(parseRoute())) return '';
     const f = format || 'rectangle';
     const isBanner = f === 'banner';
     return `
-      <aside class="ad-slot ad-${esc(f)}" aria-label="Advertisement">
-        <span class="ad-label">Advertisement</span>
+      <aside class="ad-slot ad-${esc(f)}" aria-label="Advertisements">
+        <span class="ad-label">Advertisements</span>
         <ins class="adsbygoogle"
           style="display:block;${isBanner ? 'width:100%;height:90px;' : ''}"
           data-ad-client="ca-pub-1319817671788428"
@@ -123,12 +121,12 @@
       <div class="src-head">Sources &amp; Update Notes</div>
       <div class="src-meta">
         <span><strong>Last updated:</strong> ${esc(last)}</span>
-        <span><strong>Build focus:</strong> ${esc(build)}</span>
+        <span><strong>Release status:</strong> ${esc(build)}</span>
       </div>
       <div class="src-checked"><strong>Sources checked:</strong></div>
       ${links}
       ${modNote}
-      <p class="src-uncertain">Note: Build 42 systems are still changing between unstable patches. Treat exact numbers, recipes and requirements as patch-dependent.</p>
+      <p class="src-uncertain">Check the article date and your save version. Older guides may predate <a href="/patches">Build 42.23</a>.</p>
     </aside>`;
   }
 
@@ -226,7 +224,7 @@
      ROUTER
      ============================================================ */
   function parseRoute() {
-    const pathRoute = location.pathname.replace(/\/$/, '') || '/';
+    const pathRoute = location.pathname.replace(/\/index\.html$/, '').replace(/\/$/, '') || '/';
     return pathRoute === '/index.html' ? '/' : pathRoute;
   }
 
@@ -308,7 +306,7 @@
       { href: '/weapons', t: 'Best Weapons' },
       { href: '/build42/build-42-overview', t: 'Build 42 Guide' },
       { href: '/skills/carpentry', t: 'Carpentry Guide' },
-      { href: '/skills/electrical', t: 'Generator Guide' },
+      { href: '/skills/electrical#generator', t: 'Generator Guide & Fuel Calculator' },
       { href: '/guides/helicopter-event', t: 'How Helicopter Events Work' },
       { href: '/guides/surviving-winter', t: 'How To Survive Winter' }
     ];
@@ -333,6 +331,7 @@
           <p class="hero-quote">&ldquo;Survive longer. Die slower.&rdquo;</p>
           <p class="hero-sub">The practical survival guide for Build 42 and beyond.</p>
           <div class="hero-buttons">
+            <a class="btn" href="https://gamewikihub.com/news/#project-zomboid" data-gwh-news="project-zomboid">Project Zomboid News &rarr;</a>
             <a class="btn" href="/guides/first-day-survival">Beginner Guide</a>
             <a class="btn" href="/build42">Build 42 Changes</a>
             <a class="btn" href="/traits">Traits Guide</a>
@@ -374,10 +373,11 @@
       ${adSlot('in-article')}
 
       <div class="page">
-        <h2>Latest Build News &mdash; ${esc(D.patches[0].version)}</h2>
+        <h2>${esc(D.patches[0].version)}</h2>
         <div class="breadcrumb">${esc(D.patches[0].date)}</div>
         <ul>${D.patches[0].changes.slice(0, 5).map((c) => `<li>${esc(c)}</li>`).join('')}</ul>
-        <p><a href="/patches">View full build history &rarr;</a></p>
+        <p><a href="/skills/electrical#generator">Calculate generator runtime</a> &middot; <a href="${esc(D.sourceRegistry[D.patches[0].source].url)}">Official release notes</a></p>
+        <p><a href="/patches">Browse selected releases &rarr;</a></p>
       </div>
     `;
   }
@@ -641,6 +641,64 @@
     `;
   }
 
+  function generatorGuide() {
+    return `<section id="generator" class="generator-guide" aria-labelledby="generator-heading">
+      <h2 id="generator-heading">Generator fuel calculator</h2>
+      <p>Will your freezer stay powered until you get back? Open <strong>Generator Info</strong> in Project Zomboid. Record fuel twice with the same appliances running, without refuelling. Use the in-game clock and fuel percentage, not machine condition.</p>
+      <form id="generator-form">
+        <div class="fuel-grid">
+          <label>Earlier fuel (%)<input type="number" name="startFuel" min="0" max="100" step="0.1" required value="90"></label>
+          <label>Fuel now (%)<input type="number" name="currentFuel" min="0" max="100" step="0.1" required value="78"></label>
+          <label>In-game hours elapsed<input type="number" name="elapsed" min="0.1" step="0.1" required value="6"></label>
+          <label>Reserve to keep (%)<input type="number" name="reserve" min="0" max="100" step="0.1" required value="10"></label>
+        </div>
+        <output aria-live="polite">Example readings give 34 in-game hours to reserve and 39 hours to empty.</output>
+        <button class="btn" type="reset">Restore example</button>
+      </form>
+      <noscript>Enable JavaScript to recalculate the estimate or use the example below.</noscript>
+      <p>At 90% at 06:00 and 78% at noon, the generator has used 12 percentage points in six hours. Divide the fuel above your reserve (78 − 10) by the hourly drop (2). That gives 34 in-game hours. A 24-hour trip leaves about ten hours for delays.</p>
+      <p>The estimate assumes constant use. Rounded readings can make a short test misleading. Measure across several hours, then repeat after adding appliances or changing sandbox settings. Check condition separately before leaving.</p>
+      <h3>Connecting a generator in Build 42</h3>
+      <ol>
+        <li>Check whether your survivor knows how to connect it. If the option is unavailable, read <em>How to Use Generators</em> or reach Electrical 3. Electricians already know the procedure.</li>
+        <li>Place the unit outdoors near the building. Never run it indoors. The in-game exhaust can injure your survivor even in a different room.</li>
+        <li>Right-click the machine, connect it, add fuel with the engine off and start it. Open Generator Info and confirm your stocked freezer is on the list.</li>
+      </ol>
+      <h3>Which freezer should stay on?</h3>
+      <p>In <a href="${esc(D.sourceRegistry.build4223.url)}">Build 42.23</a>, you can disconnect an empty fridge or freezer while keeping the full one powered. Before moving your generator or making another fuel trip, disconnect one unused unit. Repeat the test over the same number of hours. If the drop barely changes, check the list for appliances in neighbouring buildings.</p>
+    </section>`;
+  }
+
+  function bindGenerator() {
+    const form = document.getElementById('generator-form');
+    if (!form) return;
+    const result = form.querySelector('output');
+    const hours = value => value > 0 && value < 0.1 ? 'under 0.1' : String(Math.floor(value * 10 + 1e-8) / 10);
+    function calculate() {
+      if (!form.checkValidity()) {
+        result.textContent = 'Enter fuel and reserve from 0 to 100 and at least 0.1 elapsed hours. Use up to one decimal place.';
+        return;
+      }
+      const { startFuel, currentFuel, elapsed, reserve } = form.elements;
+      const remaining = currentFuel.valueAsNumber;
+      const target = reserve.valueAsNumber;
+      const rate = (startFuel.valueAsNumber - remaining) / elapsed.valueAsNumber;
+      if (rate <= 0) {
+        result.textContent = 'The second reading must be lower. Wait for a visible drop or measure again after refuelling.';
+        return;
+      }
+      const timeLeft = hours(remaining / rate);
+      const refill = remaining <= target
+        ? 'Refuel now. You have reached your reserve.'
+        : `About ${hours((remaining - target) / rate)} in-game hours to reserve.`;
+      result.textContent = `${refill} Estimated time to empty is ${timeLeft} in-game hours.`;
+    }
+    form.addEventListener('input', calculate);
+    form.addEventListener('reset', () => setTimeout(calculate, 0));
+    form.addEventListener('submit', event => { event.preventDefault(); calculate(); });
+    calculate();
+  }
+
   function renderSkillDetail(id) {
     const s = byId(D.skills, id);
     if (!s) return render404(id);
@@ -650,14 +708,15 @@
       <div class="page article">
         <div class="breadcrumb"><a href="/skills">Skills</a> / ${esc(s.name)}</div>
         <h1>${esc(s.name)}</h1>
+        ${id === 'electrical' ? generatorGuide() : ''}
         <h3>Overview</h3><p>${esc(s.overview)}</p>
         <h3>Why It Matters</h3><p>${esc(s.whyItMatters)}</p>
         <h3>Fastest XP Methods</h3><p>${esc(s.fastestXP)}</p>
         <h3>Best Books</h3><p>${esc(s.bestBooks)}</p>
-        <h3>VHS Priority</h3><p>${esc(s.vhsPriority)}</p>
+        ${s.vhsPriority ? `<h3>VHS Priority</h3><p>${esc(s.vhsPriority)}</p>` : ''}
         <h3>Common Mistakes</h3>
         <div class="callout warn">${esc(s.commonMistakes)}</div>
-        <h3>Build 42 Changes</h3><p>${esc(s.build42Changes)}</p>
+        ${id === 'electrical' ? '' : `<h3>Build 42 Changes</h3><p>${esc(s.build42Changes)}</p>`}
         <h3>Recommended Pairings</h3>
         <div class="chip-list">
           ${pairings.length ? pairings.map((p) => `<a class="chip" href="/skills/${esc(p.id)}">${esc(p.name)}</a>`).join('') : '<span class="qd">Pairs broadly with any build.</span>'}
@@ -852,7 +911,7 @@
       <div class="page">
         <h1>Build 42 Hub</h1>
         <div class="breadcrumb">Home / Build 42</div>
-        <p>Build 42 is the largest update in the game&rsquo;s history — close to an expansion. It shifts Project Zomboid toward long-term survival depth: crafting, animals, hunting and self-sufficiency.</p>
+        <p>Build 42.23 reached the stable branch on 14 December 2026. Before loading a modded world, review <a href="/patches">save compatibility and branch changes</a>. If you live near other buildings, try disconnecting unused fridges and checking the <a href="/skills/electrical#generator">generator runtime calculator</a>.</p>
         <div class="cards">
           ${D.build42.map((b) => `
             <a class="card" href="/build42/${esc(b.id)}">
@@ -875,7 +934,7 @@
         <h1>${esc(b.name)}</h1>
         ${heroBlock('build42', b)}
         <p class="lore">${esc(b.intro)}</p>
-        ${calloutBlock('build42', 'Build 42 Warning', 'Build 42 is still changing. Systems, numbers, recipes, traits, occupations, animal behaviour and crafting requirements may shift between unstable patches. This guide focuses on practical survival patterns rather than fragile exact values.')}
+        <p class="callout build42">Playing on Build 42.23? Check the <a href="/patches">save and branch notes</a> before updating an older world.</p>
         ${sectionsHTML(b.sections)}
         ${tipBox()}
         ${relatedBlock(b)}
@@ -1022,7 +1081,7 @@
      TIPS / PATCHES
      ============================================================ */
   function tipBox() {
-    const tip = D.survivorTips[Math.floor(Math.random() * D.survivorTips.length)];
+    const tip = D.survivorTips[Array.from(parseRoute()).reduce((total, char) => total + char.charCodeAt(0), 0) % D.survivorTips.length];
     return `<div class="survivor-tip"><span class="st-label">Survivor Tip</span><p>&ldquo;${esc(tip)}&rdquo;</p></div>`;
   }
 
@@ -1047,11 +1106,13 @@
       <div class="page">
         <h1>Build News</h1>
         <div class="breadcrumb">Home / Build News</div>
-        <p style="color:var(--muted);font-size:13px;">Most recent first. Build 42 is the largest update the game has ever received.</p>
+        <p><a class="btn" href="https://gamewikihub.com/news/#project-zomboid">Project Zomboid news &amp; updates &rarr;</a></p>
+        <p>Planning a supply run? <a href="/skills/electrical#generator">Calculate generator runtime</a> after changing your fridge settings.</p>
         ${D.patches.map((p) => `
           <div class="patch">
             <div class="patch-meta"><span class="ver">${esc(p.version)}</span><span>${esc(p.date)}</span></div>
             <ul>${p.changes.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>
+            <p><a href="${esc(D.sourceRegistry[p.source].url)}">${esc(D.sourceRegistry[p.source].label)}</a></p>
           </div>`).join('')}
       </div>
       ${adSlot('in-article')}
@@ -1108,12 +1169,11 @@
         crumb: 'Contact',
         body: `
           <p>Use this page to report incorrect wiki information, request removals, suggest new pages, or ask questions about Project Zomboid Wiki.</p>
-          <div class="callout tip"><strong>Before publishing:</strong> replace the placeholder email below with your real contact email, or link to your issue tracker.</div>
           <h3>Email</h3>
-          <p><a href="mailto:contact@gamewikihub.com">contact@gamewikihub.com</a></p>
+          <p><a href="mailto:contact@gamewikihub.com?subject=Project%20Zomboid%20wiki">contact@gamewikihub.com</a></p>
           <h3>What to include</h3>
           <ul>
-            <li>The page or entry name you are referring to.</li>
+            <li>The page URL and your Project Zomboid version. Mention any mods that affect the result.</li>
             <li>What information is wrong, missing or outdated.</li>
             <li>A source, screenshot, patch note or clear explanation when available.</li>
           </ul>
@@ -1130,7 +1190,6 @@
         <h1>${p.title}</h1>
         <div class="breadcrumb">Home / ${p.crumb}</div>
         ${p.body}
-        ${sourceNotes(null)}
       </div>
     `;
   }
@@ -1236,6 +1295,7 @@
   function hydrateStaticPage() {
     const route = parseRoute();
     if (route === '/traits') bindTraitsTable();
+    if (route === '/skills/electrical') bindGenerator();
     if (route === '/weapons') bindWeaponsTable();
     setTimeout(loadAds, 100);
     finishLoadingBuffer();

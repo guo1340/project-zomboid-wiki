@@ -87,7 +87,7 @@
     const D = data || {};
     const tips = D.survivorTips || ['Walk before you run. Noise, panic and exhaustion kill more runs than bad loot.'];
     const patches = D.patches || [{ version: 'Build 42', changes: [] }];
-    const tip = tips[Math.floor(Math.random() * tips.length)];
+    const tip = tips[Array.from(route || '/').reduce((total, char) => total + char.charCodeAt(0), 1) % tips.length];
     const ad = typeof adSlot === 'function' ? adSlot('rectangle') : '';
     return `
       <h3>Most Searched</h3>
@@ -105,7 +105,7 @@
       <h3>Survivor Tip</h3>
       <p class="qd">&ldquo;${esc(tip)}&rdquo;</p>
       <h3>Build 42 News</h3>
-      <p class="qd">${esc(patches[0].version)} &mdash; the largest update in the game&rsquo;s history. <a href="/patches">Read more.</a></p>
+      <p class="qd">${esc(patches[0].version)} · ${esc(patches[0].date)}. <a href="/patches">See the changes.</a></p>
       ${ad}
     `;
   }

@@ -32,8 +32,13 @@
         },
         {
           "h": "Multiplayer Changes",
-          "body": "<p>Build 42’s multiplayer arrives after the initial single-player release. Official communications also emphasise improved UI support and official mod management as part of the update’s scope.</p>"
+          "body": "<p>Build 42.23 improves the multiplayer server browser and vehicle sounds for connected players. Before updating a shared world, save a backup and check mod compatibility with the host. See the <a href=\"/patches\">42.23 release summary</a> for branch changes.</p>"
         }
+      ],
+      "lastUpdated": "2026-12-17",
+      "sources": [
+        "build4223",
+        "officialBlogB42"
       ]
     },
     {

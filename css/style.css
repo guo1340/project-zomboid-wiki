@@ -1659,3 +1659,39 @@ code {
     font-size: clamp(36px, 13vw, 52px);
   }
 }
+
+/* Generator planner */
+.generator-guide { scroll-margin-top: 115px; }
+#generator-form {
+  padding: 16px;
+  margin: 18px 0;
+  background: var(--bg-2);
+  border: 1px solid var(--border-light);
+  border-left: 3px solid var(--weathered);
+}
+.fuel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr));
+  gap: 14px;
+}
+.fuel-grid label { font-size: 14px; font-weight: 600; }
+.fuel-grid input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: 8px;
+  margin-top: 4px;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--muted);
+  font: inherit;
+  font-size: 16px;
+}
+.fuel-grid input:focus { outline: 2px solid var(--highlight); }
+#generator-form output {
+  display: block;
+  padding: 14px 0;
+  color: var(--highlight);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}

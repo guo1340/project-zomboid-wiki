@@ -2,6 +2,11 @@
 (function(){const root=typeof window!=='undefined'?window:globalThis;root.WikiData=root.WikiData||{};Object.assign(root.WikiData,{
   "searchIndex": [
     {
+      "title": "Generator Guide and Fuel Runtime Calculator",
+      "sub": "Tool · Electrical",
+      "href": "/skills/electrical#generator"
+    },
+    {
       "title": "First Day Survival Guide",
       "sub": "Guide",
       "href": "/guides/first-day-survival"

@@ -182,7 +182,13 @@ function jsonLdBlock(route) {
 
 function buildPage(template, route) {
   const rendered = renderRoute(route);
-  let html = template;
+  let html = template.replace(/\s*<script defer src="\/js\/hub-news\.js"><\/script>/g, '');
+  if (route === '/') {
+    html = html.replace('</body>', '  <script defer src="/js/hub-news.js"></script>\n  </body>');
+  }
+  if (['/about', '/privacy-policy', '/contact'].includes(route)) {
+    html = html.replace(/<script\s+async\s+src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/, '');
+  }
   html = html.replace(
     /<!-- pzw:header -->[\s\S]*?<!-- \/pzw:header -->/,
     "<!-- pzw:header -->\n" + H.renderHeader() + "\n    <!-- /pzw:header -->",
@@ -196,7 +202,7 @@ function buildPage(template, route) {
     "<!-- pzw:head -->\n" + headBlock(route) + "\n    <!-- /pzw:head -->",
   );
   html = html.replace(
-    /<!-- pzw:jsonld -->[\s\S]*?(?=\n\s*<link rel="preconnect")/,
+    /<!-- pzw:jsonld -->[\s\S]*?(?=\n[ \t]*<link rel="preconnect")/,
     "<!-- pzw:jsonld -->\n    " + jsonLdBlock(route) + "\n",
   );
   html = html.replace(
@@ -211,7 +217,7 @@ function buildPage(template, route) {
     /<\/main>\s*<aside class="right" id="rightNav">[\s\S]*?<\/aside>\s*<\/div>/,
     "</main>\n      <aside class=\"right\" id=\"rightNav\">" + rendered.right + "</aside>\n    </div>",
   );
-  return html;
+  return html.replace(/[ \t]+$/gm, '');
 }
 
 function sitemapPriority(route) {
@@ -230,6 +236,7 @@ function sitemapFreq(route) {
 }
 
 function routeLastmod(route) {
+  if (['/', '/patches', '/contact', '/skills/electrical', '/guides/surviving-winter', '/build42', '/build42/build-42-overview', '/vehicles/fuel-guide'].includes(route)) return '2026-12-17';
   if (route === "/guides/common-beginner-mistakes") return "2026-06-02";
   return "2026-05-22";
 }

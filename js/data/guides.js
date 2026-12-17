@@ -126,7 +126,7 @@
       "heroImage": "/assets/images/guides/first-day-survival.jpg",
       "heroAlt": "A Project Zomboid survivor moving carefully through Knox County while avoiding beginner mistakes",
       "lastUpdated": "2026-06-02",
-      "buildFocus": "Build 41 stable + Build 42 unstable beginner advice",
+      "buildFocus": "Beginner tips for Build 41 and early Build 42",
       "sourcesChecked": [
         "redditCommunity",
         "pzwiki",
@@ -269,12 +269,18 @@
         },
         {
           "h": "Generator Usage",
-          "body": "<p>A generator keeps a chest freezer running, which means a stored winter's worth of meat stays edible. But generators are loud and thirsty. Run one in a sealed room away from your sleeping area, keep the noise consequence in mind, and never let fuel planning become an afterthought.</p>"
+          "body": "<p>Keep the generator outdoors. Running it inside fills your shelter with toxic fumes in Project Zomboid. In Build 42.23 you can disconnect unused fridges and freezers. Move winter food into the unit you want to keep, then confirm that unit still has power.</p><p>Take two fuel readings several in-game hours apart. Use the <a href=\"/skills/electrical#generator\">generator runtime calculator</a> to decide whether a supply trip leaves enough fuel for an overnight delay.</p>"
         },
         {
           "h": "Fuel Planning",
           "body": "<p>Winter fuel demand is real: generators, vehicle heating, and the simple need to drive to distant loot. Siphon and stockpile fuel through autumn. Running dry in February, miles from a pump, with a freezer full of thawing meat, is a self-inflicted disaster.</p>"
         }
+      ],
+      "lastUpdated": "2026-12-17",
+      "sources": [
+        "build4223",
+        "generator",
+        "pzwiki"
       ]
     },
     {

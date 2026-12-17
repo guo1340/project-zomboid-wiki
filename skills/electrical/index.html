@@ -5,27 +5,23 @@
     <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- pzw:head -->
-    <title>Electrical | Project Zomboid Survival Wiki</title>
-    <meta name="description" content="Electrical governs generators, hotwiring, electronics dismantling and a range of advanced crafting recipes." />
+    <title>Generator runtime calculator and Electrical guide | Project Zomboid</title>
+    <meta name="description" content="Estimate in-game hours to refuel from two readings, check your reserve, and learn how to connect a generator and reduce freezer draw in Build 42.23." />
     <meta name="keywords" content="project zomboid, project zomboid wiki, project zomboid electrical, project zomboid skills" />
     <link rel="canonical" href="https://project-zomboid.gamewikihub.com/skills/electrical" />
     <meta property="og:site_name" content="Project Zomboid Survival Wiki" />
-    <meta property="og:title" content="Electrical | Project Zomboid Survival Wiki" />
-    <meta property="og:description" content="Electrical governs generators, hotwiring, electronics dismantling and a range of advanced crafting recipes." />
+    <meta property="og:title" content="Generator runtime calculator and Electrical guide | Project Zomboid" />
+    <meta property="og:description" content="Estimate in-game hours to refuel from two readings, check your reserve, and learn how to connect a generator and reduce freezer draw in Build 42.23." />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://project-zomboid.gamewikihub.com/skills/electrical" />
     <meta property="og:image" content="https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Electrical | Project Zomboid Survival Wiki" />
-    <meta name="twitter:description" content="Electrical governs generators, hotwiring, electronics dismantling and a range of advanced crafting recipes." />
+    <meta name="twitter:title" content="Generator runtime calculator and Electrical guide | Project Zomboid" />
+    <meta name="twitter:description" content="Estimate in-game hours to refuel from two readings, check your reserve, and learn how to connect a generator and reduce freezer draw in Build 42.23." />
     <meta name="twitter:image" content="https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg" />
     <!-- /pzw:head -->
     <!-- pzw:jsonld -->
-    <script type="application/ld+json" id="pzw-jsonld">{"@context":"https://schema.org","@type":"Article","headline":"Electrical","description":"Electrical governs generators, hotwiring, electronics dismantling and a range of advanced crafting recipes.","image":"https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg","url":"https://project-zomboid.gamewikihub.com/skills/electrical","datePublished":"2026-05-22","dateModified":"2026-05-22","author":{"@type":"Organization","name":"Project Zomboid Survival Wiki"},"publisher":{"@type":"Organization","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://project-zomboid.gamewikihub.com/skills/electrical"}}</script>
-
-
-
-
+    <script type="application/ld+json" id="pzw-jsonld">{"@context":"https://schema.org","@type":"Article","headline":"Electrical","description":"Estimate in-game hours to refuel from two readings, check your reserve, and learn how to connect a generator and reduce freezer draw in Build 42.23.","image":"https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg","url":"https://project-zomboid.gamewikihub.com/skills/electrical","datePublished":"2026-05-22","dateModified":"2026-12-17","author":{"@type":"Organization","name":"Project Zomboid Survival Wiki"},"publisher":{"@type":"Organization","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://project-zomboid.gamewikihub.com/skills/electrical"}}</script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -139,9 +135,9 @@
         <li><a href="/privacy-policy" data-r="/privacy-policy">Privacy Policy</a></li>
         <li><a href="/contact" data-r="/contact">Contact</a></li>
       </ul>
-      
-      <aside class="ad-slot ad-half-page" aria-label="Advertisement">
-        <span class="ad-label">Advertisement</span>
+
+      <aside class="ad-slot ad-half-page" aria-label="Advertisements">
+        <span class="ad-label">Advertisements</span>
         <ins class="adsbygoogle"
           style="display:block;"
           data-ad-client="ca-pub-1319817671788428"
@@ -149,51 +145,81 @@
           data-ad-format="auto"
           data-full-width-responsive="true"></ins>
       </aside>
-    
+
     </aside>
       <main id="main">
-      
-      <aside class="ad-slot ad-banner" aria-label="Advertisement">
-        <span class="ad-label">Advertisement</span>
+
+      <aside class="ad-slot ad-banner" aria-label="Advertisements">
+        <span class="ad-label">Advertisements</span>
         <ins class="adsbygoogle"
           style="display:block;width:100%;height:90px;"
           data-ad-client="ca-pub-1319817671788428"
           data-ad-slot="6141169453"
-          
+
           data-full-width-responsive="true"></ins>
       </aside>
-    
+
       <div class="page article">
         <div class="breadcrumb"><a href="/skills">Skills</a> / Electrical</div>
         <h1>Electrical</h1>
-        <h3>Overview</h3><p>Electrical governs generators, hotwiring, electronics dismantling and a range of advanced crafting recipes.</p>
-        <h3>Why It Matters</h3><p>After the grid fails, Electrical is what keeps freezers, lights and tools running via a generator. It also enables hotwiring (alongside Mechanics) for anyone who did not take the Burglar occupation.</p>
-        <h3>Fastest XP Methods</h3><p>Dismantle electronic items — radios, televisions, watches — for steady XP and useful components. Skill magazines unlock the ability to actually connect a generator to a building.</p>
-        <h3>Best Books</h3><p>The Electrical book series, tiered 1 through 5, plus the generator magazine that teaches generator connection specifically.</p>
-        <h3>VHS Priority</h3><p>Electrical VHS tapes give bonus XP; the generator magazine is the genuine priority pickup.</p>
+        <section id="generator" class="generator-guide" aria-labelledby="generator-heading">
+      <h2 id="generator-heading">Generator fuel calculator</h2>
+      <p>Will your freezer stay powered until you get back? Open <strong>Generator Info</strong> in Project Zomboid. Record fuel twice with the same appliances running, without refuelling. Use the in-game clock and fuel percentage, not machine condition.</p>
+      <form id="generator-form">
+        <div class="fuel-grid">
+          <label>Earlier fuel (%)<input type="number" name="startFuel" min="0" max="100" step="0.1" required value="90"></label>
+          <label>Fuel now (%)<input type="number" name="currentFuel" min="0" max="100" step="0.1" required value="78"></label>
+          <label>In-game hours elapsed<input type="number" name="elapsed" min="0.1" step="0.1" required value="6"></label>
+          <label>Reserve to keep (%)<input type="number" name="reserve" min="0" max="100" step="0.1" required value="10"></label>
+        </div>
+        <output aria-live="polite">Example readings give 34 in-game hours to reserve and 39 hours to empty.</output>
+        <button class="btn" type="reset">Restore example</button>
+      </form>
+      <noscript>Enable JavaScript to recalculate the estimate or use the example below.</noscript>
+      <p>At 90% at 06:00 and 78% at noon, the generator has used 12 percentage points in six hours. Divide the fuel above your reserve (78 − 10) by the hourly drop (2). That gives 34 in-game hours. A 24-hour trip leaves about ten hours for delays.</p>
+      <p>The estimate assumes constant use. Rounded readings can make a short test misleading. Measure across several hours, then repeat after adding appliances or changing sandbox settings. Check condition separately before leaving.</p>
+      <h3>Connecting a generator in Build 42</h3>
+      <ol>
+        <li>Check whether your survivor knows how to connect it. If the option is unavailable, read <em>How to Use Generators</em> or reach Electrical 3. Electricians already know the procedure.</li>
+        <li>Place the unit outdoors near the building. Never run it indoors. The in-game exhaust can injure your survivor even in a different room.</li>
+        <li>Right-click the machine, connect it, add fuel with the engine off and start it. Open Generator Info and confirm your stocked freezer is on the list.</li>
+      </ol>
+      <h3>Which freezer should stay on?</h3>
+      <p>In <a href="https://projectzomboid.com/blog/news/2026/12/build-42-23-released/">Build 42.23</a>, you can disconnect an empty fridge or freezer while keeping the full one powered. Before moving your generator or making another fuel trip, disconnect one unused unit. Repeat the test over the same number of hours. If the drop barely changes, check the list for appliances in neighbouring buildings.</p>
+    </section>
+        <h3>Overview</h3><p>Electrical helps with generator connections, repairing equipment and hotwiring cars. A generator can keep a freezer cold when the grid goes down.</p>
+        <h3>Why It Matters</h3><p>A character with Electrical 3 in Build 42 can connect a generator without spending another day hunting for the magazine. You can also read How to Use Generators or start as an Electrician.</p>
+        <h3>Fastest XP Methods</h3><p>Read the Electrical skill book for your level. With a screwdriver, dismantle spare watches and radios as you loot. Set aside a working radio for broadcasts and save electronic scrap for maintenance.</p>
+        <h3>Best Books</h3><p>Electrical skill books boost training. The magazine How to Use Generators teaches a particular interaction. Check the generator menu before making a special trip for either.</p>
+
         <h3>Common Mistakes</h3>
-        <div class="callout warn">Finding a generator but never reading the magazine that lets you hook it up; scrapping electronics for XP without keeping the components you will need later.</div>
-        <h3>Build 42 Changes</h3><p>Build 42 expands crafting and lighting systems; recheck which recipes depend on Electrical in your build.</p>
+        <div class="callout warn">If the freezer has stopped cooling, verify it is connected and listed in Generator Info. Check the machine’s condition as well as its fuel. A full tank cannot compensate for a breakdown.</div>
+
         <h3>Recommended Pairings</h3>
         <div class="chip-list">
           <a class="chip" href="/skills/mechanics">Mechanics</a>
         </div>
-        
+        <nav class="related" aria-label="Related pages">
+      <h3>Related Pages</h3>
+      <div class="related-grid">
+        <a class="related-card" href="/guides/surviving-winter">Surviving winter</a><a class="related-card" href="/vehicles/fuel-guide">Finding fuel</a><a class="related-card" href="/vehicles/how-to-hotwire-cars">Hotwiring cars</a>
+      </div>
+    </nav>
         <aside class="source-notes" aria-label="Sources and update notes">
       <div class="src-head">Sources &amp; Update Notes</div>
       <div class="src-meta">
-        <span><strong>Last updated:</strong> 2026-05-22</span>
-        <span><strong>Build focus:</strong> Build 41 stable + Build 42 unstable notes</span>
+        <span><strong>Last updated:</strong> 2026-12-17</span>
+        <span><strong>Release status:</strong> Build 42.23 stable as of 14 Dec 2026 · Build 41 legacy</span>
       </div>
       <div class="src-checked"><strong>Sources checked:</strong></div>
-      <ul class="src-list"><li><a href="https://store.steampowered.com/app/108600/Project_Zomboid/" target="_blank" rel="noopener noreferrer">Project Zomboid Steam Store</a><span> — Used for the official game description and broad feature categories.</span></li><li><a href="https://projectzomboid.com/blog/" target="_blank" rel="noopener noreferrer">Official Project Zomboid Blog</a><span> — Used for developer updates and roadmap context.</span></li><li><a href="https://pzwiki.net/wiki/Main_Page" target="_blank" rel="noopener noreferrer">Project Zomboid Wiki (community)</a><span> — Cross-referenced for trait, skill, weapon and map details.</span></li></ul>
-      
-      <p class="src-uncertain">Note: Build 42 systems are still changing between unstable patches. Treat exact numbers, recipes and requirements as patch-dependent.</p>
+      <ul class="src-list"><li><a href="https://projectzomboid.com/blog/news/2026/12/build-42-23-released/" target="_blank" rel="noopener noreferrer">The Indie Stone · Build 42.23 release notes</a><span> — Refrigeration controls, save upgrades, multiplayer and branch changes on 14 December 2026.</span></li><li><a href="https://pzwiki.net/wiki/Generator" target="_blank" rel="noopener noreferrer">PZwiki · Generator</a><span> — Setup, fumes and the in-game fuel display.</span></li><li><a href="https://www.zomboidgang.com/help/power" target="_blank" rel="noopener noreferrer">Zomboid Gang · Generators and power in Build 42</a><span> — Connection skills and fuel percentage readings.</span></li></ul>
+
+      <p class="src-uncertain">Check the article date and your save version. Older guides may predate <a href="/patches">Build 42.23</a>.</p>
     </aside>
       </div>
-      
-      <aside class="ad-slot ad-in-article" aria-label="Advertisement">
-        <span class="ad-label">Advertisement</span>
+
+      <aside class="ad-slot ad-in-article" aria-label="Advertisements">
+        <span class="ad-label">Advertisements</span>
         <ins class="adsbygoogle"
           style="display:block;"
           data-ad-client="ca-pub-1319817671788428"
@@ -201,7 +227,7 @@
           data-ad-format="auto"
           data-full-width-responsive="true"></ins>
       </aside>
-    
+
     </main>
       <aside class="right" id="rightNav">
       <h3>Most Searched</h3>
@@ -215,14 +241,14 @@
         <li><a href="/build42/build-42-overview">Build 42 Guide</a></li>
         <li><a href="/guides/surviving-winter">How To Survive Winter</a></li>
       </ul>
-      
+
       <h3>Survivor Tip</h3>
-      <p class="qd">&ldquo;Walk, do not run. Exhaustion kills more survivors than zombies.&rdquo;</p>
+      <p class="qd">&ldquo;Clear your escape route before looting any building.&rdquo;</p>
       <h3>Build 42 News</h3>
-      <p class="qd">Build 42 — Unstable &mdash; the largest update in the game&rsquo;s history. <a href="/patches">Read more.</a></p>
-      
-      <aside class="ad-slot ad-rectangle" aria-label="Advertisement">
-        <span class="ad-label">Advertisement</span>
+      <p class="qd">Build 42.23 · Stable · 2026-12-14. <a href="/patches">See the changes.</a></p>
+
+      <aside class="ad-slot ad-rectangle" aria-label="Advertisements">
+        <span class="ad-label">Advertisements</span>
         <ins class="adsbygoogle"
           style="display:block;"
           data-ad-client="ca-pub-1319817671788428"
@@ -230,7 +256,7 @@
           data-ad-format="auto"
           data-full-width-responsive="true"></ins>
       </aside>
-    
+
     </aside>
     </div>
 

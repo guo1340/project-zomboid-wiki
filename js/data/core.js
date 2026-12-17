@@ -8,7 +8,7 @@
     "defaultDescription": "A practical Project Zomboid survival manual for Build 41 and Build 42 — traits, skills, weapons, vehicles, maps, mods, multiplayer and long-term strategy.",
     "defaultOgImage": "/assets/images/og/default-og.jpg",
     "lastUpdated": "2026-05-22",
-    "buildStatus": "Build 41 stable + Build 42 unstable notes"
+    "buildStatus": "Build 42.23 stable as of 14 Dec 2026 · Build 41 legacy"
   },
   "sourceRegistry": {
     "steamStore": {
@@ -64,6 +64,30 @@
       "url": "https://www.reddit.com/r/projectzomboid/",
       "type": "community",
       "note": "Used for community survival consensus and beginner discussion patterns."
+    },
+    "build4220": {
+      "label": "The Indie Stone · Build 42.20 release notes",
+      "url": "https://projectzomboid.com/blog/news/2026/07/project-zomboid-build-42-20-released/",
+      "type": "official",
+      "note": "Build 42 stable launch on 29 July 2026."
+    },
+    "build4223": {
+      "label": "The Indie Stone · Build 42.23 release notes",
+      "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+      "type": "official",
+      "note": "Refrigeration controls, save upgrades, multiplayer and branch changes on 14 December 2026."
+    },
+    "generator": {
+      "label": "PZwiki · Generator",
+      "url": "https://pzwiki.net/wiki/Generator",
+      "type": "community",
+      "note": "Setup, fumes and the in-game fuel display."
+    },
+    "power42": {
+      "label": "Zomboid Gang · Generators and power in Build 42",
+      "url": "https://www.zomboidgang.com/help/power",
+      "type": "community",
+      "note": "Connection skills and fuel percentage readings."
     }
   },
   "survivorTips": [
@@ -82,27 +106,24 @@
   ],
   "patches": [
     {
-      "version": "Build 42 — Unstable",
-      "date": "2024-12-17",
+      "version": "Build 42.23 · Stable",
+      "date": "2026-12-14",
       "changes": [
-        "Build 42 entered unstable/beta release, beginning the largest content update in the game’s history.",
-        "Crafting overhaul: dramatically expanded recipes, material chains and self-sufficiency systems.",
-        "Animals added as a major new system, including wildlife and the foundations of animal husbandry.",
-        "New wilderness survival depth: hunting, expanded foraging and living off the land.",
-        "Blacksmithing and other deep crafting professions introduced.",
-        "Overhauled lighting and improved animation systems.",
-        "Multiplayer to follow the initial single-player release in a later phase."
-      ]
+        "Urban base owners can disconnect unused fridges and freezers from generator power. Move food into the unit you plan to keep, then measure fuel use again before heading out.",
+        "The developer tested unmodded 42.22 saves. Make a separate backup before opening your world, especially with mods. Steam has no 42.22 rollback branch.",
+        "Players finishing a Build 41 run should read the temporary legacy41backup instructions in the release notes before switching branches.",
+        "Two challenge starts offer different supply problems. In the Woods starts you on a camping trip with smoke approaching. The Bunker starts you in shelter as supplies run low.",
+        "The multiplayer browser now handles unreachable lists more reliably. Try refreshing the list before changing server settings."
+      ],
+      "source": "build4223"
     },
     {
-      "version": "Build 42 — Roadmap Note",
-      "date": "2025-02-01",
+      "version": "Build 42.20 · Stable launch",
+      "date": "2026-07-29",
       "changes": [
-        "Official communications emphasise improved UI support and official mod management as part of Build 42.",
-        "Community discussion centres on long-term survival depth: crafting overhaul, animals and wilderness systems.",
-        "Players are advised that many older mods need updating for Build 42 compatibility.",
-        "Balance and systems are still in flux during the unstable period — verify numbers against your current build."
-      ]
+        "Build 42 moved to the stable branch. Check which version a guide covers before following older Build 41 crafting or character advice."
+      ],
+      "source": "build4220"
     }
   ],
   "pages": {

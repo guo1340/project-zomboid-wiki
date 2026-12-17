@@ -33,15 +33,37 @@
     {
       "id": "electrical",
       "name": "Electrical",
-      "overview": "Electrical governs generators, hotwiring, electronics dismantling and a range of advanced crafting recipes.",
-      "whyItMatters": "After the grid fails, Electrical is what keeps freezers, lights and tools running via a generator. It also enables hotwiring (alongside Mechanics) for anyone who did not take the Burglar occupation.",
-      "fastestXP": "Dismantle electronic items — radios, televisions, watches — for steady XP and useful components. Skill magazines unlock the ability to actually connect a generator to a building.",
-      "bestBooks": "The Electrical book series, tiered 1 through 5, plus the generator magazine that teaches generator connection specifically.",
-      "vhsPriority": "Electrical VHS tapes give bonus XP; the generator magazine is the genuine priority pickup.",
-      "commonMistakes": "Finding a generator but never reading the magazine that lets you hook it up; scrapping electronics for XP without keeping the components you will need later.",
-      "build42Changes": "Build 42 expands crafting and lighting systems; recheck which recipes depend on Electrical in your build.",
+      "overview": "Electrical helps with generator connections, repairing equipment and hotwiring cars. A generator can keep a freezer cold when the grid goes down.",
+      "whyItMatters": "A character with Electrical 3 in Build 42 can connect a generator without spending another day hunting for the magazine. You can also read How to Use Generators or start as an Electrician.",
+      "fastestXP": "Read the Electrical skill book for your level. With a screwdriver, dismantle spare watches and radios as you loot. Set aside a working radio for broadcasts and save electronic scrap for maintenance.",
+      "bestBooks": "Electrical skill books boost training. The magazine How to Use Generators teaches a particular interaction. Check the generator menu before making a special trip for either.",
+      "commonMistakes": "If the freezer has stopped cooling, verify it is connected and listed in Generator Info. Check the machine’s condition as well as its fuel. A full tank cannot compensate for a breakdown.",
       "pairings": [
         "mechanics"
+      ],
+      "lastUpdated": "2026-12-17",
+      "seo": {
+        "title": "Generator runtime calculator and Electrical guide | Project Zomboid",
+        "description": "Estimate in-game hours to refuel from two readings, check your reserve, and learn how to connect a generator and reduce freezer draw in Build 42.23."
+      },
+      "sources": [
+        "build4223",
+        "generator",
+        "power42"
+      ],
+      "related": [
+        {
+          "label": "Surviving winter",
+          "href": "/guides/surviving-winter"
+        },
+        {
+          "label": "Finding fuel",
+          "href": "/vehicles/fuel-guide"
+        },
+        {
+          "label": "Hotwiring cars",
+          "href": "/vehicles/how-to-hotwire-cars"
+        }
       ]
     },
     {

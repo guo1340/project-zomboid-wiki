@@ -304,6 +304,7 @@
     },
     {
       "id": "fuel-guide",
+      "lastUpdated": "2026-12-17",
       "name": "Fuel Guide",
       "intro": "Fuel is not just for cars. It supports generators, loot runs, base relocation and long-term survival. Once the power shuts off, fuel access becomes one of the most important map-control problems you have.",
       "heroAlt": "An abandoned Project Zomboid gas station used for the fuel survival guide",
@@ -333,11 +334,11 @@
         },
         {
           "h": "Gas Station Strategy",
-          "body": "<p>A gas station near your base is valuable, but it also concentrates risk. If zombies gather around the pumps, clearing the area safely matters more than rushing one more refill. Pump fuel works only while the grid holds — stockpile aggressively before the shutoff.</p>"
+          "body": "<p>A gas station near your base is valuable, but it also concentrates risk. If zombies gather around the pumps, clearing the area safely matters more than rushing one more refill. After the grid fails you can power a pump with a generator. Bring enough fuel to start it and to get home if that station runs dry.</p>"
         },
         {
           "h": "Generator Connection",
-          "body": "<p>Fuel matters even more once a generator is involved. If your base depends on refrigeration or lighting, fuel planning stops being optional and becomes routine survival maintenance — see the <a href=\"/skills/electrical\">Electrical</a> skill for connecting one safely.</p>"
+          "body": "<p>Keep the generator outside and check the powered devices before heading out. The <a href=\"/skills/electrical#generator\">generator runtime calculator</a> uses two fuel readings to estimate the time you have before reaching your reserve. Allow extra time for the drive back, a blocked road or a night away.</p>"
         },
         {
           "h": "Beginner Mistake",
@@ -363,7 +364,8 @@
         }
       ],
       "sources": [
-        "steamStore",
+        "generator",
+        "power42",
         "pzwiki"
       ]
     },
