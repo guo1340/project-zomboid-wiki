@@ -216,11 +216,53 @@ function directPageLinks(html) {
   return html.replace(/(<a\b[^>]*?\shref=["'])(\/[\w-]+(?:\/[\w-]+)*)(?=["'?#])/gi, '$1$2/');
 }
 
+const WINTER_ROUTE = "/guides/surviving-winter";
+
+function winterPlan() {
+  function field(name, label, value, min = 0) {
+    return `<label>${label}<input type="number" name="${name}" inputmode="numeric" min="${min}" max="10000" step="1" value="${value}" required></label>`;
+  }
+  return `<section id="winter-plan" aria-labelledby="winter-title">
+          <h2 id="winter-title">Winter supply run planner</h2>
+          <p>How long can you wait out bad weather before you need to turn home? Use in-game hours for the entire outing, including the way back. Measure what your whole group used over a similar 24 hours. Count matching portions of ready-to-eat food and equal bottles of drinking water. Round use up and usable stock down.</p>
+          <div id="winter-controls" hidden>
+            <div class="winter-pair">
+              ${field("trip", "Round trip (h)", 8, 1)}
+              ${field("delay", "Extra delay (h)", 16)}
+              ${field("foodRate", "Portions per day", 6, 1)}
+              ${field("food", "Portions packed", 5)}
+              ${field("waterRate", "Bottles per day", 4, 1)}
+              ${field("water", "Bottles packed", 3)}
+            </div>
+            <label class="winter-check"><input type="checkbox" checked> Keep freezer power in the plan</label>
+            ${field("limit", "Whole hours until generator reserve", 20)}
+            <div class="winter-results">
+              <div role="status" aria-live="polite" aria-atomic="true"></div>
+              <div class="winter-item"></div>
+              <div class="winter-item"></div>
+            </div>
+            <button type="button">Reset example</button>
+          </div>
+          <p>For freezer power, use the <a href="/skills/electrical/#generator">generator calculator</a> with your current load and round the time to reserve down. Leave this check off if power is irrelevant. If you are already below reserve, address that first.</p>
+          <details open>
+            <summary>Why one more bottle may still leave you short</summary>
+            <p>Take an eight-hour trip with a possible 16-hour delay. Suppose the group uses six portions and four bottles per day. Five portions cover 20 hours and three bottles cover 18. That leaves just ten hours for delays. One more bottle brings water to 24 hours, but food and the example generator reserve both run out of budget at 20. Pack a sixth portion and extend the power window by four hours to fit the full day.</p>
+            <p>These are sample budgets for Build 42 planning. Divide packed units by daily use, multiply by 24 and round down to full hours. Take the shortest window, including power if selected. To find required units, multiply daily use by total hours, divide by 24 and round up. This assumes constant use, no spoilage, no resupply and a working generator. Cold exposure, nutrition, carry weight and actual meal timing still need separate checks.</p>
+          </details>
+        </section>`;
+}
+
 function buildPage(template, route) {
   const rendered = renderRoute(route);
   let html = template.replace(/\s*<script defer src="\/js\/hub-news\.js"><\/script>/g, '');
   if (route === '/') {
     html = html.replace('</body>', '  <script defer src="/js/hub-news.js"></script>\n  </body>');
+  }
+  if (route === WINTER_ROUTE) {
+    const firstSection = rendered.main.indexOf("<h3>");
+    if (firstSection < 0) throw new Error("Missing winter guide introduction");
+    rendered.main = rendered.main.slice(0, firstSection) + winterPlan() + rendered.main.slice(firstSection);
+    html = html.replace('</head>', '<link rel="stylesheet" href="/css/winter-plan.css">\n    <script defer src="/js/winter-plan.js"></script>\n  </head>');
   }
   if (['/about', '/privacy-policy', '/contact'].includes(route)) {
     html = html.replace(/<script\s+async\s+src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/, '');
