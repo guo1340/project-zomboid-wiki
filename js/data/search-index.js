@@ -162,7 +162,7 @@
       "href": "/occupations/engineer"
     },
     {
-      "title": "Unemployed",
+      "title": "Custom Occupation (Unemployed)",
       "sub": "Occupation",
       "href": "/occupations/unemployed"
     },

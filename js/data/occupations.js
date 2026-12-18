@@ -197,26 +197,64 @@
     },
     {
       "id": "unemployed",
-      "name": "Unemployed",
+      "name": "Custom Occupation (Unemployed)",
       "beginnerFriendly": "High",
-      "cost": "+8",
-      "tone": "Unemployed is not a weakness — it is 8 free points and total freedom to design the survivor you actually want.",
-      "summary": "No occupation bonus, but the largest trait-point budget in the game.",
+      "cost": "+8 available",
+      "tone": "Looking for Unemployed? Choose Custom Occupation in the English character creator.",
+      "summary": "Start with eight points in Build 42.23. Compare two ways to spend them without taking a negative trait.",
+      "lastUpdated": "2026-12-18",
+      "buildStatus": "Stable 42.23, unmodded PC with zero extra points",
+      "seo": {
+        "title": "Custom Occupation (Unemployed) | Project Zomboid Build 42.23",
+        "description": "Find Unemployed under Custom Occupation. Compare two eight-point builds and check why a trait combination leaves you short in Project Zomboid 42.23."
+      },
       "bonuses": [
-        "+8 trait points to spend however you choose",
-        "No skill bonuses, no fixed identity — full customisation"
+        "Custom Occupation adds eight points to your trait budget.",
+        "The game uses unemployed as its internal occupation ID."
       ],
       "sections": [
         {
-          "h": "Why Veterans Pick It",
-          "body": "<p>An occupation bonus is just pre-spent points in a fixed direction. Unemployed hands you those points raw, so you can build precisely the trait spread your playstyle needs — combat, stealth, crafting, or a balanced generalist.</p>"
+          "h": "Two ways to spend eight points",
+          "body": "<p><strong>For a physical start</strong>, pick Fit for six points and Fast Reader for two. Fit adds two levels of Fitness. Fast Reader cuts the time you spend reading books. You finish with 8 − 6 − 2 = 0 points.</p><p><strong>For a learning start</strong>, swap Fit for Fast Learner. It also costs six points and increases experience gains. Keep Fast Reader if you want the shorter reading time too. You spend the same eight points and give up the extra Fitness.</p>"
         },
         {
-          "h": "Suggested Spends",
-          "body": "<p>A common, strong package: Athletic, Strong and Keen Hearing for survivability, partly funded by efficient negative traits like Smoker and Weak Stomach. The result outperforms many fixed occupations for players who know what they want.</p>"
+          "h": "Why can’t I take both six-point traits?",
+          "body": "<p>Remove Fast Reader and try Fit plus Fast Learner. The balance is now 8 − 6 − 6 = −4. You need at least zero to proceed. If you want to avoid drawbacks, remove one of the two and leave the remaining two points unspent, or use them on a cheaper trait.</p><p>If your starting total differs, clear your trait choices and check the balance with Custom Occupation selected. Use that number in place of eight. A trait conflict is a separate problem. For example, Fast Reader and Slow Reader exclude each other even if the numbers balance.</p>"
         }
       ],
-      "verdict": "Excellent for players who understand the trait system; the 8 points are worth more than most occupation bonuses."
+      "verdict": "I’d start with Fit if you want a guaranteed Fitness bonus. Choose Fast Learner instead if your priority is gaining experience. Both examples leave the character creator at zero points.",
+      "related": [
+        {
+          "href": "/traits",
+          "label": "Compare trait costs"
+        },
+        {
+          "href": "/contact",
+          "label": "Report a correction"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pindrop.gg/project-zomboid/traits",
+          "label": "PinDrop character planner",
+          "note": "Build 42.23 prices, selection rules and effects."
+        },
+        {
+          "url": "https://pzwiki.net/wiki/Custom_Occupation",
+          "label": "PZwiki · Custom Occupation",
+          "note": "English name and internal ID in 42.20.4."
+        },
+        {
+          "url": "https://justgameguides.com/game/project-zomboid/traits",
+          "label": "Just Game Guides · Traits",
+          "note": "Earlier Build 42 trait prices and reading conflict."
+        },
+        {
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "label": "The Indie Stone",
+          "note": "Build 42.23 release."
+        }
+      ]
     }
   ]
 });})();

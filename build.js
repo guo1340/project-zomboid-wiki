@@ -272,6 +272,8 @@ function sitemapFreq(route) {
 }
 
 function routeLastmod(route) {
+  const occupation = D.occupations.find((o) => route === "/occupations/" + o.id);
+  if (occupation && occupation.lastUpdated) return occupation.lastUpdated;
   if (route === "/traits") return "2026-12-18";
   const trait = D.traits.find((t) => route === "/traits/" + t.id);
   if (trait && trait.lastUpdated) return trait.lastUpdated;
