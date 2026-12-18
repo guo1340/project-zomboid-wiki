@@ -307,6 +307,8 @@
       { href: '/vehicles/how-to-hotwire-cars', t: 'How To Hotwire Cars' },
       { href: '/maps/best-base-locations', t: 'Best Base Locations' },
       { href: '/weapons', t: 'Best Weapons' },
+      { href: '/weapons/crowbar/', t: 'Crowbar · Check what you can open' },
+      { href: '/weapons/axe/', t: 'Axes · Compare carry weight' },
       { href: '/build42/build-42-overview', t: 'Build 42 Guide' },
       { href: '/skills/carpentry', t: 'Carpentry Guide' },
       { href: '/guides/helicopter-event', t: 'How Helicopter Events Work' },
