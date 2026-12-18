@@ -277,7 +277,8 @@ function routeLastmod(route) {
   if (trait && trait.lastUpdated) return trait.lastUpdated;
   if (['/weapons', '/weapons/crowbar', '/weapons/axe', '/weapons/baseball-bat'].includes(route)) return '2026-12-17';
   if (['/vehicles', '/vehicles/how-to-hotwire-cars', '/vehicles/vehicle-maintenance', '/vehicles/towing-guide'].includes(route)) return '2026-12-17';
-  if (['/', '/patches', '/contact', '/skills/electrical', '/guides/surviving-winter', '/build42', '/build42/build-42-overview', '/vehicles/fuel-guide'].includes(route)) return '2026-12-17';
+  if (route === '/skills/electrical') return '2026-12-18';
+  if (['/', '/patches', '/contact', '/guides/surviving-winter', '/build42', '/build42/build-42-overview', '/vehicles/fuel-guide'].includes(route)) return '2026-12-17';
   if (['/guides', '/guides/first-day-survival', '/guides/common-beginner-mistakes', '/guides/first-week', '/guides/how-infection-works', '/guides/helicopter-event', '/guides/long-term-survival'].includes(route)) return '2026-12-17';
   return "2026-05-22";
 }

@@ -41,10 +41,10 @@
       "pairings": [
         "mechanics"
       ],
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-18",
       "seo": {
         "title": "Generator runtime calculator and Electrical guide | Project Zomboid",
-        "description": "Estimate in-game hours to refuel from two readings, check your reserve, and learn how to connect a generator and reduce freezer draw in Build 42.23."
+        "description": "Estimate fuel on return from two Generator Info readings. Plan a turnaround time, check your reserve and reduce freezer draw in Project Zomboid Build 42.23."
       },
       "sources": [
         "build4223",

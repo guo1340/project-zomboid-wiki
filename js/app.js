@@ -653,17 +653,25 @@
           <label>Fuel now (%)<input type="number" name="currentFuel" min="0" max="100" step="0.1" required value="78"></label>
           <label>In-game hours elapsed<input type="number" name="elapsed" min="0.1" max="1000000" step="0.1" required value="6"></label>
           <label>Reserve to keep (%)<input type="number" name="reserve" min="0" max="100" step="0.1" required value="10"></label>
+          <label>Round trip (in-game hours)<input type="number" name="trip" min="0" max="1000000" step="0.1" required value="24"></label>
         </div>
         <output aria-live="polite">Example readings give 34 in-game hours to reserve and 39 hours to empty.</output>
         <button class="btn" type="reset">Restore example</button>
       </form>
       <noscript>Enable JavaScript to recalculate the estimate or use the example below.</noscript>
       <p>Suppose fuel drops from 90% at 06:00 to 78% at noon. That works out to 12 ÷ 6 = 2 percentage points per in-game hour. With a 10% reserve, you have (78 − 10) ÷ 2 = <strong>34 hours</strong> before refuelling, or 78 ÷ 2 = 39 hours until empty. A 24-hour trip leaves about ten hours before you reach the reserve.</p>
-      <p>This estimate assumes steady use and a working generator. Times round down to tenths of an hour. Small changes in rounded fuel readings can skew the result. Measure again after changing appliances or sandbox settings, and check condition separately before leaving.</p>
+      <p>This estimate assumes steady use and a working generator. Multiply the hourly drop by the trip length, then subtract that from your current fuel. The calculator checks the reserve before rounding times and fuel down to tenths. Small changes in rounded readings can skew the result. Measure again after changing appliances or sandbox settings, and check condition separately before leaving.</p>
+      <h3>When should you turn back?</h3>
+      <p>Count the whole outing from your second reading until you can refuel. In the example, leaving at noon gives you until 22:00 the following day to reach the generator with 10% left. Work backwards from that deadline.</p>
+      <ul>
+        <li><strong>Allow for a detour.</strong> Set aside four hours for delays. Your target return becomes 18:00 the next day.</li>
+        <li><strong>Protect the drive home.</strong> If the return takes eight hours, leave the loot site by 10:00 the next day. That leaves 22 hours from departure for the outward drive, sleep and looting combined.</li>
+        <li><strong>Test a longer stop.</strong> Enter 36 hours for the round trip. The tank would still have 6% left, but you would reach your reserve two hours before getting back. Shorten the trip or refuel first.</li>
+      </ul>
       <h3>Connecting a generator in Build 42</h3>
       <ol>
         <li>Check whether your survivor knows how to connect it. Electricians start with this knowledge. Reading <em>How to Use Generators</em> also teaches it. The skill route at Electrical 3 was added in Build 42.12.</li>
-        <li>Place the unit outdoors near the building. Running one indoors can hurt survivors in that building.</li>
+        <li>Place the unit in the open near the building. Even a roofed porch can trigger the toxic fumes warning. Check Generator Info and move the unit if you see that warning.</li>
         <li>Right-click the machine, connect it, add fuel with the engine off and start it. Open Generator Info and confirm your stocked freezer is on the list.</li>
       </ol>
       <h3>Which freezer should stay on?</h3>
@@ -677,10 +685,10 @@
     const result = form.querySelector('output');
     function calculate() {
       if (!form.checkValidity()) {
-        result.textContent = 'Enter 0 to 100% for fuel and reserve, and 0.1 to 1,000,000 in-game hours. Use up to one decimal place.';
+        result.textContent = 'Enter 0 to 100% for fuel and reserve. Use 0.1 to 1,000,000 hours elapsed and 0 to 1,000,000 hours away. Use up to one decimal place.';
         return;
       }
-      const { startFuel, currentFuel, elapsed, reserve } = form.elements;
+      const { startFuel, currentFuel, elapsed, reserve, trip } = form.elements;
       // Integer tenths keep threshold decisions exact. The largest product is 10^10.
       const tenths = field => Math.round(field.valueAsNumber * 10);
       const remaining = tenths(currentFuel);
@@ -703,7 +711,19 @@
       const refill = remaining <= target
         ? 'Refuel now. You have reached your reserve.'
         : `Estimated time to reserve is ${duration(remaining - target)}.`;
-      result.textContent = `${refill} Estimated time to empty is ${duration(remaining)}.`;
+      const balance = remaining * elapsedTenths - drop * tenths(trip);
+      const atReserve = target * elapsedTenths;
+      let plan = '';
+      if (remaining > target) {
+        if (balance <= 0) plan = ' The tank would run dry by your return.';
+        else {
+          const fuel = Math.floor(balance / elapsedTenths) / 10;
+          const estimate = fuel < 0.1 ? 'under 0.1' : fuel;
+          const status = balance > atReserve ? 'above reserve' : balance === atReserve ? 'at reserve' : 'below reserve';
+          plan = ` Estimated fuel on return: ${estimate}% (${status}).`;
+        }
+      }
+      result.textContent = `${refill} Estimated time to empty is ${duration(remaining)}.${plan}`;
     }
     form.addEventListener('input', calculate);
     form.addEventListener('reset', () => setTimeout(calculate, 0));

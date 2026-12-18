@@ -6,22 +6,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- pzw:head -->
     <title>Generator runtime calculator and Electrical guide | Project Zomboid</title>
-    <meta name="description" content="Estimate in-game hours to refuel from two readings, check your reserve, and learn how to connect a generator and reduce freezer draw in Build 42.23." />
+    <meta name="description" content="Estimate fuel on return from two Generator Info readings. Plan a turnaround time, check your reserve and reduce freezer draw in Project Zomboid Build 42.23." />
     <meta name="keywords" content="project zomboid, project zomboid wiki, project zomboid electrical, project zomboid skills" />
     <link rel="canonical" href="https://project-zomboid.gamewikihub.com/skills/electrical/" />
     <meta property="og:site_name" content="Project Zomboid Survival Wiki" />
     <meta property="og:title" content="Generator runtime calculator and Electrical guide | Project Zomboid" />
-    <meta property="og:description" content="Estimate in-game hours to refuel from two readings, check your reserve, and learn how to connect a generator and reduce freezer draw in Build 42.23." />
+    <meta property="og:description" content="Estimate fuel on return from two Generator Info readings. Plan a turnaround time, check your reserve and reduce freezer draw in Project Zomboid Build 42.23." />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://project-zomboid.gamewikihub.com/skills/electrical/" />
     <meta property="og:image" content="https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Generator runtime calculator and Electrical guide | Project Zomboid" />
-    <meta name="twitter:description" content="Estimate in-game hours to refuel from two readings, check your reserve, and learn how to connect a generator and reduce freezer draw in Build 42.23." />
+    <meta name="twitter:description" content="Estimate fuel on return from two Generator Info readings. Plan a turnaround time, check your reserve and reduce freezer draw in Project Zomboid Build 42.23." />
     <meta name="twitter:image" content="https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg" />
     <!-- /pzw:head -->
     <!-- pzw:jsonld -->
-    <script type="application/ld+json" id="pzw-jsonld">{"@context":"https://schema.org","@type":"Article","headline":"Electrical","description":"Estimate in-game hours to refuel from two readings, check your reserve, and learn how to connect a generator and reduce freezer draw in Build 42.23.","image":"https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg","url":"https://project-zomboid.gamewikihub.com/skills/electrical/","datePublished":"2026-05-22","dateModified":"2026-12-17","author":{"@type":"Organization","name":"Project Zomboid Survival Wiki"},"publisher":{"@type":"Organization","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://project-zomboid.gamewikihub.com/skills/electrical/"}}</script>
+    <script type="application/ld+json" id="pzw-jsonld">{"@context":"https://schema.org","@type":"Article","headline":"Electrical","description":"Estimate fuel on return from two Generator Info readings. Plan a turnaround time, check your reserve and reduce freezer draw in Project Zomboid Build 42.23.","image":"https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg","url":"https://project-zomboid.gamewikihub.com/skills/electrical/","datePublished":"2026-05-22","dateModified":"2026-12-18","author":{"@type":"Organization","name":"Project Zomboid Survival Wiki"},"publisher":{"@type":"Organization","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://project-zomboid.gamewikihub.com/skills/electrical/"}}</script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -171,17 +171,25 @@
           <label>Fuel now (%)<input type="number" name="currentFuel" min="0" max="100" step="0.1" required value="78"></label>
           <label>In-game hours elapsed<input type="number" name="elapsed" min="0.1" max="1000000" step="0.1" required value="6"></label>
           <label>Reserve to keep (%)<input type="number" name="reserve" min="0" max="100" step="0.1" required value="10"></label>
+          <label>Round trip (in-game hours)<input type="number" name="trip" min="0" max="1000000" step="0.1" required value="24"></label>
         </div>
         <output aria-live="polite">Example readings give 34 in-game hours to reserve and 39 hours to empty.</output>
         <button class="btn" type="reset">Restore example</button>
       </form>
       <noscript>Enable JavaScript to recalculate the estimate or use the example below.</noscript>
       <p>Suppose fuel drops from 90% at 06:00 to 78% at noon. That works out to 12 ÷ 6 = 2 percentage points per in-game hour. With a 10% reserve, you have (78 − 10) ÷ 2 = <strong>34 hours</strong> before refuelling, or 78 ÷ 2 = 39 hours until empty. A 24-hour trip leaves about ten hours before you reach the reserve.</p>
-      <p>This estimate assumes steady use and a working generator. Times round down to tenths of an hour. Small changes in rounded fuel readings can skew the result. Measure again after changing appliances or sandbox settings, and check condition separately before leaving.</p>
+      <p>This estimate assumes steady use and a working generator. Multiply the hourly drop by the trip length, then subtract that from your current fuel. The calculator checks the reserve before rounding times and fuel down to tenths. Small changes in rounded readings can skew the result. Measure again after changing appliances or sandbox settings, and check condition separately before leaving.</p>
+      <h3>When should you turn back?</h3>
+      <p>Count the whole outing from your second reading until you can refuel. In the example, leaving at noon gives you until 22:00 the following day to reach the generator with 10% left. Work backwards from that deadline.</p>
+      <ul>
+        <li><strong>Allow for a detour.</strong> Set aside four hours for delays. Your target return becomes 18:00 the next day.</li>
+        <li><strong>Protect the drive home.</strong> If the return takes eight hours, leave the loot site by 10:00 the next day. That leaves 22 hours from departure for the outward drive, sleep and looting combined.</li>
+        <li><strong>Test a longer stop.</strong> Enter 36 hours for the round trip. The tank would still have 6% left, but you would reach your reserve two hours before getting back. Shorten the trip or refuel first.</li>
+      </ul>
       <h3>Connecting a generator in Build 42</h3>
       <ol>
         <li>Check whether your survivor knows how to connect it. Electricians start with this knowledge. Reading <em>How to Use Generators</em> also teaches it. The skill route at Electrical 3 was added in Build 42.12.</li>
-        <li>Place the unit outdoors near the building. Running one indoors can hurt survivors in that building.</li>
+        <li>Place the unit in the open near the building. Even a roofed porch can trigger the toxic fumes warning. Check Generator Info and move the unit if you see that warning.</li>
         <li>Right-click the machine, connect it, add fuel with the engine off and start it. Open Generator Info and confirm your stocked freezer is on the list.</li>
       </ol>
       <h3>Which freezer should stay on?</h3>
@@ -208,7 +216,7 @@
         <aside class="source-notes" aria-label="Sources and update notes">
       <div class="src-head">Sources &amp; Update Notes</div>
       <div class="src-meta">
-        <span><strong>Last updated:</strong> 2026-12-17</span>
+        <span><strong>Last updated:</strong> 2026-12-18</span>
         <span><strong>Release status:</strong> Build 42.23 stable as of 14 Dec 2026 · Build 41 legacy</span>
       </div>
       <div class="src-checked"><strong>Sources checked:</strong></div>
