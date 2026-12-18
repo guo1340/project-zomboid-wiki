@@ -952,17 +952,26 @@
      BUILD 42 HUB
      ============================================================ */
   function renderBuild42List() {
+    const questions = {
+      'build-42-overview': 'What should you check before opening an older save?',
+      'blacksmithing': 'Where should you set up a forge?',
+      'crafting-overhaul': 'Which tools and stations does your next project need?'
+    };
     main.innerHTML = `
       ${adSlot('banner')}
       <div class="page">
         <h1>Build 42 Hub</h1>
         <div class="breadcrumb">Home / Build 42</div>
-        <p>Build 42.23 reached the stable branch on 14 December 2026. Before loading a modded world, review <a href="/patches">save compatibility and branch changes</a>. If you live near other buildings, try disconnecting unused fridges and checking the <a href="/skills/electrical#generator">generator runtime calculator</a>.</p>
+        <p>Build 42.23 reached the stable branch on 14 December 2026. Choose your next step based on the world you are playing.</p>
+        <ul>
+          <li><strong>Returning to an older save?</strong> Make a separate backup. The developers tested unmodded 42.22 saves. If you use mods, check compatibility before opening the world. Read the <a href="/patches">branch changes</a> and <a href="https://projectzomboid.com/blog/news/2026/12/build-42-23-released/">official release notes</a>.</li>
+          <li><strong>Leaving a stocked freezer at home?</strong> Disconnect unused fridges and freezers from generator power. Check the remaining load in Generator Info, then take fresh readings for the <a href="/skills/electrical/#generator">generator runtime calculator</a>. Old readings include appliances you removed.</li>
+        </ul>
         <div class="cards">
           ${D.build42.map((b) => `
             <a class="card" href="/build42/${esc(b.id)}/">
               <h4>${esc(b.name)}</h4>
-              <p>${esc(b.intro)}</p>
+              <p>${esc(questions[b.id] || b.intro)}</p>
             </a>`).join('')}
         </div>
       </div>
@@ -982,7 +991,7 @@
         <p class="lore">${esc(b.intro)}</p>
         <p class="callout build42">Playing on Build 42.23? Check the <a href="/patches">save and branch notes</a> before updating an older world.</p>
         ${sectionsHTML(b.sections)}
-        ${tipBox()}
+        ${tipBox(b.fieldNote)}
         ${relatedBlock(b)}
         ${sourceNotes(b)}
       </div>

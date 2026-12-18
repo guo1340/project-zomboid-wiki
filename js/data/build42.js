@@ -44,27 +44,57 @@
     {
       "id": "animals-hunting",
       "name": "Animals & Hunting",
-      "intro": "The animal system is the headline feature of Build 42, turning the wilderness into a renewable pantry for survivors who learn to read it.",
+      "intro": "Read deer tracks in Search mode, decide whether to carry a carcass back to a butcher hook and check freezer power before another trip.",
       "sections": [
         {
-          "h": "Hunting Basics",
-          "body": "<p>Hunting means locating wildlife, closing the distance without spooking it, and killing it cleanly for meat and materials. A rifle reaches out at range; traps work while you do other things. Either way, hunting is a real, repeatable food source.</p>"
+          "h": "Follow the direction of travel",
+          "body": "<p>Look for large-animal paths in the countryside. If you play Custom Sandbox, check Animal Paths Chance before counting on a particular route. Turn on Search mode and look for footprints. They show the direction the group travelled. Droppings can confirm activity along the way.</p><p>In the Build 42.20.4 deer reference, a new tracker can see footprints and droppings. At Tracking 1, grazed vegetation suggests feeding and flattened plants suggest resting. Until Tracking 4, a deer clue only identifies a large animal. Follow a direction before assuming which animal left the sign.</p><p>Deer flee when they detect a person. If a mortally wounded deer runs, check for a blood trail before moving on. A trail can lead you to the carcass.</p>"
         },
         {
-          "h": "Tracking",
-          "body": "<p>Animals leave signs. Learning to read tracks and movement turns aimless wandering into a directed hunt — the difference between hoping to find food and going to get it.</p>"
+          "h": "Go straight home or process the carcass here?",
+          "body": "<p>The Build 42.20.4 butchering reference reports that a carcass starts losing potential yield after 12 game hours. That concerns the number of parts you may get. It does not tell you when the meat will spoil.</p><p>Suppose the deer fell at 08:00. The 12-hour mark is 20:00. At 14:00 you have six hours left. A four-hour trip home and one hour set aside for processing put you at 19:00. Adding a two-hour stop pushes that to 21:00. These are example travel and work times.</p><p>For a carcass that fits the butcher hook, going straight home lets you use the hook for more parts and remove the hide separately. If the return route is blocked, consider ground butchering while the carcass is fresh. Animal size, skill and damage from roadkill can change the result.</p>"
         },
         {
-          "h": "Traps",
-          "body": "<p>Traps catch small game passively. They are low-effort, low-risk food that keeps producing while you build, farm or sleep — an ideal complement to active hunting.</p>"
+          "h": "Check the stocked freezer before leaving again",
+          "body": "<p>When the grid goes down, right-click your running generator and open Generator Info. Check that the freezer holding the meat appears among the loads. In Build 42.23 you can disconnect unused fridges and freezers. Leave the stocked one connected and check its contents.</p><p>Look for the frozen label on the item. The Build 42.20 food reference distinguishes fully frozen food, whose decay pauses, from refrigerated food, which still ages. Check again after a power interruption.</p><p>After changing the load, take two new fuel percentage readings with the same appliances running and note how many game hours passed. Use the <a href=\"/skills/electrical/#generator\">generator fuel calculator</a> to budget for the whole trip back. Check condition separately.</p>"
+        }
+      ],
+      "lastUpdated": "2026-12-18",
+      "buildStatus": "Build 42.23 stable. Unmodded single-player. Animal and food references cover earlier Build 42 versions.",
+      "fieldNote": "Before taking another trail, check when the first carcass fell and how long it will take to get home.",
+      "sidebarTip": "Check for the frozen label on the food itself. A freezer full of meat still needs power.",
+      "related": [
+        {
+          "label": "Generator runtime",
+          "href": "/skills/electrical/#generator"
         },
         {
-          "h": "Meat Preservation",
-          "body": "<p>Fresh meat spoils. Preserving it — through curing, smoking or freezing on a generator-backed freezer — is what converts a successful hunt into a winter food reserve instead of a meal that rots.</p>"
+          "label": "Winter travel",
+          "href": "/guides/surviving-winter/"
+        }
+      ],
+      "sources": [
+        "build4223",
+        "generator",
+        {
+          "label": "PZwiki · Deer",
+          "url": "https://pzwiki.net/wiki/Deer",
+          "note": "Tracking clues and deer behavior in 42.20.4."
         },
         {
-          "h": "Danger Levels",
-          "body": "<p>Not all wildlife is harmless. Some animals can hurt you, and the wilderness still hides zombies. Treat a hunt as a trip into dangerous ground: stay aware, and do not tunnel-vision on the prey.</p>"
+          "label": "PZwiki · Butchering",
+          "url": "https://pzwiki.net/wiki/Butchering",
+          "note": "Ground processing, hooks and the 12-hour yield threshold in 42.20.4."
+        },
+        {
+          "label": "PZwiki · Food",
+          "url": "https://pzwiki.net/wiki/Food",
+          "note": "Frozen food and refrigeration in 42.20.0."
+        },
+        {
+          "label": "Zomboid Gang · Generator display",
+          "url": "https://www.zomboidgang.com/help/power",
+          "note": "Percentage display only. Server settings vary."
         }
       ]
     },
