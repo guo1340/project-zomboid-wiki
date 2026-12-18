@@ -343,40 +343,60 @@
       "id": "surviving-winter",
       "category": "advanced",
       "title": "How To Survive Winter",
-      "tagline": "Winter does not chase you. It just waits for the unprepared to run out of calories.",
-      "summary": "Cold raises your calorie burn, farming stalls, and fuel planning becomes a survival skill in its own right.",
+      "tagline": "Before a winter supply run, pack dry clothes and check whether your freezer can stay powered if you have to spend the night away.",
+      "summary": "Compare winter layers, respond to wet clothing and calculate a delayed return with two generator readings.",
       "sections": [
         {
-          "h": "Calories",
-          "body": "<p>Cold weather increases how fast you burn calories. A survivor who maintained weight comfortably in autumn can slide into underweight territory in winter doing the same activities. Going into the cold months you want a calorie surplus banked as body weight and a deep pantry of shelf-stable food.</p>"
+          "h": "Pick layers for the route",
+          "body": "<p>For a long walk across exposed ground, compare insulation and wind resistance. Insulation helps retain body heat. Wind resistance reduces heat loss from wind chill. For a wet trip, check water resistance too. A warm coat that soaks through can lose much of its insulating value.</p><p>Choose a building on the route where you could stop and dry off. Leave a spare outfit there or carry one. For a trip that could stretch overnight, pack food you can eat without returning to base.</p>"
         },
         {
-          "h": "Insulation",
-          "body": "<p>Layered, warm clothing is not cosmetic. The cold moodle slows you, hurts your mood, and at the extreme end causes real harm. Hats, gloves, a warm jacket and proper trousers should be assembled long before the first frost — looting for a coat while already freezing is a bad position to be in.</p>"
+          "h": "Wet even without rain?",
+          "body": "<p>Exertion can make your survivor sweat. If the Wet moodle appears after a sprint, check your clothes before adding another layer. Stop indoors, dry your survivor with a bath towel or dish towel and swap soaked garments for dry ones.</p><p>If you are still getting colder, stay inside and put on warmer clothing. In a working vehicle, check the temperature control. Air conditioning can make the problem worse, while the heater can help you warm up. Turn back if the cold warning keeps worsening.</p>"
         },
         {
-          "h": "Farming Problems",
-          "body": "<p>Most crops will not grow through winter, so the farm that fed you all autumn goes quiet. Plan for that gap. Either bank a preserved-food reserve from your autumn harvest or lean on winter-viable food sources rather than expecting the garden to carry you.</p>"
+          "h": "Keep one fridge running while you travel",
+          "body": "<p>In Build 42.23 you can disconnect unused fridges and freezers from a generator. Move the food you want to keep into one unit first, then confirm it still has power. Keep the generator in the open. Even a roofed porch can trigger the game’s toxic fumes warning.</p><p>Right-click the generator and open Generator Info. Record the fuel percentage and in-game time twice under the same load. Check the condition separately. A fuel estimate assumes the machine keeps working.</p>"
         },
         {
-          "h": "Fishing And Foraging Changes",
-          "body": "<p>Foraging yields drop sharply in winter and the forage categories shift. Fishing remains one of the more reliable cold-weather protein sources if you set up near water. Build 42's expanded wilderness systems make hunting a genuine winter food strategy — see the Animals &amp; Hunting page.</p>"
-        },
-        {
-          "h": "Generator Usage",
-          "body": "<p>Keep the generator outdoors. Running it inside fills your shelter with toxic fumes in Project Zomboid. In Build 42.23 you can disconnect unused fridges and freezers. Move winter food into the unit you want to keep, then confirm that unit still has power.</p><p>Take two fuel readings several in-game hours apart. Use the <a href=\"/skills/electrical#generator\">generator runtime calculator</a> to decide whether a supply trip leaves enough fuel for an overnight delay.</p>"
-        },
-        {
-          "h": "Fuel Planning",
-          "body": "<p>Winter fuel demand is real: generators, vehicle heating, and the simple need to drive to distant loot. Siphon and stockpile fuel through autumn. Running dry in February, miles from a pump, with a freezer full of thawing meat, is a self-inflicted disaster.</p>"
+          "h": "Can you afford an overnight delay?",
+          "body": "<p>Suppose the gauge reads 44% at 08:00 and 40% at 16:00. That is a drop of four percentage points in eight game hours, or half a point per hour. You leave at 16:00 and choose to keep a 30% reserve.</p><ul><li><strong>Eight-hour round trip.</strong> You would use four more points and return at midnight with about 36%.</li><li><strong>Sixteen extra hours away.</strong> A 24-hour absence uses twelve points and leaves about 28%, two points below your chosen reserve.</li></ul><p>You can spend ten points before reaching the reserve. At half a point per hour, that gives you 20 hours away. If you expect the longer trip, refuel first with the generator switched off, or shorten your route. Use the <a href=\"/skills/electrical#generator\">generator runtime calculator</a> with your own readings.</p>"
         }
       ],
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-18",
       "sources": [
         "build4223",
         "generator",
-        "pzwiki"
-      ]
+        {
+          "label": "PZwiki · Clothing",
+          "url": "https://pzwiki.net/wiki/Clothing",
+          "note": "Insulation, wind and water resistance in 42.18."
+        },
+        {
+          "label": "PZwiki · Wet",
+          "url": "https://pzwiki.net/wiki/Wet",
+          "note": "Sweat, towels and reduced insulation in 42.12."
+        },
+        {
+          "label": "PZwiki · Hypothermia",
+          "url": "https://pzwiki.net/wiki/Hypothermia",
+          "note": "Cold warning and ways to get warm in 42.12."
+        },
+        {
+          "label": "PZwiki · Vehicle",
+          "url": "https://pzwiki.net/wiki/Vehicle",
+          "note": "Heating controls in 42.16."
+        },
+        {
+          "label": "Zomboid Gang · Generator display",
+          "url": "https://www.zomboidgang.com/help/power",
+          "note": "Percentage display only. Server settings may differ."
+        }
+      ],
+      "buildStatus": "Build 42 winter planning · Refrigeration controls added in 42.23",
+      "modNote": "The clothing and moodle references cover earlier Build 42 revisions. The fuel numbers in this guide are hypothetical and assume steady demand.",
+      "sidebarTip": "Keep a dry change of clothes at the place where you might spend the night.",
+      "fieldNote": "If you change the electrical load, take a new pair of readings before planning a longer trip."
     },
     {
       "id": "long-term-survival",
