@@ -272,7 +272,7 @@ function sitemapFreq(route) {
 }
 
 function routeLastmod(route) {
-  if (route === '/guides' || route === '/guides/surviving-winter') return '2026-12-18';
+  if (route === '/' || route === '/guides' || route === '/guides/surviving-winter') return '2026-12-18';
   const occupation = D.occupations.find((o) => route === "/occupations/" + o.id);
   if (occupation && occupation.lastUpdated) return occupation.lastUpdated;
   const skill = D.skills.find((s) => route === "/skills/" + s.id);
@@ -284,7 +284,7 @@ function routeLastmod(route) {
   if (route === '/vehicles/how-to-hotwire-cars') return '2026-12-18';
   if (['/vehicles', '/vehicles/vehicle-maintenance', '/vehicles/towing-guide'].includes(route)) return '2026-12-17';
   if (route === '/skills/electrical') return '2026-12-18';
-  if (['/', '/patches', '/contact', '/build42', '/build42/build-42-overview', '/vehicles/fuel-guide'].includes(route)) return '2026-12-17';
+  if (['/patches', '/contact', '/build42', '/build42/build-42-overview', '/vehicles/fuel-guide'].includes(route)) return '2026-12-17';
   if (['/guides/first-day-survival', '/guides/common-beginner-mistakes', '/guides/first-week', '/guides/how-infection-works', '/guides/helicopter-event', '/guides/long-term-survival'].includes(route)) return '2026-12-17';
   return "2026-05-22";
 }

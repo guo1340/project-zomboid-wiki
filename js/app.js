@@ -302,11 +302,11 @@
       { href: '/guides/common-beginner-mistakes/', t: 'Loot runs · Heavy load, exertion and tiredness' },
       { href: '/guides/first-week/', t: 'First week · Prepare for water and power shutoffs' },
       { href: '/skills/electrical/#generator', t: 'Generator fuel calculator · Plan your next trip' },
-      { href: '/traits', t: 'Best Beginner Traits' },
+      { href: '/traits', t: 'Compare traits' },
       { href: '/guides/how-infection-works', t: 'How Infection Works' },
       { href: '/vehicles/how-to-hotwire-cars', t: 'How To Hotwire Cars' },
       { href: '/maps/best-base-locations', t: 'Best Base Locations' },
-      { href: '/weapons', t: 'Best Weapons' },
+      { href: '/weapons', t: 'Compare weapons' },
       { href: '/weapons/crowbar/', t: 'Crowbar · Check what you can open' },
       { href: '/weapons/axe/', t: 'Axes · Compare carry weight' },
       { href: '/build42/build-42-overview', t: 'Build 42 Guide' },
@@ -315,14 +315,10 @@
       { href: '/guides/surviving-winter', t: 'How To Survive Winter' }
     ];
     const b42 = [
-      { href: '/build42/animals-hunting', t: 'Animals' },
-      { href: '/build42/animals-hunting', t: 'Hunting' },
-      { href: '/skills/fitness', t: 'Muscle Strain' },
-      { href: '/build42/crafting-overhaul', t: 'Crafting Overhaul' },
-      { href: '/build42/build-42-overview', t: 'Lighting Changes' },
+      { href: '/build42/animals-hunting', t: 'Animals and hunting' },
+      { href: '/build42/crafting-overhaul', t: 'Crafting' },
       { href: '/build42/blacksmithing', t: 'Blacksmithing' },
-      { href: '/skills/foraging', t: 'Wilderness Survival' },
-      { href: '/build42/build-42-overview', t: 'New Animation Systems' }
+      { href: '/build42/build-42-overview', t: 'Build 42 overview' }
     ];
 
     main.innerHTML = `
@@ -333,7 +329,7 @@
           <span class="hero-kicker">Knox County Survival Manual</span>
           <h1>Project Zomboid Wiki</h1>
           <p class="hero-quote">&ldquo;Survive longer. Die slower.&rdquo;</p>
-          <p class="hero-sub">The practical survival guide for Build 42 and beyond.</p>
+          <p class="hero-sub">Plan your first supply run, read warning icons and choose when to turn back.</p>
           <div class="hero-buttons">
             <a class="btn" href="https://gamewikihub.com/news/#project-zomboid" data-gwh-news="project-zomboid">Project Zomboid News &rarr;</a>
             <a class="btn" href="/guides/first-day-survival">First day survival guide</a>
@@ -344,6 +340,20 @@
           </div>
         </div>
       </div>
+
+      <section class="page">
+        <h2>Another house or straight home?</h2>
+        <p>Before a supply run, pick one thing you need and set a time to be back at your <a href="/guides/first-day-survival/">shelter</a>. On the way out, time the walk from your door to the first kitchen. Use that trip to set a cutoff for looting.</p>
+        <p>Say you want to be home by 18:00. The walk took 35 game minutes and you want another 20 for a detour. Leave by 17:05. At 16:55 you have ten minutes to finish packing. If the next house takes 15 minutes to search, skip it even if the street looks clear.</p>
+        <h3>Three reasons to leave earlier</h3>
+        <ul>
+          <li><strong>Heavy load.</strong> Extra weight slows movement and endurance recovery. Leave the spare tools behind and check the warning again. Your outward walking time may now be too short.</li>
+          <li><strong>Exertion.</strong> Running or swinging a weapon can leave you moving and attacking more slowly. If the path back requires another fight, look for a clear route before picking up anything else.</li>
+          <li><strong>Tired.</strong> Fatigue narrows your field of view. Put the second house on tomorrow’s list and head for a place to sleep.</li>
+        </ul>
+        <p><a href="/guides/common-beginner-mistakes/">Read the warning icons</a> or <a href="/guides/first-week/">plan the next supply run</a>.</p>
+        <p class="breadcrumb">Single-player example. The times are planning choices. Build 42 references from PZwiki cover <a href="https://pzwiki.net/wiki/Heavy_Load">heavy load</a> and <a href="https://pzwiki.net/wiki/Exertion">exertion</a> (42.12.3) and <a href="https://pzwiki.net/wiki/Tired">fatigue</a> (42.20.4).</p>
+      </section>
 
       ${adSlot('banner')}
 
@@ -366,7 +376,7 @@
         </div>
         <div class="page">
           <h2>Build 42 Spotlight</h2>
-          <div class="breadcrumb">The update reshaping long-term survival.</div>
+          <div class="breadcrumb">Choose a topic or check the release notes below.</div>
           <div class="chip-list">
             ${b42.map((b) => `<a class="chip" href="${b.href}">${esc(b.t)}</a>`).join('')}
           </div>

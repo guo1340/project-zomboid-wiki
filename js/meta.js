@@ -148,7 +148,7 @@
 
     if (info.kind === 'home') {
       title = S.shortName + ' — Knox County Survival Manual';
-      description = S.defaultDescription;
+      description = "Plan a Project Zomboid supply run, check heavy load, exertion and fatigue, and find Build 42 guides for shelters, vehicles and generator fuel.";
       ogImage = abs('/assets/images/hero/homepage-hero.jpg');
       keywords = ['project zomboid wiki', 'project zomboid guide', 'project zomboid build 42', 'knox county survival'];
     } else if (info.kind === 'list') {
@@ -208,13 +208,8 @@
         '@type': 'WebSite',
         name: S.name,
         url: S.baseUrl,
-        description: S.defaultDescription,
-        publisher: publisher,
-        potentialAction: {
-          '@type': 'SearchAction',
-          target: S.baseUrl + '/?q={search_term_string}',
-          'query-input': 'required name=search_term_string'
-        }
+        description: "Plan a Project Zomboid supply run, check heavy load, exertion and fatigue, and find Build 42 guides for shelters, vehicles and generator fuel.",
+        publisher: publisher
       };
     }
     if (info.kind === 'list') {
