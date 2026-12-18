@@ -9,11 +9,20 @@
   const summary = panel.querySelector('[role="status"]');
   const items = panel.querySelectorAll(".winter-item");
 
+  const share = panel.querySelector("#winter-share");
+  const field = share.querySelector("input");
+  const warning = panel.querySelector("#winter-warning");
+  const prefix = "#winter-plan=";
+  field.addEventListener("click", () => field.select());
+
   function update() {
+    warning.hidden = true;
     limit.disabled = !generator.checked;
     limit.parentElement.hidden = !generator.checked;
     const errors = inputs.filter(input => !input.disabled && !input.validity.valid);
     inputs.forEach(input => input.setAttribute("aria-invalid", String(errors.includes(input))));
+    share.hidden = panel.querySelector("#winter-help").hidden = errors.length > 0;
+    field.value = "";
     if (errors.length) {
       summary.textContent = "Check " + errors.map(i => i.labels[0].textContent.trim()).join(", ") +
         ". Use whole numbers up to 10,000. Trip length and daily use must be at least 1. Other values can start at 0.";
@@ -22,6 +31,8 @@
     }
 
     const [trip, delay, foodRate, food, waterRate, water] = inputs.map(i => i.valueAsNumber);
+    field.value = document.querySelector('link[rel="canonical"]').href + prefix +
+      inputs.filter(i => !i.disabled).map(i => i.valueAsNumber).join(",");
     const total = trip + delay;
     const budgets = [
       { name: "Food", rate: foodRate, packed: food },
@@ -56,4 +67,25 @@
   });
   update();
   panel.hidden = false;
+
+  function restorePlan() {
+    if (!location.hash.startsWith(prefix)) return;
+    const payload = location.hash.slice(prefix.length);
+    const parts = payload.length <= 41 ? payload.split(",") : [];
+    // Six entries omit power. Validate every field before replacing any input.
+    if ((parts.length !== 6 && parts.length !== 7) || parts.some((part, i) =>
+      !/^(0|[1-9][0-9]{0,4})$/.test(part) ||
+      Number(part) < Number(inputs[i].min) || Number(part) > Number(inputs[i].max))) {
+      warning.textContent = "Invalid supply link. The current numbers have not changed.";
+      warning.hidden = false;
+    } else {
+      parts.forEach((part, i) => inputs[i].value = part);
+      generator.checked = parts.length === 7;
+      if (!generator.checked) limit.value = limit.defaultValue;
+      update();
+    }
+    document.getElementById("winter-plan").scrollIntoView();
+  }
+  window.addEventListener("hashchange", restorePlan);
+  restorePlan();
 })();

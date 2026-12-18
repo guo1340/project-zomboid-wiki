@@ -242,11 +242,17 @@ function winterPlan() {
               <div class="winter-item"></div>
             </div>
             <button type="button">Reset example</button>
+            <p id="winter-warning" hidden></p>
+            <label id="winter-share">Share this supply plan
+              <input type="text" readonly aria-describedby="winter-help">
+            </label>
+            <p id="winter-help">Select and copy the link to send your group the same numbers. Opening it with JavaScript enabled restores the plan. Copy a fresh link after edits.</p>
           </div>
           <p>For freezer power, use the <a href="/skills/electrical/#generator">generator calculator</a> with your current load and round the time to reserve down. Leave this check off if power is irrelevant. If you are already below reserve, address that first.</p>
           <details open>
             <summary>Why one more bottle may still leave you short</summary>
             <p>Take an eight-hour trip with a possible 16-hour delay. Suppose the group uses six portions and four bottles per day. Five portions cover 20 hours and three bottles cover 18. That leaves just ten hours for delays. One more bottle brings water to 24 hours, but food and the example generator reserve both run out of budget at 20. Pack a sixth portion and extend the power window by four hours to fit the full day.</p>
+            <p>Before leaving, agree on the return deadline. With the original pack and a four-hour journey each way, start back by hour 14. The four hours home still fit inside the 18-hour water window. If snow doubles the return time, start back by hour 10 instead.</p>
             <p>These are sample budgets for Build 42 planning. Divide packed units by daily use, multiply by 24 and round down to full hours. Take the shortest window, including power if selected. To find required units, multiply daily use by total hours, divide by 24 and round up. This assumes constant use, no spoilage, no resupply and a working generator. Cold exposure, nutrition, carry weight and actual meal timing still need separate checks.</p>
           </details>
         </section>`;
