@@ -272,6 +272,7 @@ function sitemapFreq(route) {
 }
 
 function routeLastmod(route) {
+  if (route === '/privacy-policy') return '2026-12-18';
   if (route === '/' || route === '/guides' || route === '/guides/surviving-winter') return '2026-12-18';
   const occupation = D.occupations.find((o) => route === "/occupations/" + o.id);
   if (occupation && occupation.lastUpdated) return occupation.lastUpdated;
