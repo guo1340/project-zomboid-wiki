@@ -744,7 +744,7 @@
         <h1>${esc(s.name)}</h1>
         ${id === 'electrical' ? generatorGuide() : ''}
         <h3>Overview</h3><p>${esc(s.overview)}</p>
-        <h3>Why It Matters</h3><p>${esc(s.whyItMatters)}</p>
+        ${s.sections ? sectionsHTML(s.sections) : `<h3>Why It Matters</h3><p>${esc(s.whyItMatters)}</p>
         <h3>${id === 'electrical' ? 'Training while looting' : 'Fastest XP Methods'}</h3><p>${esc(s.fastestXP)}</p>
         <h3>Best Books</h3><p>${esc(s.bestBooks)}</p>
         ${s.vhsPriority ? `<h3>VHS Priority</h3><p>${esc(s.vhsPriority)}</p>` : ''}
@@ -754,7 +754,7 @@
         <h3>Recommended Pairings</h3>
         <div class="chip-list">
           ${pairings.length ? pairings.map((p) => `<a class="chip" href="/skills/${esc(p.id)}/">${esc(p.name)}</a>`).join('') : '<span class="qd">Pairs broadly with any build.</span>'}
-        </div>
+        </div>`}
         ${relatedBlock(s)}
         ${sourceNotes(s)}
       </div>

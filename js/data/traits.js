@@ -597,20 +597,80 @@
       "id": "slow-healer",
       "name": "Slow Healer",
       "polarity": "negative",
-      "cost": "+6",
+      "cost": "+3",
       "difficulty": "Moderate",
-      "tone": "Slow Healer is a gamble that pays well if you simply refuse to get hurt.",
-      "whyPlayersTake": "It grants 6 points for slower recovery from injuries. If your playstyle avoids damage in the first place, you rarely feel the cost.",
-      "earlyImpact": "Risky. Beginners take a lot of incidental damage, and slow healing turns a minor injury into a long-term liability.",
-      "midImpact": "Manageable for cautious players who fight carefully and rely on First Aid and rest.",
-      "lateImpact": "Near-free for disciplined veterans who go weeks without a serious wound; punishing for anyone who fights sloppily.",
-      "hidden": "It interacts badly with deep wounds and fractures — a single bad fight can sideline you for a very long time. The trait rewards consistency and punishes one mistake hard.",
-      "worthIt": "Situational. Good points for experienced careful players; a trap for beginners.",
-      "occupationPairings": [
-        "burglar",
-        "engineer"
+      "worthIt": "Only for a specific purchase",
+      "tone": "Slow Healer gives you 3 points in Build 42.23. The game warns of slower recovery from injuries and illness. Skip it if you already have enough points for your build.",
+      "sidebarTip": "Remove Slow Healer and check which purchase would actually put you below zero.",
+      "summaryRows": [
+        [
+          "Conflicts with",
+          "Fast Healer"
+        ],
+        [
+          "Check first",
+          "Points to Spend"
+        ]
       ],
-      "communityVerdict": "Polarising — veterans treat it as cheap points, while the common warning is that it can snowball a single injury into a crisis."
+      "sections": [
+        {
+          "h": "Can three points pay for Strong?",
+          "paragraphs": [
+            "Start with Custom Occupation and no extra points. Strong costs 10 and adds four Strength levels. Your eight points leave you two short. Taking Slow Healer brings you to 11, enough to buy Strong and keep one point.",
+            "Try adding Fast Reader for two more points. The balance drops to −1. If Strong is your priority, leave Fast Reader out. The character creator requires a balance of at least zero."
+          ]
+        },
+        {
+          "h": "A build where I would skip it",
+          "paragraphs": [
+            "If you want Fit and Fast Reader, you already have exactly enough. Fit gives two Fitness levels for six points and Fast Reader costs two. Spending all eight avoids taking a recovery penalty for points you have no plan to use."
+          ]
+        },
+        {
+          "h": "Why is Fast Healer unavailable?",
+          "paragraphs": [
+            "The two healing traits exclude each other. Remove Slow Healer before trying Fast Healer, then check your points again. Losing the three-point refund changes the budget even before you pay for a replacement.",
+            "I would avoid Slow Healer if an injury would already force you to abandon a trip. The character description gives no fixed recovery time, so leave room to turn back early."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "label": "Compare Strong and Stout",
+          "href": "/traits/strong/"
+        },
+        {
+          "label": "Plan your eight starting points",
+          "href": "/occupations/unemployed/"
+        },
+        {
+          "label": "Report a correction",
+          "href": "/contact/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "PinDrop · Character planner",
+          "url": "https://pindrop.gg/project-zomboid/traits",
+          "note": "Build 42.23 starting points, trait prices, conflicts and descriptions."
+        },
+        {
+          "label": "Just Game Guides · Traits",
+          "url": "https://justgameguides.com/game/project-zomboid/traits",
+          "note": "Earlier pricing and trait descriptions for comparison."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "Stable release and version context."
+        }
+      ],
+      "seo": {
+        "title": "Slow Healer in Project Zomboid 42.23 | Is +3 worth it?",
+        "description": "Compare a Strong build that needs the three points from Slow Healer with a Fit build that can skip it. Check the Fast Healer conflict."
+      },
+      "lastUpdated": "2026-12-18",
+      "buildStatus": "Stable 42.23 · unmodded PC single-player"
     },
     {
       "id": "prone-to-illness",

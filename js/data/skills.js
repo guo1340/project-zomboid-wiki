@@ -165,18 +165,69 @@
     },
     {
       "id": "foraging",
+      "sidebarTip": "Choosing between Hiker and Herbalist? Decide whether you need traps or herbs before spending the extra point.",
       "name": "Foraging",
-      "overview": "Foraging (the wilderness/scavenging skill) governs finding food, materials and useful items in nature.",
-      "whyItMatters": "Foraging is free food and free materials from the wilderness, and it is one of the more winter-resilient food strategies. It pairs naturally with a rural base and hunting.",
-      "fastestXP": "Forage actively in varied terrain. The skill rises with searches, and higher levels reveal rarer and more valuable finds. Outdoorsman and Lucky both improve the experience.",
-      "bestBooks": "Foraging and herbalist-style books raise yields and unlock the ability to identify more categories of finds.",
-      "vhsPriority": "Nature and survival VHS content can supplement foraging-related knowledge.",
-      "commonMistakes": "Ignoring foraging entirely and over-relying on looted food; foraging in dangerous wilderness without checking for zombies first.",
-      "build42Changes": "Build 42 significantly expands wilderness survival; foraging and its interactions with hunting are worth re-learning in the current build.",
-      "pairings": [
-        "cooking",
-        "farming"
-      ]
+      "overview": "Use Search Mode to look for food and materials. At character creation, Hiker and Herbalist both add one Foraging level, but the extra benefits differ.",
+      "sections": [
+        {
+          "h": "Which trait fits your first trip?",
+          "body": "<p>Choose <strong>Hiker</strong> if you plan to set traps. Five points buy a level each in Foraging and Trapping, plus recipes for the Stick Trap, Snare Trap and Crate Trap.</p><p>Choose <strong>Herbalist</strong> if you want to find medicinal herbs and make medicines and poultices. It costs four points. Both choices start your Foraging skill one level higher.</p>"
+        },
+        {
+          "h": "When one point changes the build",
+          "body": "<p>Start with Custom Occupation and no extra points. If you spend four of your eight points on Herbalist, four remain. Hiker leaves three. Suppose you also want a separate four-point purchase. Herbalist fits exactly. Hiker leaves you one point short. Check compatibility on the character screen before committing.</p>"
+        },
+        {
+          "h": "How to start searching",
+          "body": "<p>Open <strong>Investigate Area</strong> using the spyglass and switch on <strong>Search Mode</strong>. Check the indicated terrain and look for the visible search area around your survivor. If you only opened the panel, check that the search itself is active.</p><p>Try a short stretch you can retrace. If the search area looks small, compare the same stretch in daylight before spending more character points on a new survivor. Light can affect how far you spot items.</p>"
+        },
+        {
+          "h": "What counts toward practice?",
+          "body": "<p>Watch for finds while searching. The community guide links skill progress to finding items. Foraging I covers levels one and two and boosts experience gain. If you start at level one, the first volume still covers your next level.</p><p>The search instructions and book ranges come from a Build 42.18 guide. Check them against your interface in 42.23. The character costs above use 42.23 game data.</p>"
+        }
+      ],
+      "sources": [
+        {
+          "label": "PinDrop · Character planner",
+          "url": "https://pindrop.gg/project-zomboid/traits",
+          "note": "Build 42.23 starting points, trait prices, conflicts and descriptions."
+        },
+        {
+          "label": "Just Game Guides · Traits",
+          "url": "https://justgameguides.com/game/project-zomboid/traits",
+          "note": "Earlier pricing and trait descriptions for comparison."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "Stable release and version context."
+        },
+        {
+          "label": "PZwiki · Foraging",
+          "url": "https://pzwiki.net/wiki/Foraging",
+          "note": "Search controls, lighting, skill progress and book ranges documented for 42.18."
+        }
+      ],
+      "related": [
+        {
+          "label": "Compare traits",
+          "href": "/traits/"
+        },
+        {
+          "label": "Plan your eight starting points",
+          "href": "/occupations/unemployed/"
+        },
+        {
+          "label": "Report a correction",
+          "href": "/contact/"
+        }
+      ],
+      "seo": {
+        "title": "Foraging in Project Zomboid | Hiker or Herbalist in 42.23?",
+        "description": "Choose between Hiker and Herbalist on an eight-point budget. Check Search Mode, visibility and the first Foraging book."
+      },
+      "lastUpdated": "2026-12-18",
+      "buildStatus": "Stable 42.23 · unmodded PC single-player"
     },
     {
       "id": "first-aid",
