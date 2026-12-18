@@ -74,11 +74,11 @@
     {
       "id": "how-to-hotwire-cars",
       "name": "How To Hotwire Cars",
-      "intro": "Sit in the driver’s seat, press V and choose Hotwire Engine. The Build 42.22 menu requires Electrical 1 and Mechanics 2 together, or Burglar. On 42.23, check the requirement shown in your save.",
+      "intro": "Build 42.22 guide. In the driver’s seat, press V and select Hotwire Engine. You need Electrical 1 and Mechanics 2 together, or the Burglar trait. The steps below cover the unmodded 42.22 menu with default keyboard controls.",
       "heroAlt": "Cars and vans outside shops at night in Project Zomboid",
       "seo": {
-        "title": "How To Hotwire Cars | Project Zomboid Survival Wiki",
-        "description": "Check hotwire requirements in Project Zomboid, reach the driver’s seat, use the vehicle menu and diagnose a car that still will not start.",
+        "title": "How to Hotwire Cars in Build 42.22 | Project Zomboid",
+        "description": "Check hotwire requirements in Project Zomboid Build 42.22, reach the driver’s seat, use the vehicle menu and diagnose a car that still will not start.",
         "keywords": [
           "project zomboid hotwire",
           "project zomboid how to hotwire cars",
@@ -88,7 +88,11 @@
       "sections": [
         {
           "h": "Can this character hotwire a car?",
-          "body": "<p>In the unmodded Build 42.22 vehicle menu, the <a href=\"/occupations/burglar\">Burglar</a> trait lets you attempt this immediately. Otherwise, check both skills. <a href=\"/skills/electrical\">Electrical</a> needs to be at least level 1 and <a href=\"/skills/mechanics\">Mechanics</a> at least level 2.</p><p>For example, at Electrical 2 and Mechanics 1, spend your next training session on Mechanics. The extra Electrical level cannot replace the missing Mechanics level. At Electrical 1 and Mechanics 2 you can try, but the attempt can still fail.</p><p><strong>Playing on 42.23?</strong> The release notes give no skill thresholds. In a stopped car with the engine off and no matching key, check the ignition option in the driver’s radial menu before spending time training. Follow the requirement your game displays.</p>"
+          "body": "<p>In the unmodded Build 42.22 vehicle menu, the <a href=\"/occupations/burglar\">Burglar</a> trait lets you attempt this immediately. Otherwise, check both skills. <a href=\"/skills/electrical\">Electrical</a> needs to be at least level 1 and <a href=\"/skills/mechanics\">Mechanics</a> at least level 2.</p><p>For example, at Electrical 2 and Mechanics 1, spend your next training session on Mechanics. The extra Electrical level cannot replace the missing Mechanics level. At Electrical 1 and Mechanics 2 you can try, but the attempt can still fail.</p><p><strong>Using another build?</strong> The 42.23 release notes give no skill thresholds. Check your own menu before training. This guide does not establish the requirements for 42.23.</p>"
+        },
+        {
+          "h": "Why do some instructions say Electrical 2 and Mechanics 3?",
+          "body": "<p>The 42.22 vehicle menu file contains <strong>two different skill checks</strong>. The earlier condition checks for 2 and 3, but the lines that would add its hotwire choice and skill message are commented out. A separate check near line 116 adds the actual menu entries using the lower requirements above. If you are checking the script yourself, find <code>ContextMenu_VehicleHotwireSkill</code> and read the condition immediately above the two menu choices.</p><p>Try the distinction on paper with an eligible car and no Burglar trait. At Electrical 1 and Mechanics 1, train Mechanics. At Electrical 0 and Mechanics 2, train Electrical. At 1 and 2, stop training for this action. If the option is missing entirely, check your seat and keys before assuming you need another level.</p>"
         },
         {
           "h": "From the parking lot to the driver’s seat",
@@ -139,6 +143,11 @@
       ],
       "sources": [
         {
+          "label": "PZwiki · Controls",
+          "url": "https://pzwiki.net/wiki/Controls",
+          "note": "Default keyboard bindings for entering a vehicle, switching seats, opening the radial menu and accelerating."
+        },
+        {
           "label": "The Indie Stone · Build 42.23.0 patch notes",
           "url": "https://theindiestone.com/forums/topic/104075-42230-released-patch-notes/",
           "note": "Current release context. These notes do not specify hotwiring requirements."
@@ -164,9 +173,10 @@
           "note": "Charge and condition affect startup separately. Marked for 42.10."
         }
       ],
-      "lastUpdated": "2026-12-17",
-      "buildStatus": "42.23 stable · Hotwire requirements checked against 42.22",
-      "survivorTip": "In multiplayer, other players can use a hotwired car without a key. Agree on a parking spot before leaving supplies inside."
+      "lastUpdated": "2026-12-18",
+      "sidebarTip": "Read the ignition option before training. A missing action and a visible skill requirement call for different checks.",
+      "buildStatus": "Archived guide · Build 42.22 vehicle menu",
+      "survivorTip": "Test the engine before moving your supplies. Keep your escape route clear while checking the dashboard."
     },
     {
       "id": "best-vehicles",
