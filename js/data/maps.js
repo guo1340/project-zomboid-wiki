@@ -33,84 +33,230 @@
     {
       "id": "rosewood",
       "name": "Rosewood",
-      "dangerRating": "Low",
-      "beginnerViable": true,
-      "lootQuality": "Good",
-      "tone": "Rosewood is where most survivors should start, and there is no shame in that.",
+      "seo": {
+        "title": "Project Zomboid Rosewood | Fire station or police station?"
+      },
+      "tone": "The Rosewood fire and police stations are across the road from each other. For an axe, try the fire station. Check the crossing before a second stop.",
+      "heroAlt": "Illustration for the Rosewood guide",
       "sections": [
         {
-          "h": "Why Beginners Start Here",
-          "body": "<p>Rosewood is a small, low-density town surrounded by forest. Fewer zombies means more room to learn combat, manage noise and recover from mistakes. It is forgiving in exactly the ways a new survivor needs.</p>"
+          "h": "How do you find the stations?",
+          "body": "<p>Find the Kentucky Court of Justice on your map. Both stations lie south of the courthouse. The police station is on the west side of the pair, the fire department on the east. Use the courthouse to get your bearings before you go down the street.</p>"
         },
         {
-          "h": "Police Station Loot",
-          "body": "<p>The Rosewood police station is a well-known firearm and ammunition source. It is guarded by zombies and should not be your Day One target — but it is a realistic Week One or Week Two goal once you have a weapon and an escape plan.</p>"
+          "h": "Is the crossing worth it?",
+          "body": "<p>Start on the side that fits your errand. Look for an axe at the fire department or gun storage at the police station. Neither stop guarantees the item you want.</p><ul><li><strong>You found an axe.</strong> Walk back on the side you came from if it is still clear. You can skip the road crossing entirely.</li><li><strong>You found no axe.</strong> Mark the hardware store north of the courthouse as a separate tool search. Crossing to the police station makes more sense when you need firearms.</li><li><strong>You need both buildings.</strong> Look back at the route to shelter before crossing. If a crowd cuts off that street, leave the other station for another trip.</li></ul>"
         },
         {
-          "h": "Fire Station Loot",
-          "body": "<p>The fire station offers useful tools, axes and protective clothing. Like the police station, treat it as a planned objective rather than an impulse raid.</p>"
-        },
-        {
-          "h": "Safe Base Locations",
-          "body": "<p>The edges of Rosewood, where houses back onto forest, make excellent starter bases — low zombie traffic, quick access to wilderness, and natural escape routes. A fenced-yard house on the town periphery is close to ideal.</p>"
-        },
-        {
-          "h": "Nearby Warehouses",
-          "body": "<p>Industrial and storage buildings near Rosewood hold construction materials and bulk supplies. Reaching them comfortably is a strong argument for securing a car early.</p>"
+          "h": "Should you stay at the fire station?",
+          "body": "<p>Imagine leaving for groceries and coming back to a crowd between the stations. Can you still approach your shelter without crossing that road? If the only way in takes you through the crowd, keep a fallback house away from the junction while you look for another approach.</p>"
         }
-      ]
+      ],
+      "facts": [
+        [
+          "Landmark",
+          "Courthouse"
+        ],
+        [
+          "West side",
+          "Police station"
+        ],
+        [
+          "East side",
+          "Fire department"
+        ]
+      ],
+      "fieldNote": "Stand where you plan to cross and look back. Pick a landmark you can recognise from the far side before you leave the kerb.",
+      "related": [
+        {
+          "href": "/guides/first-day-survival/",
+          "label": "Plan the first day"
+        },
+        {
+          "href": "/maps/best-base-locations/",
+          "label": "Compare potential shelters"
+        },
+        {
+          "href": "/skills/carpentry/",
+          "label": "Plan a carpentry project"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ProjectZom · Rosewood",
+          "url": "https://projectzom.com/rosewood.html",
+          "note": "Station pair, courthouse, axes, police storage and hardware store. Build 42.21 reference."
+        },
+        {
+          "label": "PZHub · Rosewood map",
+          "url": "https://pzhub.wiki/db/places/rosewood/",
+          "note": "Court and fire department map markers."
+        },
+        {
+          "label": "The Indie Stone · Build 42.20",
+          "url": "https://projectzomboid.com/blog/features-overview-build-42-20/",
+          "note": "Town changes including Rosewood."
+        },
+        {
+          "label": "The Indie Stone · Build history",
+          "url": "https://projectzomboid.com/blog/news/2017/02/buildstatus/",
+          "note": "Stable version at review."
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "PC Build 42.23. Rosewood changed in 42.20. Check landmarks in your save if you use an older map or mods."
     },
     {
       "id": "muldraugh",
       "name": "Muldraugh",
-      "dangerRating": "Moderate",
-      "beginnerViable": true,
-      "lootQuality": "Strong",
-      "tone": "Muldraugh is the classic survival proving ground — strung along a highway, generous with loot, unforgiving of laziness.",
+      "seo": {
+        "title": "Project Zomboid Muldraugh | Route 31W and McCoy Logging"
+      },
+      "tone": "For groceries in Muldraugh, look along Route 31W for Greene’s. For carpentry tools, plan a separate trip northwest to McCoy Logging.",
+      "heroAlt": "Illustration for the Muldraugh guide",
       "sections": [
         {
-          "h": "Town Layout",
-          "body": "<p>Muldraugh stretches along a main road, which means loot is plentiful but so is exposure. Buildings cluster near the highway, and the road itself funnels both you and the zombies.</p>"
+          "h": "Which end of the strip are you on?",
+          "body": "<p>Use Knox Bank as a reference on the Dixie Highway (Route 31W). Greene’s grocery is south of the bank. The large Mass-Genfac warehouse is to the north. If you pass the bank heading north in search of Greene’s, pause and check your direction before you keep walking.</p>"
         },
         {
-          "h": "Loot Quality",
-          "body": "<p>Muldraugh is rich in warehouses, stores and industrial sites. The famous large warehouse is a serious supply haul — and a serious zombie commitment. Plan the approach and the exit before you go.</p>"
+          "h": "Which warehouse did you reach?",
+          "body": "<p>Mass-Genfac and McCoy Logging are separate destinations. On the map, look west of the northern warehouse for the McCoy site. If you are assembling a carpentry kit, try McCoy for tools and nails. Write down what you still need before taking a detour to another building. Stock varies.</p>"
         },
         {
-          "h": "Base Locations",
-          "body": "<p>Side streets set back from the highway offer quieter base options. The trade-off is constant: proximity to loot versus proximity to zombie density. Pick the quiet street and drive to the loot.</p>"
-        },
-        {
-          "h": "Beginner Viability",
-          "body": "<p>Muldraugh is survivable for newer players who stay disciplined, but it punishes over-looting and noise harder than Rosewood does. Treat it as the step up after a Rosewood run, not a first attempt.</p>"
+          "h": "Do you have time to search McCoy?",
+          "body": "<p>Time the trip from your shelter and leave room for the walk home. Suppose you set aside <strong>45 in-game minutes</strong>. You spend 14 reaching McCoy and allow 19 for the return with supplies. That leaves 45 − 14 − 19 = <strong>12 minutes</strong> to search.</p><p>If a detour on the way out adds 8 minutes, only 4 remain. If it adds 12 or more, head back without starting the search. These are example times. Use your own route and keep extra time for trouble on the return.</p>"
         }
-      ]
+      ],
+      "facts": [
+        [
+          "Main road",
+          "Route 31W"
+        ],
+        [
+          "Grocery",
+          "Greene’s"
+        ],
+        [
+          "Logging site",
+          "McCoy"
+        ]
+      ],
+      "fieldNote": "Keep two notes for the industrial trip. Record where you left the highway on the way out and where you rejoined it on the way home. They may be different turns.",
+      "related": [
+        {
+          "href": "/skills/carpentry/",
+          "label": "Check carpentry needs"
+        },
+        {
+          "href": "/maps/best-base-locations/",
+          "label": "Compare travel times"
+        },
+        {
+          "href": "/guides/first-week/",
+          "label": "Plan the first week"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ProjectZom · Muldraugh",
+          "url": "https://projectzom.com/muldraugh.html",
+          "note": "Dixie Highway, shops, Mass-Genfac and McCoy tools and nails. Build 42.21 reference."
+        },
+        {
+          "label": "PZHub · Muldraugh map",
+          "url": "https://pzhub.wiki/db/places/muldraugh/",
+          "note": "Greene’s, Knox Bank, the large warehouse and McCoy markers."
+        },
+        {
+          "label": "The Indie Stone · Build 42.20",
+          "url": "https://projectzomboid.com/blog/features-overview-build-42-20/",
+          "note": "Town changes including Muldraugh."
+        },
+        {
+          "label": "The Indie Stone · Build history",
+          "url": "https://projectzomboid.com/blog/news/2017/02/buildstatus/",
+          "note": "Stable version at review."
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "PC Build 42.23. Muldraugh changed in 42.20. Directions refer to the unmodded map. Travel times are illustrative."
     },
     {
       "id": "west-point",
       "name": "West Point",
-      "dangerRating": "High",
-      "beginnerViable": false,
-      "lootQuality": "Excellent",
-      "tone": "West Point is loot heaven and a beginner graveyard in the same breath.",
+      "seo": {
+        "title": "Project Zomboid West Point | Find the hardware store from Knox Bank"
+      },
+      "tone": "In West Point, the hardware store is east of Knox Bank. If you approach from the west, use the bank to decide whether to continue downtown or turn back.",
+      "heroAlt": "Illustration for the West Point guide",
       "sections": [
         {
-          "h": "The Density Problem",
-          "body": "<p>West Point packs an enormous amount of high-value loot into a dense town centre — and a correspondingly enormous number of zombies. The reward is real; so is the risk.</p>"
+          "h": "How do you line up the hardware run?",
+          "body": "<p>Find the Ohio River on the town map, then look inland for Knox Bank. West Point DIY sits almost due east of the bank. Enigma Books is a little north of the bank. If you end up at the bookshop while looking for tools, check the map for the eastward turn you missed.</p>"
         },
         {
-          "h": "Loot Quality",
-          "body": "<p>Grocery stores, gun shops, restaurants and dense housing make West Point one of the best-stocked towns in Knox County. A successful run here sets a base up for a long time.</p>"
+          "h": "What can you see from the bank?",
+          "body": "<ol><li>Before leaving the residential streets to the west, choose a house you can get back to. Pick a second street in case the first one fills up.</li><li>At the bank, look east along the route to the hardware store and back toward that house. If you have lost the way back, use the second street while you can still reach it.</li><li>If both directions look clear, go to West Point DIY and search for the tool you need. Leave space for it before collecting anything else. Stock varies by save.</li></ol>"
         },
         {
-          "h": "How To Approach It",
-          "body": "<p>Veterans treat West Point as a series of surgical raids: park on the outskirts, clear one building, leave before the noise compounds. Trying to \"clear\" West Point as a beginner is how promising runs end.</p>"
-        },
-        {
-          "h": "Base Locations",
-          "body": "<p>The outskirts and the residential fringe offer the only sane base options. Living in the dense centre means living inside the problem.</p>"
+          "h": "What if the store approach is blocked?",
+          "body": "<p>Suppose the street east of the bank is crowded and you also want a skill book. Enigma Books makes sense only if you can reach it from the north side and still return west. If both errands depend on getting through the same crowd, go back to the house. You now know which junction to check first next time.</p>"
         }
-      ]
+      ],
+      "facts": [
+        [
+          "River",
+          "Ohio River"
+        ],
+        [
+          "Hardware store",
+          "East of Knox Bank"
+        ],
+        [
+          "Bookshop",
+          "North of Knox Bank"
+        ]
+      ],
+      "fieldNote": "Mark the last clear side street on the way in. On the way out, look for that turn before you reach the bank again.",
+      "related": [
+        {
+          "href": "/skills/carpentry/",
+          "label": "Check building tools"
+        },
+        {
+          "href": "/maps/best-base-locations/",
+          "label": "Choose a fallback house"
+        },
+        {
+          "href": "/maps/riverside/",
+          "label": "Plan a Riverside supply run"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ProjectZom · West Point",
+          "url": "https://projectzom.com/west-point.html",
+          "note": "Ohio River, West Point DIY, Knox Bank, western housing and Enigma Books. Build 42.21 reference."
+        },
+        {
+          "label": "PZHub · West Point map",
+          "url": "https://pzhub.wiki/db/places/west-point/",
+          "note": "Relative positions of the hardware store, bank and bookstore."
+        },
+        {
+          "label": "The Indie Stone · Build 42.20",
+          "url": "https://projectzomboid.com/blog/features-overview-build-42-20/",
+          "note": "Town changes including West Point."
+        },
+        {
+          "label": "The Indie Stone · Build history",
+          "url": "https://projectzomboid.com/blog/news/2017/02/buildstatus/",
+          "note": "Stable version at review."
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "PC Build 42.23. West Point changed in 42.20. This approach assumes the unmodded town and a start west of the shops."
     },
     {
       "id": "riverside",
@@ -206,36 +352,73 @@
     {
       "id": "louisville",
       "name": "Louisville",
-      "dangerRating": "Extreme",
-      "beginnerViable": false,
-      "lootQuality": "Unmatched",
-      "tone": "Louisville is where overconfidence goes to die.",
+      "seo": {
+        "title": "Project Zomboid Louisville guide | 31W and Louisville Road checkpoints"
+      },
+      "tone": "Approaching Louisville from Valley Station? Check which side of the fence you can open before you bring a loaded vehicle.",
+      "heroAlt": "Illustration for the Louisville guide",
       "sections": [
         {
-          "h": "Danger Rating",
-          "body": "<p>Louisville is the largest city in the game and by far the most dangerous. Zombie density is extreme, sightlines are short, and the sheer scale means a fight that goes wrong has nowhere to go. It is endgame content, not a destination.</p>"
+          "h": "Which checkpoint are you facing?",
+          "body": "<p><strong>31W.</strong> Look for the main border camp. PZwiki documents a break in the fence east of this checkpoint. Scout it on foot and check both sides for zombies. A gap you can walk through tells you little about whether you can get a car back out.</p><p><strong>Louisville Road.</strong> At Farnly and South Park roads, the gate opens from the city side. The approach from Valley Station is fenced off. PZwiki lists a sledgehammer or welding as ways through. Without a way to remove the barrier, turn back and scout 31W instead.</p>"
         },
         {
-          "h": "Loot Quality",
-          "body": "<p>The reward matches the risk: Louisville holds the densest, highest-value loot in Knox County — malls, gun stores, countless commercial buildings. A well-run Louisville raid can supply a base for a very long time.</p>"
+          "h": "Test the return trip first",
+          "body": "<ol><li>Leave the vehicle facing back toward your last clear junction. Mark that junction and the place where you left the road.</li><li>Walk to the crossing. Look back and pick a landmark you can recognize from inside the city.</li><li>Retrace the route to the vehicle. If a crowd has moved between you and the junction, call off the supply run until you have another exit.</li></ol><p>If you can walk through but cannot turn the car around, leave it outside. Carry only what you can bring back on the same path.</p>"
         },
         {
-          "h": "Best Neighbourhoods",
-          "body": "<p>The city outskirts and suburban fringe are the only realistic entry points. Survivors stage from the edges, raid inward in small bites, and never let themselves get pulled deep into the urban core.</p>"
-        },
-        {
-          "h": "Gun Store And Hospital Locations",
-          "body": "<p>Louisville gun stores are premier firearm hauls and premier death traps — high zombie density guards every one. The hospitals hold valuable medical supplies under the same condition. Both demand a plan, a car and a clear exit.</p>"
-        },
-        {
-          "h": "Escape Routes",
-          "body": "<p>Never enter Louisville without a mapped way out. The bridges and main arteries are chokepoints that can fill with zombies; identify your exit before you commit, and leave the moment a raid stops going to plan.</p>"
-        },
-        {
-          "h": "Beginner Viability",
-          "body": "<p>None. Louisville should be attempted only by survivors with strong skills, good equipment, a reliable vehicle and the discipline to retreat. It is the final exam of Knox County.</p>"
+          "h": "Which mall did your group mean?",
+          "body": "<p>South Louisville Mall and Grand Ohio Mall are different destinations. The South Louisville shopping area also has a GigaMart. Grand Ohio Mall is in the East Market area. Agree on the full name and a meeting point outside before you leave the crossing. If the group splits up, use the last junction everyone actually saw as a fallback.</p>"
         }
-      ]
+      ],
+      "facts": [
+        [
+          "Main checkpoint",
+          "31W"
+        ],
+        [
+          "Alternate crossing",
+          "Louisville Road"
+        ],
+        [
+          "Retreat marker",
+          "Last clear junction"
+        ]
+      ],
+      "fieldNote": "Try giving a teammate directions back from the city without saying “go through the gate.” If you cannot name the crossing and the turn to the car, mark them before moving on.",
+      "related": [
+        {
+          "href": "/maps/west-point/",
+          "label": "Plan a West Point stop"
+        },
+        {
+          "href": "/maps/best-base-locations/",
+          "label": "Compare backup shelters"
+        },
+        {
+          "href": "/maps/",
+          "label": "Choose another town"
+        }
+      ],
+      "sources": [
+        {
+          "label": "PZwiki · Exclusion Zone border",
+          "url": "https://pzwiki.net/wiki/Exclusion_Zone_border",
+          "note": "31W fence break and the different approaches to Louisville Road."
+        },
+        {
+          "label": "PZwiki · Louisville",
+          "url": "https://pzwiki.net/wiki/Louisville",
+          "note": "Shopping districts and mall names."
+        },
+        {
+          "label": "The Indie Stone · Build history",
+          "url": "https://projectzomboid.com/blog/news/2017/02/buildstatus/",
+          "note": "Stable build at review."
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "PC Build 42.23. The community map notes cover earlier Build 42 versions. Check fences and signs in your save. The return drill is a planning suggestion."
     },
     {
       "id": "best-base-locations",
