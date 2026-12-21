@@ -40,7 +40,7 @@
     vehicles: 'Project Zomboid vehicle guides — hotwiring, best cars, maintenance, fuel and towing for long-term survival.',
     mods: 'Project Zomboid mod guides — essential mods, multiplayer mods, load order and server-side mods, with compatibility notes.',
     multiplayer: 'Project Zomboid multiplayer guides — server settings, co-op survival, PvP, server administration and etiquette.',
-    tips: 'Hard-won Project Zomboid survivor tips — the practical advice that keeps Knox County runs alive.',
+    tips: 'Plan a Project Zomboid supply run in Build 42.23. Check drinking water, freezer power and the skills needed to hotwire a car before you leave.',
     patches: 'Project Zomboid build news and patch notes, with a focus on the Build 42 update.'
   };
 

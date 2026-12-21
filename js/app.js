@@ -1151,10 +1151,17 @@
       <div class="page">
         <h1>Survivor Tips</h1>
         <div class="breadcrumb">Home / Survivor Tips</div>
-        <p>Hard-won advice, repeated until it became common sense. Read it before Knox Country teaches it to you the expensive way.</p>
-        <div class="tip-grid">
-          ${D.survivorTips.map((t) => `<div class="survivor-tip"><span class="st-label">Tip</span><p>&ldquo;${esc(t)}&rdquo;</p></div>`).join('')}
-        </div>
+        <p>Before a supply run, check what will still work when you get home. A bottle of drinking water, a full freezer and a car without keys each call for a different trip.</p>
+        <h2>Can you refill your bottle tonight?</h2>
+        <p>While the taps work, fill a clean bottle and leave another at home. After the water shuts off, treat river water and collected rain as tainted. Bring a metal cooking pot and boil the water on a working stove. Check the fluid before drinking. If you cannot confirm it is clean, use your reserve.</p>
+        <p>In Riverside, try the <a href="/maps/riverside/">walk to the Ohio River</a> with the pot. Check the way home with a full load before you rely on that route.</p>
+        <h2>Will the freezer stay on?</h2>
+        <p>Check fuel and condition separately in Generator Info. If you have an empty freezer and a stocked one, Build 42.23 lets you disconnect the empty one. Take fresh readings after the change. Yesterday’s fuel use included both appliances.</p>
+        <p>Use the <a href="/skills/electrical/">generator fuel calculator</a> with the new readings. Count the drive home and a delay. If the return cuts into your reserve, shorten the trip. Turn the generator off before adding fuel.</p>
+        <h2>Can you bring back a car without keys?</h2>
+        <p>On the skill route, hotwiring requires Electrical 1 and Mechanics 2. If you have Electrical 1 and Mechanics 1, another point in Electrical will leave you stuck. Train Mechanics instead. Read the appropriate skill book before practising for its experience bonus.</p>
+        <p>Check the <a href="/vehicles/how-to-hotwire-cars/">hotwiring steps and profession exception</a> before leaving your working vehicle behind. For a group with only one driver, plan a second trip to recover the other car.</p>
+        ${sourceNotes({"lastUpdated": "2026-12-21", "buildStatus": "PC Build 42.23. Unmodded survival. Earlier Build 42 references cover water and vehicle skills. The trip plan is advice.", "sources": [{"label": "ProjectZom · Water", "url": "https://projectzom.com/water.html", "note": "Tap supply, rain collection and treating river water in Build 42."}, {"label": "PZwiki · Generator", "url": "https://pzwiki.net/wiki/Generator", "note": "Condition, fuel and connections."}, {"label": "The Indie Stone · Build 42.23", "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/", "note": "Disconnecting individual fridges and freezers."}, {"label": "ProjectZom · Hotwiring", "url": "https://projectzom.com/hotwiring.html", "note": "Skill levels for a survivor without a profession bypass."}, {"label": "PZwiki · Skill book", "url": "https://pzwiki.net/wiki/Skill_book", "note": "XP bonus and skill level restrictions."}]})}
       </div>
       ${adSlot('in-article')}
     `;

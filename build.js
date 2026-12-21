@@ -320,6 +320,7 @@ function sitemapFreq(route) {
 }
 
 function routeLastmod(route) {
+  if (route === "/tips") return "2026-12-21";
   if (route === "/maps") return D.mapDirectory.lastUpdated;
   const town = D.maps.find((m) => route === "/maps/" + m.id);
   if (town && town.lastUpdated) return town.lastUpdated;
