@@ -904,14 +904,19 @@
       <div class="page">
         <h1>Maps &amp; Locations</h1>
         <div class="breadcrumb">Home / Maps &amp; Locations</div>
-        <p>Where you survive matters as much as how. These guides rate towns by danger, loot quality and beginner viability — and tell you where to actually put your base.</p>
+        <p>Choose a town for your next supply run or compare two potential homes. If your map is from Build 41, check the landmarks again. Build 42.20 changed Riverside, West Point, Rosewood and Muldraugh.</p>
+        <h2>Which trip are you planning?</h2>
         <div class="cards">
           ${D.maps.map((m) => `
             <a class="card" href="/maps/${esc(m.id)}/">
-              <h4>${esc(m.name)} ${tag(m.dangerRating, dangerClass(m.dangerRating))}</h4>
-              <p>${esc(m.tone)}</p>
+              <h4>${esc(m.name)}</h4>
+              <p>${esc(D.mapDirectory.questions[m.id] || m.tone)}</p>
             </a>`).join('')}
         </div>
+        <h2>Try a single errand first</h2>
+        <p>Suppose you need a tool and a place to sleep. In West Point, mark a fallback house before approaching the hardware store. If you have to abandon the store, you still have a place to try for the night. Compare that with a trip from a house farther out before moving your supplies.</p>
+        <p>Check your own save for road access and crowds. <a href="/contact/">Report a map change</a> with your build number and the nearest landmark.</p>
+        ${sourceNotes(D.mapDirectory)}
       </div>
       ${adSlot('in-article')}
     `;
@@ -930,16 +935,16 @@
             ${heroBlock('maps', m)}
             <p class="lore">${esc(m.tone)}</p>
             ${sectionsHTML(m.sections)}
-            ${tipBox()}
+            ${tipBox(m.fieldNote)}
             ${relatedBlock(m)}
-            ${sourceNotes(m)}
+            ${sourceNotes(m)}${m.facts ? '<p><a href="/contact/">Report a correction</a> with your build number.</p>' : ''}
           </div>
           <div class="infobox">
             <div class="infobox-head">${esc(m.name)}</div>
-            <dl>
+            <dl>${m.facts ? m.facts.map(([label, value]) => `<dt>${esc(label)}</dt><dd>${esc(value)}</dd>`).join('') : `
               <dt>Danger</dt><dd>${tag(m.dangerRating, dangerClass(m.dangerRating))}</dd>
               <dt>Loot</dt><dd>${esc(m.lootQuality)}</dd>
-              <dt>Beginner</dt><dd>${m.beginnerViable ? tag('Viable', 'good') : tag('Not advised', 'bad')}</dd>
+              <dt>Beginner</dt><dd>${m.beginnerViable ? tag('Viable', 'good') : tag('Not advised', 'bad')}</dd>`}
             </dl>
           </div>
         </div>

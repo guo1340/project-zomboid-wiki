@@ -91,9 +91,10 @@
     const guide = (D.guides || []).find((g) => route === '/guides/' + g.id);
     const vehicle = (D.vehicles || []).find((v) => route === '/vehicles/' + v.id);
     const trait = (D.traits || []).find((t) => route === '/traits/' + t.id);
+    const mapGuide = (D.maps || []).find((m) => route === '/maps/' + m.id);
     const buildGuide = (D.build42 || []).find((b) => route === '/build42/' + b.id);
     const skill = (D.skills || []).find((s) => route === '/skills/' + s.id);
-    const tip = route === '/' ? 'Time your outward walk. Leave extra time for a detour before you decide to search another house.' : (buildGuide && buildGuide.sidebarTip) || (skill && skill.sidebarTip) || (trait && trait.sidebarTip) || (vehicle && vehicle.sidebarTip) || (guide && guide.sidebarTip) || (weapon && weapon.fieldNote) || tips[Array.from(route || '/').reduce((total, char) => total + char.charCodeAt(0), 1) % tips.length];
+    const tip = route === '/' ? 'Time your outward walk. Leave extra time for a detour before you decide to search another house.' : (mapGuide && mapGuide.sidebarTip) || (buildGuide && buildGuide.sidebarTip) || (skill && skill.sidebarTip) || (trait && trait.sidebarTip) || (vehicle && vehicle.sidebarTip) || (guide && guide.sidebarTip) || (weapon && weapon.fieldNote) || tips[Array.from(route || '/').reduce((total, char) => total + char.charCodeAt(0), 1) % tips.length];
     const ad = typeof adSlot === 'function' ? adSlot('rectangle') : '';
     return `
       <h3>Guide Shortcuts</h3>

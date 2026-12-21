@@ -1,5 +1,34 @@
 /* Auto-generated lightweight Project Zomboid data chunk. */
 (function(){const root=typeof window!=='undefined'?window:globalThis;root.WikiData=root.WikiData||{};Object.assign(root.WikiData,{
+  "mapDirectory": {
+    "lastUpdated": "2026-12-21",
+    "buildStatus": "PC Build 42.23. Selected towns and travel questions for the unmodded map.",
+    "sources": [
+      {
+        "label": "The Indie Stone · Build 42.20",
+        "url": "https://projectzomboid.com/blog/features-overview-build-42-20/",
+        "note": "Changes to Riverside, Rosewood, West Point and Muldraugh."
+      },
+      {
+        "label": "ProjectZom · Build 42 map",
+        "url": "https://projectzom.com/map.html",
+        "note": "Town landmarks and the Louisville quarantine wall."
+      },
+      {
+        "label": "The Indie Stone · Build history",
+        "url": "https://projectzomboid.com/blog/news/2017/02/buildstatus/",
+        "note": "Current stable build when reviewed."
+      }
+    ],
+    "questions": {
+      "rosewood": "Can you reach both the fire station and the police station on your planned route?",
+      "muldraugh": "Will you look along the main road or head toward the McCoy warehouses?",
+      "west-point": "Where can you turn back if the town centre is too busy for a hardware run?",
+      "riverside": "Can you bring water home from the river and treat it after shutoff?",
+      "louisville": "Which approach will you take to the quarantine wall, and where will you turn back?",
+      "best-base-locations": "Which shelter saves time if you make more water trips than supply runs?"
+    }
+  },
   "maps": [
     {
       "id": "rosewood",
@@ -86,28 +115,93 @@
     {
       "id": "riverside",
       "name": "Riverside",
-      "dangerRating": "Low",
-      "beginnerViable": true,
-      "lootQuality": "Moderate",
-      "tone": "Riverside is the quiet, water-adjacent town that rewards survivors who think in months, not days.",
+      "seo": {
+        "title": "Project Zomboid Riverside guide | Water, shelter and supply runs"
+      },
+      "tone": "In Riverside, scout the path from a house to the Ohio River and back. River water needs treatment before you drink it.",
+      "heroAlt": "Illustration for the Riverside guide",
       "sections": [
         {
-          "h": "Why It Is Underrated",
-          "body": "<p>Riverside is small and relatively calm, which makes it a strong, low-pressure start similar to Rosewood. Its standout feature is right there in the name — immediate access to the river.</p>"
+          "h": "Where should you settle?",
+          "body": "<p>For a residential start, look for the gated community in the east. Pick a house with a second way out and walk the trip to the river while you still have drinking water. If every trip takes you through a crowd, try a different stretch of bank before you move your supplies.</p>"
         },
         {
-          "h": "Water Access",
-          "body": "<p>A base near the river solves the water-shutoff problem before it begins and supports fishing as a long-term food source. For a self-sufficient run, that location advantage is hard to overstate.</p>"
+          "h": "Which landmark do you need?",
+          "body": "<p>Use the school and the gated community to orient yourself. If you need tools, look for the hardware store in the business district. If you need a skill book, try Enigma Books. Pick one destination for the first trip and leave room to carry what you find. Stock varies.</p><p>The developers rebuilt much of Riverside in Build 42.20. If an old map puts a store in the wrong place, check the signs in your save before following the next turn.</p>"
         },
         {
-          "h": "Loot And Layout",
-          "body": "<p>Riverside has fewer dense commercial buildings than the bigger towns, so it favours survivors who farm, fish and forage over those who plan to loot their way through. Pair it with nearby travel for harder-to-find supplies.</p>"
-        },
-        {
-          "h": "Base Locations",
-          "body": "<p>Riverside houses backing onto the water or onto forest make excellent long-term bases — quiet, defensible and resource-adjacent.</p>"
+          "h": "What happens when the taps stop?",
+          "body": "<p>Some sinks still hold a limited amount after shutoff. Keep that clean water separate while you test a replacement supply.</p><ol><li>Collect river water in a cooking pot. Treat it as tainted.</li><li>Boil it in a working oven and check the water in the container before drinking. If it still says <strong>Tainted</strong>, keep treating it.</li><li>Some sandbox settings hide warnings. If you cannot confirm the result, use your clean reserve.</li></ol><p>Before committing to the house, repeat the trip with a full pot. If you can reach the river but have no working heat source, you still need a drinking supply.</p>"
         }
-      ]
+      ],
+      "facts": [
+        [
+          "Region",
+          "Ohio River"
+        ],
+        [
+          "Residential landmark",
+          "Eastern gated community"
+        ],
+        [
+          "Before drinking",
+          "Treat river water"
+        ]
+      ],
+      "fieldNote": "Mark the turn back to your house before you leave the bank. Check that you can find it from the water side.",
+      "related": [
+        {
+          "href": "/maps/best-base-locations/",
+          "label": "Compare two shelters"
+        },
+        {
+          "href": "/guides/long-term-survival/",
+          "label": "Prepare for utility shutoffs"
+        },
+        {
+          "href": "/skills/first-aid/",
+          "label": "Review first aid"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ProjectZom · Riverside",
+          "url": "https://projectzom.com/riverside.html",
+          "note": "Ohio River, gated community and business district in the Build 42.21 guide."
+        },
+        {
+          "label": "PZHub · Riverside map",
+          "url": "https://pzhub.wiki/db/places/riverside/",
+          "note": "School, gated community, hardware store and bookstore markers."
+        },
+        {
+          "label": "The Indie Stone · Build 42.20",
+          "url": "https://projectzomboid.com/blog/features-overview-build-42-20/",
+          "note": "Changes to Riverside, Rosewood, West Point and Muldraugh."
+        },
+        {
+          "label": "The Indie Stone · Re-Animated",
+          "url": "https://projectzomboid.com/blog/news/2015/02/re-animated/",
+          "note": "Original introduction of tainted river water and boiling in Build 31."
+        },
+        {
+          "label": "The Click · Clean water in Build 42",
+          "url": "https://www.theclick.gg/project-zomboid-how-to-get-clean-water/",
+          "note": "Residual water, cooking pots, boiling and fluid checks."
+        },
+        {
+          "label": "ProjectZom · Water",
+          "url": "https://projectzom.com/water.html",
+          "note": "Shutoff, tainted water and the sandbox warning setting in Build 42."
+        },
+        {
+          "label": "The Indie Stone · Build history",
+          "url": "https://projectzomboid.com/blog/news/2017/02/buildstatus/",
+          "note": "Current stable build when reviewed."
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "PC Build 42.23. Landmark guidance for the unmodded Build 42 map. Older saves and map mods can differ."
     },
     {
       "id": "louisville",
@@ -146,36 +240,74 @@
     {
       "id": "best-base-locations",
       "name": "Best Base Locations",
-      "dangerRating": "Varies",
-      "beginnerViable": true,
-      "lootQuality": "Varies",
-      "tone": "A great base is not the prettiest house — it is the one with water, fuel, fences and a way out.",
+      "seo": {
+        "title": "Project Zomboid base locations | Compare shelter and travel time"
+      },
+      "tone": "Choose a shelter by the trips you expect to repeat. Check the exits and your drinking supply before comparing travel times.",
+      "heroAlt": "Illustration for comparing base locations",
       "sections": [
         {
-          "h": "What Actually Makes A Base Good",
-          "body": "<p>Forget aesthetics. A long-term base needs four things: a water source, nearby fuel, defensibility, and escape routes. Survivors who choose a base for its looks rather than its logistics tend to relocate in a panic later.</p>"
+          "h": "Which building passes the first check?",
+          "body": "<p>Walk out of the building in two different directions. If both paths lead through the same narrow gate, plan another escape before moving your stockpile. A warehouse with room to spare may still be a poor choice if the loading yard is your only way out.</p><p>At a river house, try a complete water run. Collect the water, bring it home and boil it in a cooking pot on a working heat source. Keep a separate clean supply until you can confirm the water is safe. A short walk to the bank only solves collection.</p>"
         },
         {
-          "h": "Riverside Houses",
-          "body": "<p>A house on or near a river solves water permanently and enables fishing. Water access is the single most valuable base feature for a run that intends to last, which is why riverside property is so prized.</p>"
+          "h": "Which route will you repeat?",
+          "body": "<p>Suppose two houses pass those checks. You time the round trips with your usual load. In this example, the riverside house takes 4 minutes per water run and 18 per supply run. The house near the shops takes 12 minutes for water and 8 for supplies.</p><ul><li><strong>Two water runs and one supply run:</strong> the river house takes 4 + 4 + 18 = 26 minutes. The other takes 12 + 12 + 8 = 32. The river house saves 6 minutes.</li><li><strong>One water run and two supply runs:</strong> the river house takes 4 + 18 + 18 = 40 minutes. The other takes 12 + 8 + 8 = 28. The house near the shops saves 12 minutes.</li></ul>"
         },
         {
-          "h": "Warehouses",
-          "body": "<p>Warehouses offer huge interior space, few windows and strong walls. They are excellent fortress bases — but they are loud locations to reach and often sit in zombie-dense areas. Clear thoroughly before moving in.</p>"
-        },
-        {
-          "h": "Gas Stations",
-          "body": "<p>Basing at or near a gas station puts fuel — for vehicles and generators — directly under your control. The trade-off is that gas stations sit on busy roads with steady zombie traffic.</p>"
-        },
-        {
-          "h": "Fenced Compounds",
-          "body": "<p>Properties with existing fencing give you a defensive perimeter for free. A fenced yard turns a house into a base and is one of the most beginner-friendly features to look for.</p>"
-        },
-        {
-          "h": "Remote Cabins",
-          "body": "<p>Forest cabins are the safest possible bases — minimal zombie traffic, total privacy. The cost is isolation: loot runs are long, and you must be genuinely self-sufficient through farming, foraging and hunting to make a remote cabin work.</p>"
+          "h": "When to repeat the test",
+          "body": "<p>Those are made-up travel times. Record the walk out and the loaded return as one trip. If a full load requires a detour or another stop, time that route again. Include treatment time separately if the houses have different ways to boil water.</p>"
         }
-      ]
+      ],
+      "facts": [
+        [
+          "First check",
+          "Independent exits"
+        ],
+        [
+          "Second check",
+          "Drinking water"
+        ],
+        [
+          "Comparison",
+          "Full round trips"
+        ]
+      ],
+      "sidebarTip": "Before moving your stockpile, walk the route back with the load you actually plan to carry.",
+      "fieldNote": "Keep a temporary bed and a small cache at your first shelter until you have tried the new route in both directions.",
+      "related": [
+        {
+          "href": "/maps/riverside/",
+          "label": "Check Riverside water access"
+        },
+        {
+          "href": "/maps/",
+          "label": "Compare towns"
+        },
+        {
+          "href": "/guides/first-day-survival/",
+          "label": "Plan your first day"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Indie Stone · Re-Animated",
+          "url": "https://projectzomboid.com/blog/news/2015/02/re-animated/",
+          "note": "Original introduction of tainted river water and boiling in Build 31."
+        },
+        {
+          "label": "The Click · Clean water in Build 42",
+          "url": "https://www.theclick.gg/project-zomboid-how-to-get-clean-water/",
+          "note": "Residual water, cooking pots, boiling and fluid checks."
+        },
+        {
+          "label": "The Indie Stone · Build history",
+          "url": "https://projectzomboid.com/blog/news/2017/02/buildstatus/",
+          "note": "Current stable build when reviewed."
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "PC Build 42.23. Shelter selection is advice. Travel times are hypothetical."
     }
   ]
 });})();

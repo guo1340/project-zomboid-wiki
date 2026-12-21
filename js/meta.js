@@ -35,7 +35,7 @@
     occupations: 'Project Zomboid occupations compared — bonuses, beginner-friendliness and the best build for each playstyle.',
     skills: 'Project Zomboid skill guides — what each skill governs, the fastest XP methods, the best books and common mistakes.',
     weapons: 'Project Zomboid weapon guides — durability, damage, noise, endurance and the best and worst situations for each.',
-    maps: 'Project Zomboid map and location guides — danger ratings, loot quality, base spots and beginner viability for every town.',
+    maps: 'Plan a supply run in Rosewood, Muldraugh, West Point, Riverside or Louisville. Compare shelter routes and check map changes in Build 42.',
     build42: 'Project Zomboid Build 42 hub — crafting overhaul, animals, hunting, blacksmithing and the wilderness survival update.',
     vehicles: 'Project Zomboid vehicle guides — hotwiring, best cars, maintenance, fuel and towing for long-term survival.',
     mods: 'Project Zomboid mod guides — essential mods, multiplayer mods, load order and server-side mods, with compatibility notes.',

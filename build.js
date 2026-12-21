@@ -320,6 +320,9 @@ function sitemapFreq(route) {
 }
 
 function routeLastmod(route) {
+  if (route === "/maps") return D.mapDirectory.lastUpdated;
+  const town = D.maps.find((m) => route === "/maps/" + m.id);
+  if (town && town.lastUpdated) return town.lastUpdated;
   const buildTopic = D.build42.find((b) => route === "/build42/" + b.id);
   if (buildTopic && buildTopic.lastUpdated) return buildTopic.lastUpdated;
   if (route === '/privacy-policy') return '2026-12-18';
