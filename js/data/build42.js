@@ -4,41 +4,55 @@
     {
       "id": "build-42-overview",
       "name": "Build 42 Overview",
-      "intro": "Build 42 is the largest update in Project Zomboid history — close to a small expansion. It reframes the game around long-term survival depth rather than short, combat-driven runs.",
+      "intro": "Build 41 saves cannot load in Build 42. For an unmodded 42.22 world, make a separate backup before opening it in 42.23. Check mods separately.",
       "sections": [
         {
-          "h": "Crafting Overhaul",
-          "body": "<p>Build 42 rebuilds crafting from the ground up, adding far more depth and many new recipes and material chains. Self-sufficiency — making what you need instead of looting it — becomes a central pillar of survival rather than a side activity.</p>"
+          "h": "My Steam game updated but I was playing Build 41",
+          "body": "<p>Keep the Build 41 world separate. The old legacy41 option was removed. To finish that run, open the <a href=\"https://projectzomboid.com/blog/news/2026/12/update-on-build-41-and-back-up-betas/\">developer's branch instructions</a>. In Steam's Game Versions &amp; Betas, use the published code under Private Versions, choose Check Code and look for <strong>legacy41backup</strong>. This temporary branch runs the previous Build 41 version.</p><p>If you want the new crafting systems instead, start a separate Build 42 game. Keep the older save for the character you were already playing.</p>"
         },
         {
-          "h": "Animals",
-          "body": "<p>Animals arrive as a major new system. Wildlife and the option of raising livestock add a renewable food and resource layer that did not exist before, and reshape what a sustainable base looks like.</p>"
+          "h": "I have a 42.22 save and want to keep my base",
+          "body": "<p>The developers tested unmodded 42.22 saves in 42.23. The game makes a backup on first load of an older save. Keep your own copy before that first load so you know which version it came from.</p><p>There is no 42.22 backup branch for this release. If your base uses a mod that still needs an update, a spare save file alone cannot give you the old game version. Check the mod author's compatibility notes first. On a shared world, have the host confirm the version and mod list before everyone switches.</p>"
         },
         {
-          "h": "Hunting",
-          "body": "<p>With animals comes hunting — tracking, trapping and shooting wildlife for meat. It is a genuine alternative food strategy, especially valuable in winter when farming stalls.</p>"
-        },
-        {
-          "h": "Lighting Changes",
-          "body": "<p>Build 42 overhauls lighting. Nights and dark interiors are handled more realistically, which raises the value of light sources and of night-vision traits like Cat’s Eyes.</p>"
-        },
-        {
-          "h": "Animation Updates",
-          "body": "<p>New and improved animation systems make movement and combat read more clearly and feel more grounded.</p>"
-        },
-        {
-          "h": "Wilderness Systems",
-          "body": "<p>Expanded wilderness survival mechanics make living off the land — foraging, hunting, basic processing — a complete and viable playstyle rather than a fallback.</p>"
-        },
-        {
-          "h": "Multiplayer Changes",
-          "body": "<p>Build 42.23 improves the multiplayer server browser and vehicle sounds for connected players. Before updating a shared world, save a backup and check mod compatibility with the host. See the <a href=\"/patches\">42.23 release summary</a> for branch changes.</p>"
+          "h": "What should I check once I am back in the world?",
+          "body": "<p>If you run a generator, disconnect unused fridges and freezers in 42.23 and keep the stocked ones connected. Take fresh readings after you change the load. If you were about to carve a spear, review the inputs again. This update removed the Rake from Carve Spear recipes.</p>"
         }
       ],
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-21",
       "sources": [
         "build4223",
-        "officialBlogB42"
+        {
+          "label": "The Indie Stone · Build 41 and backup branches",
+          "url": "https://projectzomboid.com/blog/news/2026/12/update-on-build-41-and-back-up-betas/",
+          "note": "Steam branch access and the Build 41 save restriction."
+        },
+        {
+          "label": "The Indie Stone · Build 42.20 features",
+          "url": "https://projectzomboid.com/blog/features-overview-build-42-20/",
+          "note": "Recipe search, input selection, workstations and weapon parts."
+        }
+      ],
+      "seo": {
+        "title": "Project Zomboid Build 42.23 | Can You Load an Older Save?",
+        "description": "Build 41 saves cannot load in Build 42. For an unmodded 42.22 world, make a separate backup before opening it in 42.23. Check mods separately."
+      },
+      "fieldNote": "Write down the version of the world and the version of the game before you change branches. A copy of a save and a copy of the game solve different problems.",
+      "sidebarTip": "If Steam updated while you were away, check the save version first.",
+      "buildStatus": "PC, Build 42.23 stable on 14 December 2026. The Build 41 instructions apply to Steam.",
+      "related": [
+        {
+          "label": "Check generator runtime",
+          "href": "/skills/electrical/#generator"
+        },
+        {
+          "label": "Find an alternative crafting input",
+          "href": "/build42/crafting-overhaul/"
+        },
+        {
+          "label": "Track deer and plan the return trip",
+          "href": "/build42/animals-hunting/"
+        }
       ]
     },
     {
@@ -101,42 +115,110 @@
     {
       "id": "blacksmithing",
       "name": "Blacksmithing Guide",
-      "intro": "Blacksmithing is one of Build 42’s flagship new crafting paths — the route to forging your own tools and weapons when looting is no longer an option.",
+      "intro": "If you already have an Iron Chunk, plan a Primitive Forge for your first Iron Bar Quarter. A Primitive Furnace handles a different job, recovering metal.",
       "sections": [
         {
-          "h": "Forge Setup",
-          "body": "<p>Blacksmithing begins with a working forge and the right station equipment. Establishing that setup is an investment, but it unlocks genuine independence from looted metal tools.</p>"
+          "h": "Choose the site from the materials you have",
+          "body": "<p>If you are starting with ore, leave a place for a furnace as well as the forge. If your stock already includes chunks, try the quarter bar first. Put the forge near the charcoal and metal you expect to carry most often. This is a hauling suggestion, not a placement rule.</p>"
         },
         {
-          "h": "Material Gathering",
-          "body": "<p>Forging consumes metal, fuel for the forge, and time. A blacksmithing operation needs a steady materials pipeline — scrap metal, fuel — feeding it, so plan the supply chain alongside the forge itself.</p>"
+          "h": "Pack the construction materials",
+          "body": "<p>The 42.20.4 workstation list gives a Primitive Forge a cost of <strong>10 Stone, one Stone Anvil and one unit of concrete or clay cement</strong>. The anvil goes into the forge when you build it. If making your own anvil, check Masonry 2, one Large Stone and a hammer or club hammer. Keep that Large Stone separate from the ordinary Stone count.</p><p>Adding a Primitive Furnace to the plan takes another four Stone, six Clay and one more binder unit in that list. For both stations, pack 14 ordinary Stone, six Clay, two binder units and the anvil. If the anvil is already made, leave the extra Large Stone off your shopping list.</p>"
         },
         {
-          "h": "Crafting Priorities",
-          "body": "<p>Early on, prioritise forging tools and durable melee weapons that directly extend your survival. Decorative or marginal items can wait until the core toolkit is secure.</p>"
-        },
-        {
-          "h": "Repair Economy",
-          "body": "<p>The deeper value of blacksmithing is repair and renewal. A survivor who can forge and refurbish metal gear is no longer on a countdown timer toward broken tools — the run becomes genuinely self-sustaining.</p>"
+          "h": "Try the quarter bar before a full bar",
+          "body": "<p>At a Primitive Forge, look for <strong>Forge Bar Quarter from Chunk</strong>. In the 42.22 recipe, use one Iron Chunk and one charcoal. Take a hammer or club hammer and either crude tongs or regular tongs. Those tools stay with you. The output is an Iron Bar Quarter.</p><p>The full <strong>Forge Bar From Chunks</strong> recipe takes four Iron Chunks and four charcoal for an Iron Bar. It lists regular tongs. If you have enough metal but only crude tongs, decide whether a quarter bar actually fits the next recipe before spending any fuel.</p>"
         }
+      ],
+      "seo": {
+        "title": "Project Zomboid Blacksmithing | Primitive Forge Setup and Tongs",
+        "description": "If you already have an Iron Chunk, plan a Primitive Forge for your first Iron Bar Quarter. A Primitive Furnace handles a different job, recovering metal."
+      },
+      "fieldNote": "Check the tool line before committing your charcoal. A set of crude tongs can be useful even when the full bar recipe is unavailable.",
+      "sidebarTip": "Bring the Stone Anvil to the build site. It is part of the forge recipe.",
+      "buildStatus": "Unmodded Build 42. Construction example from 42.20.4 and November game data. Forging example from 42.22. Check the recipe in your build before hauling supplies.",
+      "lastUpdated": "2026-12-21",
+      "related": [
+        {
+          "label": "Look up a recipe by output",
+          "href": "/build42/crafting-overhaul/"
+        },
+        {
+          "label": "Check your Build 42 save",
+          "href": "/build42/build-42-overview/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "pype.org · Starter workstation materials",
+          "url": "https://pype.org/en/zomboid/skills/blacksmithing/getting-started/",
+          "note": "Build 42.20.4 anvil, forge and furnace requirements."
+        },
+        {
+          "label": "HydeCo · Build 42.22 blacksmithing recipes",
+          "url": "https://hydecogames.com/tools/recipes/blacksmithing/",
+          "note": "Compare Forge Bar From Chunks with Forge Bar Quarter from Chunk."
+        },
+        {
+          "label": "ProjectZom · Blacksmithing and blade recipes",
+          "url": "https://projectzom.com/recipes-blacksmithing.html",
+          "note": "November 2026 game data on forge construction, charcoal and tongs."
+        },
+        "build4223"
       ]
     },
     {
       "id": "crafting-overhaul",
       "name": "Crafting Overhaul",
-      "intro": "Build 42’s crafting overhaul is the connective tissue of the whole update — the system that ties wilderness, animals, blacksmithing and base-building into one self-sufficiency loop.",
+      "intro": "Search by the item you want to make, then by the ingredient you have. Compare both results before deciding whether to find another tool or move to a workstation.",
       "sections": [
         {
-          "h": "What Changed",
-          "body": "<p>Crafting is dramatically deeper and broader. There are more recipes, more material chains, and far more that you can produce yourself rather than scavenge. The intended arc of a run shifts from \"loot until it runs out\" to \"build something that does not run out.\"</p>"
+          "h": "The recipe I remember is missing",
+          "body": "<p>Start with the output. Suppose an older guide tells you to use a Rake for a spear. Searching only for the Rake sends you in the wrong direction in 42.23. The developers removed it from Carve Spear recipes. Search for the spear instead and look at which inputs your game accepts now.</p>"
         },
         {
-          "h": "Why It Matters For Survival",
-          "body": "<p>Old runs ended when supplies dried up. The overhaul makes long-term self-sufficiency a real, reachable goal — crafted food, tools, materials and repairs replace a dependence on finite loot.</p>"
+          "h": "I can see the recipe but cannot make it",
+          "body": "<ol><li><strong>Read the result.</strong> An Iron Bar and an Iron Bar Quarter are different outputs. Match the wording of the next project.</li><li><strong>Check the station.</strong> Build 42 uses different work surfaces and devices. Compare the station on the selected recipe with the one you are using.</li><li><strong>Look for a tool mismatch.</strong> In the 42.22 blacksmithing list both bar recipes work at a Primitive Forge, but crude tongs are listed for the quarter bar and absent from Forge Bar From Chunks. Moving to another forge would leave that tool problem unresolved.</li></ol>"
         },
         {
-          "h": "Learning The New System",
-          "body": "<p>Because the overhaul is so extensive, older guides and old muscle memory will mislead you. Treat crafting as something to relearn in the current build — check recipes, stations and material requirements in-game rather than assuming.</p>"
+          "h": "I want to save a scarce ingredient",
+          "body": "<p>When a recipe lets you choose, check which input is selected before starting a batch. For example, if you have both Iron Chunks and Steel Chunks, the quarter bar recipe follows the material you choose. Pick iron for an Iron Bar Quarter and keep the steel for later. Make a single piece and check the result before repeating it.</p>"
+        }
+      ],
+      "seo": {
+        "title": "Project Zomboid Build 42 Crafting | Find Recipes and Missing Tools",
+        "description": "Search by the item you want to make, then by the ingredient you have. Compare both results before deciding whether to find another tool or move to a workstation."
+      },
+      "fieldNote": "If the end product needs a full bar, check its exact name before turning chunks into smaller pieces.",
+      "sidebarTip": "Read the selected ingredient before confirming a batch.",
+      "buildStatus": "PC, unmodded Build 42. Search controls from 42.20, forging example from 42.22 and Rake change from 42.23.",
+      "lastUpdated": "2026-12-21",
+      "related": [
+        {
+          "label": "Plan the forge and fuel",
+          "href": "/build42/blacksmithing/"
+        },
+        {
+          "label": "Check older saves and branch changes",
+          "href": "/build42/build-42-overview/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Indie Stone · Build 42.20 features",
+          "url": "https://projectzomboid.com/blog/features-overview-build-42-20/",
+          "note": "Recipe search, input selection, workstations and weapon parts."
+        },
+        "build4223",
+        {
+          "label": "HydeCo · Build 42.22 blacksmithing recipes",
+          "url": "https://hydecogames.com/tools/recipes/blacksmithing/",
+          "note": "Compare Forge Bar From Chunks with Forge Bar Quarter from Chunk."
+        },
+        {
+          "label": "ProjectZom · Blacksmithing and blade recipes",
+          "url": "https://projectzom.com/recipes-blacksmithing.html",
+          "note": "November 2026 game data on forge construction, charcoal and tongs."
         }
       ]
     }
