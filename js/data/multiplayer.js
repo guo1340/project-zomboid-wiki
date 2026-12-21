@@ -179,60 +179,33 @@
     {
       "id": "co-op-survival",
       "name": "Co-op Survival Guide",
-      "intro": "A group can survive longer than one player, but only if the group is organised. More people means more noise, more food consumed, more mistakes, and more chances someone opens the wrong door.",
-      "heroAlt": "A Project Zomboid co-op survivor group defending a shared safehouse",
+      "intro": "If your friend disappears from the map, check the server’s player visibility setting. Agree on a meeting point you can both find without a marker.",
+      "heroAlt": "Zombies crossing a white fence toward a survivor working in a vegetable garden.",
       "seo": {
-        "title": "Co-op Survival Guide | Project Zomboid Survival Wiki",
-        "description": "Learn how to survive Project Zomboid co-op with group roles, base organization, shared loot rules, and safer combat habits.",
+        "title": "Project Zomboid Co-op Survival Guide | Find friends and share a safehouse",
+        "description": "Find a missing teammate, check map visibility and test safehouse access in Project Zomboid Build 42. Plan a two-player supply run with a fallback meeting point.",
         "keywords": [
-          "project zomboid co-op guide",
-          "project zomboid multiplayer survival",
-          "project zomboid group base"
+          "Project Zomboid co-op survival",
+          "multiplayer map visibility",
+          "safehouse permissions"
         ]
       },
       "sections": [
         {
-          "h": "Co-op Survival Is Logistics",
-          "body": "<p>Co-op does not make survival easier by default — it makes it bigger. A coordinated group is far stronger than a solo survivor; an uncoordinated one is just a louder, hungrier target.</p>"
+          "h": "Why can’t I see my teammate?",
+          "body": "<p>First, confirm that you joined the same server. If your friend cannot join at all, compare game versions with the host. For a private Steam game, the host can use <strong>Invite Friends</strong> from the Escape menu.</p><p>If you are both playing, ask the host to check <strong>Players on the map</strong> (MapRemotePlayerVisibility). Build 42 offers Hidden, Friends, Friends and nearby players, and Everyone. When the setting is Hidden, turning on the minimap alone will not show your partner. The host controls those options separately.</p>"
         },
         {
-          "h": "Assign Roles Early",
-          "list": [
-            "Scout: checks new areas before everyone enters",
-            "Driver: manages vehicles and escape routes",
-            "Builder: handles carpentry and base work",
-            "Mechanic: maintains cars and generators",
-            "Quartermaster: organises loot",
-            "Farmer / Cook: handles food sustainability",
-            "Medic: manages first-aid supplies"
-          ]
+          "h": "Try a supply run without map markers",
+          "body": "<p>Suppose you want tools from a shop. One of you offers to drive and the other to search the shelves. These are jobs you can swap during the trip. Here is one way to agree on the handoff.</p><ol><li><strong>Before you split up,</strong> point out the shop entrance and a fallback such as the last crossroads you passed. Pick a side of the road so you can find each other after dark.</li><li><strong>At the shop,</strong> the driver watches the road while the shopper looks for the tool. If the entrance gets crowded, call off the pickup and meet at the crossroads.</li><li><strong>If contact breaks,</strong> follow the fallback plan. Avoid having the driver circle the shop while the shopper walks farther away looking for the car.</li></ol>"
         },
         {
-          "h": "Shared Base Rules",
-          "list": [
-            "Where tools go",
-            "Where weapons go",
-            "Who drives which vehicles",
-            "When it is acceptable to use guns",
-            "How to mark cleared buildings",
-            "Where emergency bags are stored"
-          ],
-          "body": "<p>Agree these out loud, early. Most base drama is not malice — it is two people who assumed different rules.</p>"
+          "h": "Can your partner use the base?",
+          "body": "<p>A safehouse claim depends on the server rules. Ask whether players can claim a building, whether an admin must do it and whether you need to survive a certain number of days first. Once you have a claim, check the safehouse member list and add your partner through the safehouse panel.</p><p>Walking through the door does not prove membership. A server can let outsiders enter while preventing them from taking items. Respawning at a safehouse is another separate setting.</p>"
         },
         {
-          "h": "Group Combat Rules",
-          "list": [
-            "Do not swing through each other",
-            "Call out exhaustion",
-            "Avoid indoor group fights",
-            "Retreat before panic spreads",
-            "Do not fire guns without agreement",
-            "Keep one escape route open"
-          ]
-        },
-        {
-          "h": "Beginner Mistake",
-          "mistake": "The biggest multiplayer killer is confidence. Three players see ten zombies and assume it is safe. Then one misses, one trips, one panics, and suddenly the group is arguing over who got bitten first."
+          "h": "Test the handoff before moving your stock",
+          "body": "<p>Leave a spare tool in a container. Ask your partner to take it out and put it back. If they can enter but cannot take it, check membership and the server’s looting rule before moving the rest of your gear.</p><p>Even a successful test only tells you what your teammate can do. Ask the host about outsider access before leaving valuables. Pick a separate container for supplies anyone in the group can take on a trip.</p>"
         }
       ],
       "related": [
@@ -254,9 +227,36 @@
         }
       ],
       "sources": [
-        "steamStore",
-        "indieStoneForums"
-      ]
+        {
+          "label": "PZwiki · Server settings",
+          "url": "https://pzwiki.net/wiki/Server_settings",
+          "note": "Map visibility, claim restrictions, visitor access, loot and respawn options."
+        },
+        {
+          "label": "PZwiki · Multiplayer",
+          "url": "https://pzwiki.net/wiki/Multiplayer",
+          "note": "Connecting to an online server."
+        },
+        {
+          "label": "ProjectZom · Multiplayer",
+          "url": "https://projectzom.com/multiplayer.html",
+          "note": "Matching builds, Steam invitations and safehouse membership."
+        },
+        {
+          "label": "Play Your Way · Map settings",
+          "url": "https://playyourway.com.au/help/how-to-turn-on-the-minimap-and-player-dots-in-project-zomboid",
+          "note": "Build 42 visibility choices and the separate minimap option."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "Stable release and server browser changes."
+        }
+      ],
+      "survivorTip": "Ask your partner to describe the meeting point from the direction they will approach it. A turn on your left can be on their right.",
+      "sidebarTip": "Agree on a second meeting point in case the first is crowded. Say which side of the building you mean.",
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "PC online co-op, Build 42.23. The settings references cover earlier Build 42 releases. Check your host’s options. The supply run and storage test are team suggestions."
     },
     {
       "id": "pvp-guide",

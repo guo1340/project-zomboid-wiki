@@ -106,7 +106,8 @@
     return (list || []).map((s) => (typeof s === 'string' ? D.sourceRegistry[s] : s)).filter(Boolean);
   }
 
-  function sourceNotes(entity) {
+  function sourceNotes(entity, articleSources = false) {
+    const tagName = articleSources ? 'section' : 'aside';
     const site = D.site;
     const last = (entity && entity.lastUpdated) || site.lastUpdated;
     const build = (entity && entity.buildStatus) || site.buildStatus;
@@ -117,7 +118,7 @@
     ).join('')}</ul>`;
     const modNote = entity && entity.modNote
       ? `<p class="src-uncertain">${esc(entity.modNote)}</p>` : '';
-    return `<aside class="source-notes" aria-label="Sources and update notes">
+    return `<${tagName} class="source-notes" aria-label="Sources and update notes">
       <div class="src-head">Sources &amp; Update Notes</div>
       <div class="src-meta">
         <span><strong>Last updated:</strong> ${esc(last)}</span>
@@ -127,7 +128,7 @@
       ${links}
       ${modNote}
       <p class="src-uncertain">Check the article date and your save version. Older guides may predate <a href="/patches">Build 42.23</a>.</p>
-    </aside>`;
+    </${tagName}>`;
   }
 
   /* -------------------- related pages -------------------- */
@@ -1129,9 +1130,9 @@
         ${heroBlock('multiplayer', mp)}
         <p class="lore">${esc(mp.intro)}</p>
         ${sectionsHTML(mp.sections)}
-        ${tipBox()}
+        ${tipBox(mp.survivorTip)}
         ${relatedBlock(mp)}
-        ${sourceNotes(mp)}
+        ${sourceNotes(mp, mp.sources?.some(s => s.url))}
       </div>
       ${adSlot('in-article')}
     `;

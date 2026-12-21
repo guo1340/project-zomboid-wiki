@@ -320,6 +320,8 @@ function sitemapFreq(route) {
 }
 
 function routeLastmod(route) {
+  const multiplayer = D.multiplayer.find((m) => route === "/multiplayer/" + m.id);
+  if (multiplayer && multiplayer.lastUpdated) return multiplayer.lastUpdated;
   if (route === "/tips") return "2026-12-21";
   if (route === "/maps") return D.mapDirectory.lastUpdated;
   const town = D.maps.find((m) => route === "/maps/" + m.id);
