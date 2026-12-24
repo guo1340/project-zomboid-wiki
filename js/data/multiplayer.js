@@ -320,55 +320,31 @@
       "id": "server-admin-tips",
       "name": "Server Admin Tips",
       "intro": "A good admin does not just ban griefers. A good admin prevents confusion before it becomes drama.",
-      "heroAlt": "A Project Zomboid dedicated server administration console",
+      "heroAlt": "A survivor outside a farming supply store in the rain with a parked car and approaching zombies",
       "seo": {
-        "title": "Server Admin Tips | Project Zomboid Survival Wiki",
-        "description": "Practical Project Zomboid server admin tips for backups, rules, mods, grief prevention, loot settings, and player management.",
-        "keywords": [
-          "project zomboid server admin",
-          "project zomboid dedicated server",
-          "project zomboid server tips"
-        ]
+        "title": "Server Admin Tips for Backups and Mod Updates | Project Zomboid",
+        "description": "Check a Project Zomboid server backup, diagnose a world that looks reset and decide when to reopen a modded server after an update."
       },
       "sections": [
         {
-          "h": "Admin Work Is Prevention",
-          "body": "<p>Most server drama is preventable. Clear rules, regular backups and tested changes stop the arguments that otherwise eat your evenings. Reactive moderation is a last resort, not a strategy.</p>"
+          "h": "What to record before shutdown",
+          "body": "<p>Pick a quiet window. Tell players when to log out and ask them to note their location and one distinctive item. Record the running build, active server profile, enabled mods and load order. Arrange a clean save and shutdown using your host’s controls. Take a full backup and keep an untouched copy apart from the test installation.</p>"
         },
         {
-          "h": "Admin Checklist",
-          "list": [
-            "Write server rules clearly",
-            "Back up saves regularly",
-            "Test mods before adding them",
-            "Announce setting changes",
-            "Define PvP rules",
-            "Define safehouse rules",
-            "Define vehicle ownership rules",
-            "Define loot respawn expectations",
-            "Have a plan for rollback situations"
-          ]
+          "h": "The map looks new. Is the save gone?",
+          "body": "<p>First check the profile name. In PZwiki’s Windows dedicated server example, the default profile is <code>servertest</code>. Under the server account’s Zomboid folder, look for the matching names below. Hosted panels and custom installations can use other locations.</p><ul><li><strong>Server</strong> holds <code>servertest.ini</code> and <code>servertest_<wbr>SandboxVars.lua</code> for settings.</li><li><strong>Saves/Multiplayer</strong> holds the <code>servertest</code> world folder.</li></ul><p>If your normal profile is called Riverside and the test copy loads servertest, pause there. A different profile can generate a fresh world. Check the selected name and the restored folders before declaring a wipe. These names help identify the world. Keep the complete backup for recovery.</p>"
         },
         {
-          "h": "Common Admin Problems",
-          "list": [
-            "Adding mods mid-save without testing",
-            "Unclear PvP expectations",
-            "Unlimited loot respawn ruining progression",
-            "No backup before a major change",
-            "Players not knowing what counts as griefing"
-          ]
+          "h": "Test the restore before the update",
+          "body": "<p>On an isolated copy, check the old world first if your host supports the existing version. Then try the proposed change on another copy. For each test, have the same player reconnect and compare their character, the base and the chosen crate. If only the updated copy fails, keep it closed and check the mod authors’ compatibility notes.</p><p>For example, The Indie Stone tested unmodded 42.22 saves with 42.23. The studio could not guarantee that every combination of mods would work. It also withheld the 42.22 backup branch for security reasons. A save archive alone cannot supply a missing game version.</p>"
         },
         {
-          "h": "Server Rule Examples",
-          "list": [
-            "No destroying claimed safehouses",
-            "No stealing from claimed safehouse containers",
-            "PvP only outside protected zones",
-            "Do not lure hordes into bases intentionally",
-            "Do not block public roads with wrecks unless it is an approved event",
-            "Vehicle ownership must be respected inside a claimed safehouse"
-          ]
+          "h": "How much play would a rollback erase?",
+          "body": "<p>Suppose your last usable snapshot was at 19:40 and play stopped at 20:15 on the same evening. That leaves 20 minutes before the hour plus 15 after it, or 35 minutes of progress at risk. Tell the group which snapshot you can restore and what might be lost before deciding whether to reopen.</p>"
+        },
+        {
+          "h": "A rule players can actually apply",
+          "body": "<p>For a shared garage, try this house rule. Anyone may borrow the marked supply car, but ask its driver before taking another vehicle. Record the destination and return time in group chat. If the car disappears after maintenance, check the last trip against the snapshot time before treating it as theft.</p>"
         }
       ],
       "related": [
@@ -386,9 +362,32 @@
         }
       ],
       "sources": [
-        "steamStore",
-        "indieStoneForums"
-      ]
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "note": "Stable release and save compatibility notes.",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/"
+        },
+        {
+          "label": "PZwiki · Dedicated server",
+          "url": "https://pzwiki.net/wiki/Dedicated_server",
+          "note": "42.13.0 documentation for profile names, Windows settings and world folders."
+        },
+        {
+          "label": "PZwiki · Server settings",
+          "url": "https://pzwiki.net/wiki/Server_settings",
+          "note": "Configuration and sandbox filenames in earlier Build 42 documentation."
+        },
+        {
+          "label": "The Indie Stone · Preparing for 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/prepping-for-42-23-stable/",
+          "note": "Mod storage changes and compatibility cautions ahead of release."
+        }
+      ],
+      "opening": "Before updating a live server, prove you can load a separate copy of the right world. Ask a regular player to check something only your group would recognise, like the contents of a particular crate.",
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "PC dedicated servers. The update example covers 42.22 to 42.23. The Windows file example comes from 42.13.0 documentation.",
+      "survivorTip": "Write down one thing a test player should find in the world and one thing they should have in their inventory.",
+      "sidebarTip": "Keep the last known working backup separate from the copy you are testing."
     },
     {
       "id": "multiplayer-etiquette",

@@ -580,19 +580,30 @@
      OCCUPATIONS
      ============================================================ */
   function renderOccupationsList() {
+    const directory = D.occupationDirectory;
     main.innerHTML = `
       ${adSlot('banner')}
-      <div class="page">
-        <h1>Occupations</h1>
-        <div class="breadcrumb">Home / Occupations</div>
-        <p>Your occupation is a bundle of pre-spent skill points and, sometimes, a unique capability. Pick the one that fixes the weakness your playstyle cannot afford.</p>
+      <div class="page article">
+        <h1>Occupations and starting points</h1>
+        <div class="breadcrumb"><a href="/">Home</a> / Occupations</div>
+        <p>For a first run without negative traits, compare Firefighter and Lumberjack. Both start at zero. If you want points to spend on traits instead, start with Custom Occupation.</p>
+        <h2>Who should take the car?</h2>
+        <p>Suppose your group finds a car without a key. A Burglar can attempt to <a href="/vehicles/how-to-hotwire-cars/">hotwire it</a> immediately. Other survivors need Electrical 1 and Mechanics 2. A fresh Mechanic meets the Mechanics requirement but still lacks Electrical. If a teammate already has the keys, the Mechanic’s repair skills may be more useful on this trip.</p>
+        <h2>Compare nine starts in Build 42.23</h2>
+        <p>Each badge shows your trait balance before any other choices. A negative number means you need to earn points back with drawbacks. Older guides here use names such as Fire Officer and can show earlier bonuses. Use the balance in your own character creator if it differs.</p>
         <div class="cards">
-          ${D.occupations.map((o) => `
-            <a class="card" href="/occupations/${esc(o.id)}/">
-              <h4>${esc(o.name)} ${tag('Beginner: ' + o.beginnerFriendly, o.beginnerFriendly === 'High' ? 'good' : '')}</h4>
-              <p>${esc(o.summary)}</p>
-            </a>`).join('')}
+          ${D.occupations.map((o) => {
+            const [points, name, summary] = directory.options[o.id];
+            return `<a class="card" href="/occupations/${esc(o.id)}/">
+              <h3>${esc(name)} ${tag((points > 0 ? '+' : '') + points + ' points', points > 0 ? 'good' : '')}</h3>
+              <p>${esc(summary)}</p>
+            </a>`;
+          }).join('')}
         </div>
+        <h2>Can you afford Fast Reader?</h2>
+        <p>Start with no extra points or other traits. Fast Reader costs two points. With Custom Occupation you keep 8 − 2 = 6 points. With Police Officer you start four points short and need 4 + 2 = 6 points back from negative traits. With Veteran you need 8 + 2 = 10 points back.</p>
+        <p>If you can live with six points of drawbacks, Police Officer just balances and Veteran still needs four more. If those costs feel too high, compare <a href="/traits/">other traits</a> before locking in your occupation.</p>
+        ${sourceNotes(directory, true)}
       </div>
       ${adSlot('in-article')}
     `;
@@ -1128,7 +1139,7 @@
         <div class="breadcrumb"><a href="/multiplayer">Multiplayer</a> / ${esc(mp.name)}</div>
         <h1>${esc(mp.name)}</h1>
         ${heroBlock('multiplayer', mp)}
-        <p class="lore">${esc(mp.intro)}</p>
+        <p class="lore">${esc(mp.opening || mp.intro)}</p>
         ${sectionsHTML(mp.sections)}
         ${tipBox(mp.survivorTip)}
         ${relatedBlock(mp)}

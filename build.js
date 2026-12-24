@@ -330,6 +330,7 @@ function routeLastmod(route) {
   if (buildTopic && buildTopic.lastUpdated) return buildTopic.lastUpdated;
   if (route === '/privacy-policy') return '2026-12-18';
   if (route === '/' || route === '/guides' || route === '/guides/surviving-winter') return '2026-12-18';
+  if (route === "/occupations") return D.occupationDirectory.lastUpdated;
   const occupation = D.occupations.find((o) => route === "/occupations/" + o.id);
   if (occupation && occupation.lastUpdated) return occupation.lastUpdated;
   const skill = D.skills.find((s) => route === "/skills/" + s.id);

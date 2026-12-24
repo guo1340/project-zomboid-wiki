@@ -2,6 +2,11 @@
 (function(){const root=typeof window!=='undefined'?window:globalThis;root.WikiData=root.WikiData||{};Object.assign(root.WikiData,{
   "searchIndex": [
     {
+      "title": "Occupations and starting points",
+      "sub": "Character creation · Firefighter, Burglar and more",
+      "href": "/occupations"
+    },
+    {
       "title": "Generator Guide and Fuel Runtime Calculator",
       "sub": "Tool · Electrical",
       "href": "/skills/electrical#generator"
@@ -393,7 +398,7 @@
     },
     {
       "title": "Server Admin Tips",
-      "sub": "Multiplayer",
+      "sub": "Multiplayer · Backups, rollbacks and mod updates",
       "href": "/multiplayer/server-admin-tips"
     },
     {

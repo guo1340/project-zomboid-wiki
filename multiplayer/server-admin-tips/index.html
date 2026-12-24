@@ -5,23 +5,23 @@
     <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- pzw:head -->
-    <title>Server Admin Tips | Project Zomboid Survival Wiki</title>
-    <meta name="description" content="Practical Project Zomboid server admin tips for backups, rules, mods, grief prevention, loot settings, and player management." />
-    <meta name="keywords" content="project zomboid server admin, project zomboid dedicated server, project zomboid server tips" />
+    <title>Server Admin Tips for Backups and Mod Updates | Project Zomboid</title>
+    <meta name="description" content="Check a Project Zomboid server backup, diagnose a world that looks reset and decide when to reopen a modded server after an update." />
+    <meta name="keywords" content="project zomboid, project zomboid wiki, project zomboid server admin tips, project zomboid multiplayer" />
     <link rel="canonical" href="https://project-zomboid.gamewikihub.com/multiplayer/server-admin-tips/" />
     <meta property="og:site_name" content="Project Zomboid Survival Wiki" />
-    <meta property="og:title" content="Server Admin Tips | Project Zomboid Survival Wiki" />
-    <meta property="og:description" content="Practical Project Zomboid server admin tips for backups, rules, mods, grief prevention, loot settings, and player management." />
+    <meta property="og:title" content="Server Admin Tips for Backups and Mod Updates | Project Zomboid" />
+    <meta property="og:description" content="Check a Project Zomboid server backup, diagnose a world that looks reset and decide when to reopen a modded server after an update." />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://project-zomboid.gamewikihub.com/multiplayer/server-admin-tips/" />
     <meta property="og:image" content="https://project-zomboid.gamewikihub.com/assets/images/multiplayer/server-admin-tips.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Server Admin Tips | Project Zomboid Survival Wiki" />
-    <meta name="twitter:description" content="Practical Project Zomboid server admin tips for backups, rules, mods, grief prevention, loot settings, and player management." />
+    <meta name="twitter:title" content="Server Admin Tips for Backups and Mod Updates | Project Zomboid" />
+    <meta name="twitter:description" content="Check a Project Zomboid server backup, diagnose a world that looks reset and decide when to reopen a modded server after an update." />
     <meta name="twitter:image" content="https://project-zomboid.gamewikihub.com/assets/images/multiplayer/server-admin-tips.jpg" />
     <!-- /pzw:head -->
     <!-- pzw:jsonld -->
-    <script type="application/ld+json" id="pzw-jsonld">{"@context":"https://schema.org","@type":"Article","headline":"Server Admin Tips","description":"Practical Project Zomboid server admin tips for backups, rules, mods, grief prevention, loot settings, and player management.","image":"https://project-zomboid.gamewikihub.com/assets/images/multiplayer/server-admin-tips.jpg","url":"https://project-zomboid.gamewikihub.com/multiplayer/server-admin-tips/","datePublished":"2026-05-22","dateModified":"2026-05-22","author":{"@type":"Organization","name":"Project Zomboid Survival Wiki"},"publisher":{"@type":"Organization","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://project-zomboid.gamewikihub.com/multiplayer/server-admin-tips/"}}</script>
+    <script type="application/ld+json" id="pzw-jsonld">{"@context":"https://schema.org","@type":"Article","headline":"Server Admin Tips","description":"Check a Project Zomboid server backup, diagnose a world that looks reset and decide when to reopen a modded server after an update.","image":"https://project-zomboid.gamewikihub.com/assets/images/multiplayer/server-admin-tips.jpg","url":"https://project-zomboid.gamewikihub.com/multiplayer/server-admin-tips/","datePublished":"2026-05-22","dateModified":"2026-12-24","author":{"@type":"Organization","name":"Project Zomboid Survival Wiki"},"publisher":{"@type":"Organization","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://project-zomboid.gamewikihub.com/multiplayer/server-admin-tips/"}}</script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -163,30 +163,30 @@
         <div class="breadcrumb"><a href="/multiplayer/">Multiplayer</a> / Server Admin Tips</div>
         <h1>Server Admin Tips</h1>
         <figure class="page-hero">
-      <img src="/assets/images/multiplayer/server-admin-tips.jpg" alt="A Project Zomboid dedicated server administration console" width="1200" height="500"
+      <img src="/assets/images/multiplayer/server-admin-tips.jpg" alt="A survivor outside a farming supply store in the rain with a parked car and approaching zombies" width="1200" height="500"
         onerror="this.closest('.page-hero').classList.add('hero-missing');this.remove();">
       <span class="hero-fallback" aria-hidden="true">Server Admin Tips</span>
     </figure>
-        <p class="lore">A good admin does not just ban griefers. A good admin prevents confusion before it becomes drama.</p>
-        <h3>Admin Work Is Prevention</h3><p>Most server drama is preventable. Clear rules, regular backups and tested changes stop the arguments that otherwise eat your evenings. Reactive moderation is a last resort, not a strategy.</p><h3>Admin Checklist</h3><ul><li>Write server rules clearly</li><li>Back up saves regularly</li><li>Test mods before adding them</li><li>Announce setting changes</li><li>Define PvP rules</li><li>Define safehouse rules</li><li>Define vehicle ownership rules</li><li>Define loot respawn expectations</li><li>Have a plan for rollback situations</li></ul><h3>Common Admin Problems</h3><ul><li>Adding mods mid-save without testing</li><li>Unclear PvP expectations</li><li>Unlimited loot respawn ruining progression</li><li>No backup before a major change</li><li>Players not knowing what counts as griefing</li></ul><h3>Server Rule Examples</h3><ul><li>No destroying claimed safehouses</li><li>No stealing from claimed safehouse containers</li><li>PvP only outside protected zones</li><li>Do not lure hordes into bases intentionally</li><li>Do not block public roads with wrecks unless it is an approved event</li><li>Vehicle ownership must be respected inside a claimed safehouse</li></ul>
-        <div class="survivor-tip"><span class="st-label">Survivor Tip</span><p>&ldquo;Walk, do not run. Exhaustion kills more survivors than zombies.&rdquo;</p></div>
+        <p class="lore">Before updating a live server, prove you can load a separate copy of the right world. Ask a regular player to check something only your group would recognise, like the contents of a particular crate.</p>
+        <h3>What to record before shutdown</h3><p>Pick a quiet window. Tell players when to log out and ask them to note their location and one distinctive item. Record the running build, active server profile, enabled mods and load order. Arrange a clean save and shutdown using your host’s controls. Take a full backup and keep an untouched copy apart from the test installation.</p><h3>The map looks new. Is the save gone?</h3><p>First check the profile name. In PZwiki’s Windows dedicated server example, the default profile is <code>servertest</code>. Under the server account’s Zomboid folder, look for the matching names below. Hosted panels and custom installations can use other locations.</p><ul><li><strong>Server</strong> holds <code>servertest.ini</code> and <code>servertest_<wbr>SandboxVars.lua</code> for settings.</li><li><strong>Saves/Multiplayer</strong> holds the <code>servertest</code> world folder.</li></ul><p>If your normal profile is called Riverside and the test copy loads servertest, pause there. A different profile can generate a fresh world. Check the selected name and the restored folders before declaring a wipe. These names help identify the world. Keep the complete backup for recovery.</p><h3>Test the restore before the update</h3><p>On an isolated copy, check the old world first if your host supports the existing version. Then try the proposed change on another copy. For each test, have the same player reconnect and compare their character, the base and the chosen crate. If only the updated copy fails, keep it closed and check the mod authors’ compatibility notes.</p><p>For example, The Indie Stone tested unmodded 42.22 saves with 42.23. The studio could not guarantee that every combination of mods would work. It also withheld the 42.22 backup branch for security reasons. A save archive alone cannot supply a missing game version.</p><h3>How much play would a rollback erase?</h3><p>Suppose your last usable snapshot was at 19:40 and play stopped at 20:15 on the same evening. That leaves 20 minutes before the hour plus 15 after it, or 35 minutes of progress at risk. Tell the group which snapshot you can restore and what might be lost before deciding whether to reopen.</p><h3>A rule players can actually apply</h3><p>For a shared garage, try this house rule. Anyone may borrow the marked supply car, but ask its driver before taking another vehicle. Record the destination and return time in group chat. If the car disappears after maintenance, check the last trip against the snapshot time before treating it as theft.</p>
+        <div class="survivor-tip"><span class="st-label">Survivor Tip</span><p>&ldquo;Write down one thing a test player should find in the world and one thing they should have in their inventory.&rdquo;</p></div>
         <nav class="related" aria-label="Related pages">
       <h3>Related Pages</h3>
       <div class="related-grid">
         <a class="related-card" href="/multiplayer/best-server-settings/">Best Server Settings</a><a class="related-card" href="/mods/server-mods/">Server Mods</a><a class="related-card" href="/mods/mod-load-order/">Mod Load Order</a>
       </div>
     </nav>
-        <aside class="source-notes" aria-label="Sources and update notes">
+        <section class="source-notes" aria-label="Sources and update notes">
       <div class="src-head">Sources &amp; Update Notes</div>
       <div class="src-meta">
-        <span><strong>Last updated:</strong> 2026-05-22</span>
-        <span><strong>Release status:</strong> Build 42.23 stable as of 14 Dec 2026 · Build 41 legacy</span>
+        <span><strong>Last updated:</strong> 2026-12-24</span>
+        <span><strong>Release status:</strong> PC dedicated servers. The update example covers 42.22 to 42.23. The Windows file example comes from 42.13.0 documentation.</span>
       </div>
       <div class="src-checked"><strong>Sources checked:</strong></div>
-      <ul class="src-list"><li><a href="https://store.steampowered.com/app/108600/Project_Zomboid/" target="_blank" rel="noopener noreferrer">Project Zomboid Steam Store</a><span> — Used for the official game description and broad feature categories.</span></li><li><a href="https://theindiestone.com/forums/" target="_blank" rel="noopener noreferrer">The Indie Stone Forums</a><span> — Used for patch discussion and official forum posts.</span></li></ul>
+      <ul class="src-list"><li><a href="https://projectzomboid.com/blog/news/2026/12/build-42-23-released/" target="_blank" rel="noopener noreferrer">The Indie Stone · Build 42.23</a><span> — Stable release and save compatibility notes.</span></li><li><a href="https://pzwiki.net/wiki/Dedicated_server" target="_blank" rel="noopener noreferrer">PZwiki · Dedicated server</a><span> — 42.13.0 documentation for profile names, Windows settings and world folders.</span></li><li><a href="https://pzwiki.net/wiki/Server_settings" target="_blank" rel="noopener noreferrer">PZwiki · Server settings</a><span> — Configuration and sandbox filenames in earlier Build 42 documentation.</span></li><li><a href="https://projectzomboid.com/blog/news/2026/12/prepping-for-42-23-stable/" target="_blank" rel="noopener noreferrer">The Indie Stone · Preparing for 42.23</a><span> — Mod storage changes and compatibility cautions ahead of release.</span></li></ul>
 
       <p class="src-uncertain">Check the article date and your save version. Older guides may predate <a href="/patches/">Build 42.23</a>.</p>
-    </aside>
+    </section>
       </div>
 
       <aside class="ad-slot ad-in-article" aria-label="Advertisements">
@@ -214,7 +214,7 @@
       </ul>
 
       <h3>Survivor Tip</h3>
-      <p class="qd">&ldquo;Clear your escape route before looting any building.&rdquo;</p>
+      <p class="qd">&ldquo;Keep the last known working backup separate from the copy you are testing.&rdquo;</p>
       <h3>Build 42 News</h3>
       <p class="qd">Build 42.23 · Stable · 2026-12-14. <a href="/patches/">See the changes.</a></p>
 

@@ -1,5 +1,83 @@
 /* Auto-generated lightweight Project Zomboid data chunk. */
 (function(){const root=typeof window!=='undefined'?window:globalThis;root.WikiData=root.WikiData||{};Object.assign(root.WikiData,{
+  "occupationDirectory": {
+    "lastUpdated": "2026-12-24",
+    "buildStatus": "Unmodded PC 42.23 with no extra starting points. Selected occupations only.",
+    "options": {
+      "fire-officer": [
+        0,
+        "Firefighter (Fire Officer)",
+        "Running, Fitness, Strength and Axe each start one level higher. Choose this if you want a little of each."
+      ],
+      "burglar": [
+        -6,
+        "Burglar",
+        "Can hotwire from the start. Also gains two levels each in Sneaking, Nimble and Lightfooted."
+      ],
+      "carpenter": [
+        -2,
+        "Carpenter",
+        "Pick this for a focus on Carpentry. You also get a head start in Maintenance, Carving and Masonry."
+      ],
+      "veteran": [
+        -8,
+        "Veteran",
+        "Start with Desensitized plus Aiming and Reloading bonuses. Check which drawbacks you would accept to cover the cost."
+      ],
+      "police-officer": [
+        -4,
+        "Police Officer",
+        "Start with Aiming, Reloading and Nimble bonuses. Compare the point cost with Veteran before choosing."
+      ],
+      "lumberjack": [
+        0,
+        "Lumberjack",
+        "Start with two extra Axe levels, one in Strength and one in Maintenance. A focused alternative to Firefighter."
+      ],
+      "mechanic": [
+        -4,
+        "Mechanic",
+        "Choose this for an early Mechanics advantage. You still need Electrical training to hotwire without other bonuses."
+      ],
+      "engineer": [
+        -4,
+        "Engineer",
+        "Start one level up in Electrical, Carpentry and Masonry. Useful if you want to split time between tools and building."
+      ],
+      "unemployed": [
+        8,
+        "Custom Occupation (Unemployed)",
+        "Get eight points for traits and no occupation skill bonuses. Start here if you have specific traits in mind."
+      ]
+    },
+    "sources": [
+      {
+        "label": "PinDrop · Occupation data",
+        "note": "42.23 skill bonuses, granted traits and job names.",
+        "url": "https://pindrop.gg/project-zomboid/guides/best-occupations"
+      },
+      {
+        "label": "PinDrop · Character planner",
+        "note": "Starting balances, Fast Reader cost and the minimum balance.",
+        "url": "https://pindrop.gg/project-zomboid/traits"
+      },
+      {
+        "label": "ProjectZom · Hotwiring",
+        "note": "Skill thresholds and the Burglar exception.",
+        "url": "https://projectzom.com/hotwiring.html"
+      },
+      {
+        "label": "PZwiki · Occupations",
+        "note": "Earlier 42.13.1 names such as Fire Officer. Some skill values and costs changed later.",
+        "url": "https://pzwiki.net/wiki/Occupation"
+      },
+      {
+        "label": "The Indie Stone · Build 42.23",
+        "note": "Stable release and save compatibility notes.",
+        "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/"
+      }
+    ]
+  },
   "occupations": [
     {
       "id": "fire-officer",
