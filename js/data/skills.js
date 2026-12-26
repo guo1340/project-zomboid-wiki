@@ -4,31 +4,140 @@
     {
       "id": "carpentry",
       "name": "Carpentry",
-      "overview": "Carpentry governs barricades, walls, floors, stairs, furniture and rain collectors — the entire physical fabric of a base.",
-      "whyItMatters": "A base is only as safe as its construction skill. Higher Carpentry means stronger barricades and walls that take more hits before a horde breaks through. It is the difference between a base and a building you happen to be standing in.",
-      "fastestXP": "Dismantle furniture for early XP and free materials, then build and disassemble simple structures like crates and walls in a loop. Reading the Carpentry skill books first multiplies every point of XP you earn.",
-      "bestBooks": "The Carpentry book series, tiered 1 through 5. Always read the next tier before grinding into its level range.",
-      "vhsPriority": "Carpentry-related home-improvement VHS tapes give a one-time XP boost — useful but secondary to the books.",
-      "commonMistakes": "Grinding Carpentry XP before reading the books and wasting the multiplier; building a base before the skill is high enough for the walls to actually hold.",
-      "build42Changes": "Build 42 reworks crafting broadly. Verify exact recipes and material costs against your current build rather than trusting older guides.",
-      "pairings": [
-        "strength",
-        "fitness"
-      ]
+      "overview": "Carpentry 3 lets you build the crate rain collector. The round barrel needs level 5. Check which one you selected if the menu still shows a skill shortage.",
+      "sections": [
+        {
+          "h": "Build before the next rain",
+          "body": "<p>Put the collector outside under open sky. Take a suitable hammer. For each crate, set aside four planks and four nails. A barrel takes six planks and five nails. Either design also needs a lining of four garbage bags or one tarp.</p><p>Suppose you have ten planks, nine nails and eight garbage bags for two collection points. At Carpentry 3, two crates use eight planks, eight nails and all eight bags. Keep the two planks and one nail left over.</p><p>At level 5 the same supplies cover one crate and one barrel exactly. If you want two barrels, you need twelve planks and ten nails. Take two more planks and one more nail on the next trip. You already have enough bags.</p>"
+        },
+        {
+          "h": "Why the skill bar stays still",
+          "body": "<p>Check the sandbox setting <strong>Maximum Dismantling XP Level</strong> before taking another room apart. At the standard Build 42 setting of zero, dismantling furniture gives no Carpentry XP. A server can change that limit.</p><p>Try building something you need instead. At level 3, a wooden crate for your spare materials is one option. Compare the skill bar before and after the build before committing the rest of your planks.</p>"
+        },
+        {
+          "h": "Which book belongs in the tool bag?",
+          "body": "<p>If you have just reached level 2, read Carpentry II for progress toward levels 3 and 4. A Carpenter starts at level 4 and can go straight to Carpentry III for levels 5 and 6. Reading improves XP gains within the volume’s range. You still have to earn the level.</p>"
+        }
+      ],
+      "sidebarTip": "Sort the lining into bundles of four bags. If you have only one bundle for two builds, look for a tarp for the second collector.",
+      "related": [
+        {
+          "label": "Compare the Carpenter start",
+          "href": "/occupations/carpenter/"
+        },
+        {
+          "label": "Choose a timber gatherer",
+          "href": "/occupations/lumberjack/"
+        },
+        {
+          "label": "Plan the rest of your base",
+          "href": "/guides/"
+        }
+      ],
+      "lastUpdated": "2026-12-26",
+      "buildStatus": "PC Build 42.23 skill data. Collector recipes and dismantling rules use standard Build 42 references. Check custom server settings.",
+      "sources": [
+        {
+          "label": "PinDrop · Carpentry",
+          "url": "https://pindrop.gg/project-zomboid/skills/carpentry",
+          "note": "Build 42.23 starting level, book ranges and XP multipliers."
+        },
+        {
+          "label": "ProjectZom · Build 42 Carpentry",
+          "url": "https://projectzom.com/carpentry.html",
+          "note": "Crate and barrel skill requirements, crate construction and the dismantling XP setting."
+        },
+        {
+          "label": "ProjectZom · Base building",
+          "url": "https://projectzom.com/base-building.html",
+          "note": "Build 42.21 material quantities, lining options and open-sky placement."
+        },
+        {
+          "label": "TheClick · Rain collector",
+          "url": "https://www.theclick.gg/project-zomboid-rain-collector/",
+          "note": "Build 42 cross-check of tools, wood, nails, linings and skills."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "PC release and version."
+        }
+      ],
+      "seo": {
+        "title": "Project Zomboid Carpentry | Rain collector materials and XP",
+        "description": "Plan the planks, nails and lining for two rain collectors. Check your Carpentry level, choose a skill book and find out why dismantling gives no XP."
+      }
     },
     {
       "id": "mechanics",
       "name": "Mechanics",
-      "overview": "Mechanics covers vehicle repair, part removal and installation, engine maintenance and towing.",
-      "whyItMatters": "Cars are storage, shelter and escape. Without Mechanics you cannot reliably keep one running — and a vehicle that dies on you mid-trip can end a run.",
-      "fastestXP": "Repeatedly remove and reinstall vehicle parts. Each successful operation grants XP, so a steady loop of part-swapping levels the skill efficiently. Higher-tier parts require higher skill to handle.",
-      "bestBooks": "The Mechanics book series, tiered 1 through 5. Read before grinding to keep the multiplier.",
-      "vhsPriority": "Mechanics-themed VHS tapes provide bonus XP and are worth watching when you find them.",
-      "commonMistakes": "Trying to remove high-tier parts at low skill and failing repeatedly; ignoring engine quality when picking a car to invest in.",
-      "build42Changes": "Vehicle and crafting systems see adjustments across builds — confirm part requirements against your current version.",
-      "pairings": [
-        "electrical"
-      ]
+      "overview": "Removing and refitting one vehicle part can earn Mechanics XP twice. Repeating those same two actions immediately on the same car wastes time. The game tracks them separately for 24 in-game hours.",
+      "sections": [
+        {
+          "h": "Keep a two-car practice log",
+          "body": "<p>Take a screwdriver to a spare vehicle. Open Vehicle Mechanics and inspect the battery, radio or headlights. Pick a component for which you meet the requirements. Keep your getaway car out of this exercise.</p><p>Imagine you successfully remove a battery on Monday at 09:00 and reinstall it at 09:10. Both actions were fresh. At 09:05 on Tuesday the removal is past 24 hours, but the installation still has five minutes to go. Wait until after 09:10 to repeat the whole pair.</p><p>Instead of waiting beside the first car, try the same two operations on a second car with its own battery. Two cars give you four eligible actions if each succeeds and none was done in the previous 24 hours. The XP amount can vary.</p>"
+        },
+        {
+          "h": "A book and a magazine solve different problems",
+          "body": "<p>If you are working toward levels 1 and 2, look for Mechanics I, <em>Carzone’s Repair Guide</em>. It improves XP gains. When a part asks for a recipe, check the vehicle class and the matching auto manual instead. A Mechanic starts with the repair knowledge for all three classes.</p>"
+        },
+        {
+          "h": "Stop at the right milestone",
+          "body": "<p>For a keyless car, check both skill bars before spending another day in the parking lot. The usual route requires Mechanics 2 and Electrical 1. At Mechanics 2 and Electrical 0, put down the spare parts and work on Electrical. A Burglar can attempt the job immediately.</p>"
+        }
+      ],
+      "sidebarTip": "Write down the later of the two times if you plan to repeat a removal and installation together tomorrow.",
+      "related": [
+        {
+          "label": "Check the hotwire action",
+          "href": "/vehicles/how-to-hotwire-cars/"
+        },
+        {
+          "label": "Compare repair knowledge",
+          "href": "/occupations/mechanic/"
+        },
+        {
+          "label": "Train Electrical",
+          "href": "/skills/electrical/"
+        },
+        {
+          "label": "Consider Burglar",
+          "href": "/occupations/burglar/"
+        }
+      ],
+      "lastUpdated": "2026-12-26",
+      "buildStatus": "Unmodded PC Build 42.23 book data. Successful part work follows the documented Build 42.20.2 to 42.22 behavior. Times are in game.",
+      "sources": [
+        {
+          "label": "Pype · Mechanics XP",
+          "url": "https://www.pype.org/en/zomboid/skills/vehicle-mechanics/xp-list/",
+          "note": "Build 42.20.2 action tracking, successful work and variable XP."
+        },
+        {
+          "label": "ProjectZom · Mechanics",
+          "url": "https://projectzom.com/mechanics.html",
+          "note": "Build 42.21 and 42.22 vehicle classes, manuals, hotwiring and the 24-hour rule."
+        },
+        {
+          "label": "TheClick · Mechanics practice",
+          "url": "https://www.theclick.gg/project-zomboid-how-to-level-mechanics-fast/",
+          "note": "Low-level components, screwdriver, Mechanics panel and separate action timers."
+        },
+        {
+          "label": "PinDrop · Mechanics",
+          "url": "https://pindrop.gg/project-zomboid/skills/mechanics",
+          "note": "Mechanics I title, level range and XP benefit."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "PC release and version."
+        }
+      ],
+      "seo": {
+        "title": "Project Zomboid Mechanics | Why swapping parts stops giving XP",
+        "description": "Track which car, part and action can still earn Mechanics XP. Plan a two-car practice route, choose a manual and check the hotwiring requirements."
+      }
     },
     {
       "id": "electrical",
@@ -94,16 +203,68 @@
     {
       "id": "aiming",
       "name": "Aiming",
-      "overview": "Aiming determines firearm accuracy and how reliably your shots connect at range.",
-      "whyItMatters": "A low-Aiming survivor misses badly, wasting irreplaceable ammunition and generating noise for nothing. Aiming is what turns a gun from a panic button into a tool.",
-      "fastestXP": "Carefully fire on isolated zombies from a safe distance. The Aiming skill rises through use; controlled, deliberate shooting beats panicked spraying for both XP and ammo economy.",
-      "bestBooks": "Firearm-focused skill books raise the XP multiplier for Aiming and Reloading.",
-      "vhsPriority": "Some VHS content boosts firearm skills; books are the steadier investment.",
-      "commonMistakes": "Treating guns as a primary weapon at low Aiming and burning through ammo; shooting in crowded areas and pulling a horde with the noise.",
-      "build42Changes": "Firearm handling receives tuning across builds; verify behaviour against your current version.",
-      "pairings": [
-        "strength"
-      ]
+      "overview": "Aiming affects your chance to hit in Project Zomboid. To choose a book, check the next level you want to earn. A new Police Officer can skip the first two Aiming volumes.",
+      "sections": [
+        {
+          "h": "Match the book to the survivor",
+          "body": "<p>For a character with no Aiming levels, take <strong>Better Aiming</strong> for levels 1 and 2. A Veteran starts at 2 and benefits from <strong>Drawing and Shooting</strong> on the way to 3 and 4. A Police Officer starts at 4, so look for <strong>Leading Moving Targets</strong> for levels 5 and 6.</p><p>Say your group finds only volumes II and III. Give II to the Veteran and III to the officer. Once the Veteran reaches 4, both characters need the same volume for the next level.</p>"
+        },
+        {
+          "h": "What the two-level head start saves",
+          "body": "<p>From the very start of Aiming 2, the next two levels require 300 and 750 XP. Reaching level 4 therefore takes 1,050 XP. Getting from 4 to 5 requires another 1,500. The Veteran needs 2,550 XP to reach 5, while the officer needs 1,500.</p><p>These are amounts of progress on the skill bar. They cannot tell you how much ammunition to pack. The amount earned depends on the character and which targets you hit.</p>"
+        },
+        {
+          "h": "When a book appears to do nothing",
+          "body": "<p>Reading changes your XP gain within the relevant level range. It does not instantly fill the skill bar. Check Aiming itself after a hit. Reloading is a separate skill, and counting shots fired gives a poor measure of progress.</p><p>If your skill has improved but the results still vary, check your survivor’s panic and compare the same in-game weapon before switching equipment. An XP multiplier changes the rate of learning, not the chance that the next shot connects.</p>"
+        }
+      ],
+      "sidebarTip": "If a teammate is already at Aiming 4, save volume II for someone who is still working toward 3 or 4.",
+      "related": [
+        {
+          "label": "Compare Veteran and Brave",
+          "href": "/occupations/veteran/"
+        },
+        {
+          "label": "Check the officer’s point cost",
+          "href": "/occupations/police-officer/"
+        },
+        {
+          "label": "Read about panic",
+          "href": "/traits/brave/"
+        },
+        {
+          "label": "Compare weapon entries",
+          "href": "/weapons/"
+        }
+      ],
+      "lastUpdated": "2026-12-26",
+      "buildStatus": "PC Build 42.23 books, XP thresholds and starting levels. Hit and panic notes are qualitative. The example assumes no partial level progress.",
+      "sources": [
+        {
+          "label": "PinDrop · Aiming",
+          "url": "https://pindrop.gg/project-zomboid/skills/aiming",
+          "note": "Build 42.23 skill requirements, occupations, book titles and multiplier ranges."
+        },
+        {
+          "label": "ProjectZom · Aiming",
+          "url": "https://projectzom.com/skills/aiming.html",
+          "note": "Build 42.21 cross-check for hits, XP per level and the five book volumes."
+        },
+        {
+          "label": "PinDrop · Firearm data",
+          "url": "https://pindrop.gg/project-zomboid/guides/best-guns",
+          "note": "Build 42.23 context for panic, skill and weapon differences."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "PC release and version."
+        }
+      ],
+      "seo": {
+        "title": "Project Zomboid Aiming | Skill books and starting levels",
+        "description": "Choose the right Aiming book for a fresh survivor, Veteran or Police Officer. See how much XP remains to level 5 and why a higher multiplier does not guarantee hits."
+      }
     },
     {
       "id": "fitness",

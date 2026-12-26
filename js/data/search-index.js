@@ -173,12 +173,12 @@
     },
     {
       "title": "Carpentry",
-      "sub": "Skill",
+      "sub": "Skill · Rain collectors and dismantling XP",
       "href": "/skills/carpentry"
     },
     {
       "title": "Mechanics",
-      "sub": "Skill",
+      "sub": "Skill · Part XP and hotwiring",
       "href": "/skills/mechanics"
     },
     {
@@ -188,7 +188,7 @@
     },
     {
       "title": "Aiming",
-      "sub": "Skill",
+      "sub": "Skill · Reading order and XP thresholds",
       "href": "/skills/aiming"
     },
     {

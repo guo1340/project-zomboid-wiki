@@ -689,7 +689,7 @@
       <div class="page">
         <h1>Skills</h1>
         <div class="breadcrumb">Home / Skills</div>
-        <p>Skills are how a survivor stops depending on luck. Each page covers what the skill does, the fastest XP routes, the books that matter, and the mistakes that waste your time.</p>
+        <p>Choose the next job for your survivor. Check which skill the task needs, which book covers your next level and what to try if the XP bar stops moving.</p>
         <table class="data">
           <thead><tr><th>Skill</th><th>What It Governs</th></tr></thead>
           <tbody>
