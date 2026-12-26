@@ -269,30 +269,141 @@
     {
       "id": "fitness",
       "name": "Fitness",
-      "overview": "Fitness governs endurance — how long you can fight, run and work before exhaustion sets in.",
-      "whyItMatters": "Endurance is the hidden survival stat. An exhausted survivor swings slowly, misses and cannot flee. Fitness is the buffer that lets you survive a fight going wrong.",
-      "fastestXP": "Fitness rises through sustained exertion — running and combat — and through deliberate exercise routines. It levels notoriously slowly, which is exactly why the Athletic trait is so valued.",
-      "bestBooks": "Fitness is trained primarily through activity rather than books; exercise consistency matters more than reading.",
-      "vhsPriority": "Exercise VHS tapes can be followed for genuine Fitness gains and are worth collecting.",
-      "commonMistakes": "Neglecting Fitness because it has no flashy output, then dying to exhaustion in a fight that endurance would have won; over-exercising into injury.",
-      "build42Changes": "Exercise and fatigue systems are periodically tuned; check current behaviour in your build.",
-      "pairings": [
-        "strength"
-      ]
+      "overview": "Fitness helps your survivor stay active longer before exhaustion. If you plan to leave on foot at dawn, check when your last set of squats ended. Your legs can start hurting just as you head out.",
+      "sections": [
+        {
+          "h": "Work back from your departure",
+          "body": "<p>In Project Zomboid, exercise stiffness can set in roughly 12 in-game hours after a session. Finish squats at 19:00 and that puts the likely onset around 07:00 the next day. Leg pain can slow your survivor down. Treat 07:00 as a time to check your condition, never an all-clear.</p><p>If the morning job is a long walk to a warehouse, save the session for after the trip. If you can stay home, use that morning to sort supplies. Before leaving, try walking inside the base and check the Health panel for pain.</p>"
+        },
+        {
+          "h": "Pick a move for the skill you want",
+          "body": "<p>Open Exercise from the Health panel. For a first session without equipment, try ten in-game minutes of squats and compare your Fitness XP before and after. Push-ups train Strength. Burpees train both skills but can leave your arms and legs sore together.</p><p>Regularity tracks each exercise separately. Repeating squats can make them less tiring and reduce later stiffness. Switching to burpees means checking a different regularity bar.</p>"
+        },
+        {
+          "h": "When the session will not start",
+          "body": "<p>Stand up, get out of the car if necessary and unload heavy gear. Check for tiredness and severe pain before trying again. If you still need to travel, skip the workout. Jogging can earn Fitness XP on the way.</p><p>There is no Fitness skill book. If you want a head start on a new character, Firefighter adds one level of Fitness and one of Strength.</p>"
+        }
+      ],
+      "sidebarTip": "Record the finish time next to your planned departure. A quiet evening workout can affect the next morning’s route.",
+      "related": [
+        {
+          "label": "Pack for the return walk",
+          "href": "/skills/strength/"
+        },
+        {
+          "label": "Compare the Firefighter start",
+          "href": "/occupations/fire-officer/"
+        },
+        {
+          "label": "Plan the first week",
+          "href": "/guides/first-week/"
+        }
+      ],
+      "lastUpdated": "2026-12-26",
+      "buildStatus": "PC Build 42.23. Exercise details use Build 42 references. The stiffness window is approximate.",
+      "sources": [
+        {
+          "label": "ProjectZom · Exercise",
+          "url": "https://projectzom.com/fitness.html",
+          "note": "Exercise menu, session lengths, skill targets, regularity and approximate stiffness delay."
+        },
+        {
+          "label": "ProjectZom · Health panel",
+          "url": "https://projectzom.com/health.html",
+          "note": "Exercise fatigue in the legs and arms, pain and movement."
+        },
+        {
+          "label": "ProjectZom · Fitness skill",
+          "url": "https://projectzom.com/skills/fitness.html",
+          "note": "Build 42.21 endurance, jogging XP and lack of Fitness books."
+        },
+        {
+          "label": "PinDrop · Character planner",
+          "url": "https://pindrop.gg/project-zomboid/traits",
+          "note": "Firefighter and Lumberjack starting skills."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "PC release and version."
+        }
+      ],
+      "seo": {
+        "title": "Project Zomboid Fitness | When to train before a loot run",
+        "description": "Choose a Fitness exercise, time the next morning’s loot run around delayed stiffness and check what stops a survivor starting a session in Project Zomboid."
+      }
     },
     {
       "id": "strength",
       "name": "Strength",
-      "overview": "Strength governs melee damage, knockback, carry weight and melee stamina efficiency.",
-      "whyItMatters": "Strength makes fights end faster and safer — more damage and stronger shoves mean more zombies on the ground. It also decides how much loot you can carry without the encumbrance moodle crippling you.",
-      "fastestXP": "Strength rises through melee combat and through exercise routines. Unlike Fitness it levels comparatively faster, but it is still a long-term project worth a head start.",
-      "bestBooks": "Like Fitness, Strength is built through activity and exercise rather than reading.",
-      "vhsPriority": "Strength-oriented exercise VHS tapes provide real training value.",
-      "commonMistakes": "Ignoring carry weight and constantly fighting the encumbrance moodle; assuming Strength alone wins fights without the endurance to back it up.",
-      "build42Changes": "Melee and exercise tuning shifts between builds; verify against your version.",
-      "pairings": [
-        "fitness"
-      ]
+      "overview": "Strength affects carry weight, melee damage and knockback. Before leaving loot behind, check two numbers. How much space does your bag have, and how much more load can your survivor carry comfortably?",
+      "sections": [
+        {
+          "h": "Can you take the last four units?",
+          "body": "<p>Suppose your survivor is carrying 11 against a limit of 12. Your equipped backpack is already included in that 11. Its inventory shows 16 of 20 capacity used and its weight reduction is 75%.</p><p>The bag has room for four units. While you wear it, those four units of new contents add only a quarter of their weight to your load. Four times 0.25 is one, so the bag reaches 20 of 20 and the survivor reaches 12 of 12. Putting all four directly into your main inventory instead would take the survivor to 15 of 12.</p><p>If you need room for something else on the walk back, take only two units now. That brings the bag to 18 of 20 and your load to 11.5 of 12. Leave a marker or write down where you left the rest.</p>"
+        },
+        {
+          "h": "Why the load can jump",
+          "body": "<p>A loose bag in your main inventory loses its weight reduction. Equip it, check the load again and use the new reading as your starting point. Apply the reduction only to the extra contents you plan to add.</p><p>If you see Heavy Load, consider dropping the least useful cargo before the return trip. That moodle can slow you down and make a fall more likely.</p>"
+        },
+        {
+          "h": "Plan the next supply run",
+          "body": "<p>Push-ups train Strength without weights. If you also want Fitness, choose burpees on a day you can spend at base. Neither requires a Strength book.</p><p>For a new survivor, both Firefighter and Lumberjack add one Strength level. Firefighter also adds Fitness. Lumberjack adds two Axe levels and one Maintenance level. Choose based on what you expect to do between supply runs.</p>"
+        }
+      ],
+      "sidebarTip": "Check the bag first. A full pack cannot take another item even when your survivor has plenty of carrying capacity left.",
+      "related": [
+        {
+          "label": "Plan a Fitness session",
+          "href": "/skills/fitness/"
+        },
+        {
+          "label": "Compare Lumberjack",
+          "href": "/occupations/lumberjack/"
+        },
+        {
+          "label": "Compare Firefighter",
+          "href": "/occupations/fire-officer/"
+        }
+      ],
+      "lastUpdated": "2026-12-26",
+      "buildStatus": "PC Build 42.23. This example uses an equipped bag and sample inventory readings. Substitute the numbers shown in your save.",
+      "sources": [
+        {
+          "label": "ProjectZom · Strength skill",
+          "url": "https://projectzom.com/skills/strength.html",
+          "note": "Build 42.21 carry weight, melee effects and skills without books."
+        },
+        {
+          "label": "ProjectZom · Bags and backpacks",
+          "url": "https://projectzom.com/bags.html",
+          "note": "Capacity, equipped weight reduction and the contribution of each extra item."
+        },
+        {
+          "label": "ProjectZom · Moodles",
+          "url": "https://projectzom.com/moodles.html",
+          "note": "Heavy Load movement penalties."
+        },
+        {
+          "label": "ProjectZom · Exercise",
+          "url": "https://projectzom.com/fitness.html",
+          "note": "Exercise menu, session lengths, skill targets, regularity and approximate stiffness delay."
+        },
+        {
+          "label": "PinDrop · Character planner",
+          "url": "https://pindrop.gg/project-zomboid/traits",
+          "note": "Firefighter and Lumberjack starting skills."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "PC release and version."
+        }
+      ],
+      "seo": {
+        "title": "Project Zomboid Strength | How much loot can you carry?",
+        "description": "Check how much loot fits in an equipped bag and how much it adds to your survivor’s load. Compare Strength training with a Firefighter or Lumberjack start."
+      }
     },
     {
       "id": "cooking",
@@ -393,16 +504,69 @@
     {
       "id": "first-aid",
       "name": "First Aid",
-      "overview": "First Aid governs treating wounds — cleaning, bandaging, stitching and speeding recovery.",
-      "whyItMatters": "First Aid does not cure the Knox infection, but it manages everything else: bleeding, deep wounds, fractures and infection of ordinary wounds. Good First Aid keeps a survivable injury from snowballing.",
-      "fastestXP": "The skill rises through actually treating injuries, which is hard to farm safely. Skill books multiply what XP you do earn, so read them early.",
-      "bestBooks": "First Aid skill books raise the XP multiplier and improve treatment effectiveness.",
-      "vhsPriority": "Medical VHS content is rare; books are the reliable route.",
-      "commonMistakes": "Expecting First Aid to cure zombie infection — it cannot; leaving wounds dirty and letting an ordinary wound become infected; not keeping bandages and disinfectant stocked.",
-      "build42Changes": "Health and injury systems are periodically tuned; verify treatment behaviour in your build.",
-      "pairings": [
-        "foraging"
-      ]
+      "overview": "A new Doctor can go straight to First Aid IV. A Nurse can use First Aid II. Check your survivor’s current level before you empty a bookstore shelf or spend an evening watching tapes.",
+      "sections": [
+        {
+          "h": "Choose a book for the next level",
+          "body": "<p>First Aid books multiply XP earned within a pair of levels. Look at the level you are working toward. A character at level 2 has already finished the range covered by the first volume.</p><p>At level 0 or 1, read First Aid I. At 2 or 3, pick II. At 4 or 5, use III. At 6 or 7, use IV. At 8 or 9, finish with V. Level 10 is the cap.</p><p>For example, a Nurse starting at 3 needs level 4 next. Use II now and keep III for the moment you reach 4. A Doctor starting at 6 is working toward 7, the first level covered by IV. Check the skill panel if traits or server settings change your start.</p>"
+        },
+        {
+          "h": "Why did the XP bar stop moving?",
+          "body": "<p>If you were watching First Aid tapes, check the sandbox limit. Under default settings, VHS stops giving First Aid XP once the skill reaches level 3. That puts a standard Nurse at the cutoff from the start.</p><p>If you were using the Health panel, the game checks whether the wound qualifies for XP. Build 42.20.2 action data lists five base XP for an eligible bandage action and excludes dirty bandages. Your final gain can differ with multipliers. Check the bar after a normal in-game event and avoid injuring a survivor just to earn points.</p>"
+        },
+        {
+          "h": "What the skill can change",
+          "body": "<p>Raising First Aid can help your survivor recover from injuries. In the base game, ordinary wound infection and the Knox infection are separate. A wound getting better tells you about that wound. It cannot establish whether a zombie attack transmitted Knox, and no First Aid level cures Knox.</p>"
+        }
+      ],
+      "sidebarTip": "Playing co-op with a Nurse and a Doctor? Give the Nurse volume II and the Doctor volume IV. Save III for the Nurse’s next level.",
+      "related": [
+        {
+          "label": "Check the game’s infection settings",
+          "href": "/guides/how-infection-works/"
+        },
+        {
+          "label": "Plan the first day",
+          "href": "/guides/first-day-survival/"
+        },
+        {
+          "label": "Browse all skills",
+          "href": "/skills/"
+        }
+      ],
+      "lastUpdated": "2026-12-26",
+      "buildStatus": "Project Zomboid on PC, Build 42.23. Game mechanics only. The bandage example uses earlier Build 42 data and assumes standard rules.",
+      "sources": [
+        {
+          "label": "PinDrop · First Aid",
+          "url": "https://pindrop.gg/project-zomboid/skills/first-aid",
+          "note": "Build 42 skill levels, book ranges, starting occupations and the default VHS cutoff."
+        },
+        {
+          "label": "pype · First Aid XP",
+          "url": "https://www.pype.org/en/zomboid/skills/first-aid/xp-list/",
+          "note": "Build 42.20.2 action data for bandage eligibility and base XP."
+        },
+        {
+          "label": "ProjectZom · First Aid skill",
+          "url": "https://projectzom.com/skills/first-aid.html",
+          "note": "Build 42.21 treatment effects, bandage XP and book ranges."
+        },
+        {
+          "label": "ProjectZom · Health panel",
+          "url": "https://projectzom.com/health.html",
+          "note": "Ordinary wound infection and Knox in the base game."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "PC release and version."
+        }
+      ],
+      "seo": {
+        "title": "Project Zomboid First Aid | Which book to read and why XP stalls",
+        "description": "Match your survivor’s First Aid level to a skill book, check bandage XP and VHS limits, and distinguish wound infection from Knox infection in Project Zomboid."
+      }
     }
   ]
 });})();

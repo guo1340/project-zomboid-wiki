@@ -193,12 +193,12 @@
     },
     {
       "title": "Fitness",
-      "sub": "Skill",
+      "sub": "Skill · Squats and delayed stiffness",
       "href": "/skills/fitness"
     },
     {
       "title": "Strength",
-      "sub": "Skill",
+      "sub": "Skill · Carry limits and equipped bags",
       "href": "/skills/strength"
     },
     {
@@ -218,7 +218,7 @@
     },
     {
       "title": "First Aid",
-      "sub": "Skill",
+      "sub": "Skill · Books, Nurse and Doctor starts, VHS cutoff",
       "href": "/skills/first-aid"
     },
     {
