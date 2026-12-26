@@ -83,7 +83,7 @@
     },
     {
       "title": "Fast Learner",
-      "sub": "Trait",
+      "sub": "Trait · For several trainable skills",
       "href": "/traits/fast-learner"
     },
     {
@@ -98,7 +98,7 @@
     },
     {
       "title": "Cat's Eyes",
-      "sub": "Trait",
+      "sub": "Trait · For regular night trips",
       "href": "/traits/cats-eyes"
     },
     {
@@ -112,8 +112,8 @@
       "href": "/traits/slow-healer"
     },
     {
-      "title": "Prone To Illness",
-      "sub": "Trait",
+      "title": "Prone to Illness",
+      "sub": "Trait · Weigh the cold risk",
       "href": "/traits/prone-to-illness"
     },
     {

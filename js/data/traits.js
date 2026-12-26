@@ -502,19 +502,81 @@
       "polarity": "positive",
       "cost": "-6",
       "difficulty": "Moderate",
-      "tone": "Fast Learner is an investment trait — it pays nothing today and a great deal six weeks from now.",
-      "whyPlayersTake": "It boosts XP gain across all skills. Every hour of carpentry, cooking, farming and combat XP arrives faster for the entire run.",
-      "earlyImpact": "Low. On Day One you have no XP to multiply, so the trait feels dead.",
-      "midImpact": "Where it shines. As you grind skills, the multiplier compounds and you hit useful skill breakpoints noticeably sooner.",
-      "lateImpact": "Strong on long runs and weaker on short ones. The longer you survive, the more total XP it has accelerated.",
-      "hidden": "It multiplies skill-book bonuses too, so a Fast Learner with the right books levels key skills dramatically faster than the point cost implies.",
-      "worthIt": "Yes for players who commit to long runs; skippable for short, combat-focused playthroughs.",
-      "occupationPairings": [
-        "carpenter",
-        "engineer",
-        "unemployed"
+      "worthIt": "For several trainable skills",
+      "tone": "Fast Learner gives 30% more XP to skills other than Strength and Fitness. The bonus applies as you earn eligible XP, even on your first day. It costs 6 character points.",
+      "sidebarTip": "Count only the XP you expect to earn in eligible skills. Multiply that subtotal by 0.3 to estimate the extra XP.",
+      "summaryRows": [
+        [
+          "Eligible XP",
+          "1.3 times normal"
+        ],
+        [
+          "Excluded",
+          "Fitness and Strength"
+        ]
       ],
-      "communityVerdict": "Respected on long-term builds; the common note is that its value is entirely back-loaded."
+      "sections": [
+        {
+          "h": "Which practice benefits most?",
+          "paragraphs": [
+            "Suppose a day of practice would give 60 Carpentry XP and 40 Cooking XP without the trait. Keeping everything else fixed, you would get 78 and 52 respectively. That totals 130 XP across the two skills, a gain of 30. Each skill still has its own progress bar."
+          ]
+        },
+        {
+          "h": "Now swap Cooking for Fitness",
+          "paragraphs": [
+            "Start with the same 60 Carpentry XP and replace the cooking session with exercise worth 40 Fitness XP. Carpentry still gives 78, but Fitness stays at 40. This time you gain just 18 extra XP. If you spend the entire session on Strength and Fitness, the bonus is zero."
+          ]
+        },
+        {
+          "h": "Is a specialist better off?",
+          "paragraphs": [
+            "Check your starting level in the skill you care about before choosing a trait. Starting levels also affect training speed. When comparing two characters, use the same occupation, books and sandbox settings to isolate the effect of Fast Learner."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "label": "Plan a Carpentry session",
+          "href": "/skills/carpentry/"
+        },
+        {
+          "label": "Compare Fitness training",
+          "href": "/skills/fitness/"
+        },
+        {
+          "label": "Check Strength gains",
+          "href": "/skills/strength/"
+        }
+      ],
+      "buildStatus": "PC Build 42.23 · Unmodded character creation",
+      "lastUpdated": "2026-12-26",
+      "sources": [
+        {
+          "label": "PinDrop · Build 42.23 traits",
+          "note": "Six-point cost and character creation rules.",
+          "url": "https://pindrop.gg/project-zomboid/traits"
+        },
+        {
+          "label": "PinDrop · Skill XP",
+          "note": "Fast Learner multiplier, exclusions, starting levels, books and sandbox factors.",
+          "url": "https://pindrop.gg/project-zomboid/skills"
+        },
+        {
+          "label": "PZwiki · Fast Learner",
+          "note": "Earlier build reference corroborating the multiplier and the two exceptions.",
+          "url": "https://pzwiki.net/wiki/Fast_Learner"
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "note": "Release branch and version.",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/"
+        }
+      ],
+      "seo": {
+        "title": "Fast Learner XP math and exceptions | Project Zomboid 42.23",
+        "description": "Fast Learner costs 6 points and gives 30% more XP outside Strength and Fitness. Compare two training plans with the same total XP in Project Zomboid."
+      }
     },
     {
       "id": "outdoorsman",
@@ -559,20 +621,78 @@
       "id": "cats-eyes",
       "name": "Cat's Eyes",
       "polarity": "positive",
-      "cost": "-2",
+      "cost": "-3",
       "difficulty": "Easy",
-      "tone": "Cat's Eyes turns the most dangerous part of the day — night — into something survivable.",
-      "whyPlayersTake": "It improves night vision. After the power fails, nights are near-total darkness, and being able to see in them is a genuine capability upgrade.",
-      "earlyImpact": "Limited while the power is still on and streetlights work.",
-      "midImpact": "Large once the grid fails. Night travel and night defence become realistic options instead of blind gambles.",
-      "lateImpact": "Permanently useful. Every night of a long run is a little safer and a little more usable.",
-      "hidden": "It effectively extends your productive day into the night, indirectly giving you more time much like Wakeful does — the two stack into a serious tempo build.",
-      "worthIt": "Yes. Two points for meaningfully safer nights is excellent value.",
-      "occupationPairings": [
-        "burglar",
-        "police-officer"
+      "worthIt": "For regular night trips",
+      "tone": "Cat’s Eyes costs 3 points and improves vision at night. Choose it for the walk home if you routinely finish looting after dark. If you always turn back before dusk, try spending those points on a daytime skill instead.",
+      "sidebarTip": "Choose a landmark you can recognise on the way back. The front of a building may be hidden from the opposite direction.",
+      "summaryRows": [
+        [
+          "Benefit",
+          "Night vision"
+        ],
+        [
+          "Custom Occupation",
+          "5 points left"
+        ]
       ],
-      "communityVerdict": "Regarded as strong cheap value, especially for players who refuse to waste the night hours."
+      "sections": [
+        {
+          "h": "Why an older build plan can come up short",
+          "paragraphs": [
+            "Custom Occupation starts with 8 points. Taking Cat’s Eyes leaves 5. Fast Learner costs 6, so choosing both would put you one point below zero. You need to earn at least one point back or drop a choice before you can finish."
+          ]
+        },
+        {
+          "h": "A flashlight changes what you can carry",
+          "paragraphs": [
+            "A flashlight uses a battery and occupies a hand. Before you leave, switch it on and check what happens to your usual weapon. If equipping the light forces a change of grip, try a different loadout while you are still inside."
+          ]
+        },
+        {
+          "h": "Try the return route before a supply run",
+          "paragraphs": [
+            "Pick a familiar stretch between your door and the first turn. At night, see whether you can pick out the turn without the beam. Then check it again with the light on. If you lose track of the road, keep the flashlight ready or move the trip earlier."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "label": "Compare Fast Learner",
+          "href": "/traits/fast-learner/"
+        },
+        {
+          "label": "Start with Custom Occupation",
+          "href": "/occupations/unemployed/"
+        },
+        {
+          "label": "Plan the first day",
+          "href": "/guides/first-day-survival/"
+        }
+      ],
+      "buildStatus": "PC Build 42.23 · Unmodded character creation",
+      "lastUpdated": "2026-12-26",
+      "sources": [
+        {
+          "label": "PinDrop · Build 42.23 traits",
+          "note": "Night vision, both trait costs, Custom Occupation and the zero-point minimum.",
+          "url": "https://pindrop.gg/project-zomboid/traits"
+        },
+        {
+          "label": "PZwiki · Flashlight",
+          "note": "Battery, hand slot and weapon grip when equipping a light.",
+          "url": "https://pzwiki.net/wiki/Flashlight"
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "note": "Release branch and version.",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/"
+        }
+      ],
+      "seo": {
+        "title": "Cat's Eyes in Project Zomboid 42.23 | Night vision and cost",
+        "description": "Cat's Eyes costs 3 points in Build 42.23. Compare it with carrying a flashlight and check what you can still afford after choosing Fast Learner."
+      }
     },
     {
       "id": "dextrous",
@@ -674,22 +794,89 @@
     },
     {
       "id": "prone-to-illness",
-      "name": "Prone To Illness",
+      "name": "Prone to Illness",
       "polarity": "negative",
       "cost": "+4",
       "difficulty": "Moderate",
-      "tone": "Prone To Illness is mostly a cold-weather and corpse-management problem disguised as a scary name.",
-      "whyPlayersTake": "It grants 4 points for an increased chance of generic (non-zombie) sickness. With good clothing and base hygiene, that chance has few openings to trigger.",
-      "earlyImpact": "Low in mild weather, higher if you are cold, wet, or living surrounded by corpses.",
-      "midImpact": "Manageable. Warm clothes, a dry base and clearing bodies away from your living space keep it suppressed.",
-      "lateImpact": "Mostly neutral on a well-run base; spikes in winter if you neglect insulation.",
-      "hidden": "Players confuse it with infection vulnerability — it is not. It affects ordinary illness, which is preventable through habits you should have anyway.",
-      "worthIt": "Yes for players with solid clothing and base discipline; risky otherwise.",
-      "occupationPairings": [
-        "carpenter",
-        "unemployed"
+      "worthIt": "Weigh the cold risk",
+      "tone": "Prone to Illness refunds 4 character points. You are more susceptible to illness and zombification progresses faster if you contract the Knox Infection. Consider both costs before using it to balance a build.",
+      "sidebarTip": "Check whether you are looking at Has a Cold or Sick. The two warnings answer different questions.",
+      "summaryRows": [
+        [
+          "Refund",
+          "4 points"
+        ],
+        [
+          "Watch for",
+          "Cold symptoms"
+        ],
+        [
+          "Knox Infection",
+          "Faster progression"
+        ]
       ],
-      "communityVerdict": "Considered reasonable value once players understand it is about cold and hygiene, not the Knox virus."
+      "sections": [
+        {
+          "h": "Would you spend the refund?",
+          "paragraphs": [
+            "Police Officer starts at minus 4. With no other traits selected, taking Prone to Illness brings the balance to zero, enough to finish. If you already have a complete build, name what you would buy with those four points before accepting the drawback."
+          ]
+        },
+        {
+          "h": "How a cold can spoil a quiet trip",
+          "paragraphs": [
+            "Wet or cold conditions can lead to a cold. Sneezing and coughing can draw nearby zombies. If a supply trip depends on slipping past a group, check for the Has a Cold icon first. Pick a route with room to withdraw or wait until the symptoms pass."
+          ]
+        },
+        {
+          "h": "What faster zombification means",
+          "paragraphs": [
+            "A shorter infection clock matters after infection. It does not tell you the chance that a particular wound transmitted the virus. The Sick icon alone cannot settle that question either, since food sickness and exposure to corpses can also cause it. Check the wound history and your sandbox rules before drawing conclusions."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "label": "Review the Knox Infection",
+          "href": "/guides/how-infection-works/"
+        },
+        {
+          "label": "Check Police Officer starting points",
+          "href": "/occupations/police-officer/"
+        },
+        {
+          "label": "Prepare for winter",
+          "href": "/guides/surviving-winter/"
+        }
+      ],
+      "buildStatus": "PC Build 42.23 · Unmodded character creation",
+      "lastUpdated": "2026-12-26",
+      "sources": [
+        {
+          "label": "PinDrop · Build 42.23 traits",
+          "note": "Four-point refund, disease exposure, faster zombification and Police Officer balance.",
+          "url": "https://pindrop.gg/project-zomboid/traits"
+        },
+        {
+          "label": "PinDrop · Mood recap",
+          "note": "Has a Cold, overlapping causes of Sick and a shorter infection timer.",
+          "url": "https://pindrop.gg/project-zomboid/moodles"
+        },
+        {
+          "label": "PZwiki · Has a cold",
+          "note": "Wet and cold exposure and the noise from sneezing or coughing in Build 42.",
+          "url": "https://pzwiki.net/wiki/Has_a_Cold"
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "note": "Release branch and version.",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/"
+        }
+      ],
+      "seo": {
+        "title": "Prone to Illness and the infection clock | Project Zomboid 42.23",
+        "description": "Prone to Illness gives 4 points in Project Zomboid. Weigh cold symptoms and faster zombification against the build those points let you finish."
+      }
     },
     {
       "id": "high-thirst",

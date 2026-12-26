@@ -5,23 +5,23 @@
     <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- pzw:head -->
-    <title>Fast Learner | Project Zomboid Survival Wiki</title>
-    <meta name="description" content="Fast Learner is an investment trait — it pays nothing today and a great deal six weeks from now." />
+    <title>Fast Learner XP math and exceptions | Project Zomboid 42.23</title>
+    <meta name="description" content="Fast Learner costs 6 points and gives 30% more XP outside Strength and Fitness. Compare two training plans with the same total XP in Project Zomboid." />
     <meta name="keywords" content="project zomboid, project zomboid wiki, project zomboid fast learner, project zomboid traits" />
     <link rel="canonical" href="https://project-zomboid.gamewikihub.com/traits/fast-learner/" />
     <meta property="og:site_name" content="Project Zomboid Survival Wiki" />
-    <meta property="og:title" content="Fast Learner | Project Zomboid Survival Wiki" />
-    <meta property="og:description" content="Fast Learner is an investment trait — it pays nothing today and a great deal six weeks from now." />
+    <meta property="og:title" content="Fast Learner XP math and exceptions | Project Zomboid 42.23" />
+    <meta property="og:description" content="Fast Learner costs 6 points and gives 30% more XP outside Strength and Fitness. Compare two training plans with the same total XP in Project Zomboid." />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://project-zomboid.gamewikihub.com/traits/fast-learner/" />
     <meta property="og:image" content="https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Fast Learner | Project Zomboid Survival Wiki" />
-    <meta name="twitter:description" content="Fast Learner is an investment trait — it pays nothing today and a great deal six weeks from now." />
+    <meta name="twitter:title" content="Fast Learner XP math and exceptions | Project Zomboid 42.23" />
+    <meta name="twitter:description" content="Fast Learner costs 6 points and gives 30% more XP outside Strength and Fitness. Compare two training plans with the same total XP in Project Zomboid." />
     <meta name="twitter:image" content="https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg" />
     <!-- /pzw:head -->
     <!-- pzw:jsonld -->
-    <script type="application/ld+json" id="pzw-jsonld">{"@context":"https://schema.org","@type":"Article","headline":"Fast Learner","description":"Fast Learner is an investment trait — it pays nothing today and a great deal six weeks from now.","image":"https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg","url":"https://project-zomboid.gamewikihub.com/traits/fast-learner/","datePublished":"2026-05-22","dateModified":"2026-05-22","author":{"@type":"Organization","name":"Project Zomboid Survival Wiki"},"publisher":{"@type":"Organization","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://project-zomboid.gamewikihub.com/traits/fast-learner/"}}</script>
+    <script type="application/ld+json" id="pzw-jsonld">{"@context":"https://schema.org","@type":"Article","headline":"Fast Learner","description":"Fast Learner costs 6 points and gives 30% more XP outside Strength and Fitness. Compare two training plans with the same total XP in Project Zomboid.","image":"https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg","url":"https://project-zomboid.gamewikihub.com/traits/fast-learner/","datePublished":"2026-05-22","dateModified":"2026-12-26","author":{"@type":"Organization","name":"Project Zomboid Survival Wiki"},"publisher":{"@type":"Organization","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://project-zomboid.gamewikihub.com/traits/fast-learner/"}}</script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -164,28 +164,24 @@
         <div class="detail-grid">
           <div class="article">
             <h1>Fast Learner <span class="tag good">positive</span></h1>
-            <p class="lore">Fast Learner is an investment trait — it pays nothing today and a great deal six weeks from now.</p>
-            <h3>Why Players Take It</h3><p>It boosts XP gain across all skills. Every hour of carpentry, cooking, farming and combat XP arrives faster for the entire run.</p>
-            <h3>Early Game Impact</h3><p>Low. On Day One you have no XP to multiply, so the trait feels dead.</p>
-            <h3>Mid Game Impact</h3><p>Where it shines. As you grind skills, the multiplier compounds and you hit useful skill breakpoints noticeably sooner.</p>
-            <h3>Late Game Impact</h3><p>Strong on long runs and weaker on short ones. The longer you survive, the more total XP it has accelerated.</p>
-            <h3>Hidden Mechanics</h3><p>It multiplies skill-book bonuses too, so a Fast Learner with the right books levels key skills dramatically faster than the point cost implies.</p>
-            <h3>Is It Worth Taking?</h3>
-            <div class="callout tip">Yes for players who commit to long runs; skippable for short, combat-focused playthroughs.</div>
-            <h3>Best Occupation Pairings</h3>
-            <div class="chip-list">
-              <a class="chip" href="/occupations/carpenter/">Carpenter</a><a class="chip" href="/occupations/engineer/">Engineer</a><a class="chip" href="/occupations/unemployed/">Custom Occupation (Unemployed)</a>
-            </div>
-            <h3>Community Verdict</h3><p>Respected on long-term builds; the common note is that its value is entirely back-loaded.</p>
-
+            <p class="lore">Fast Learner gives 30% more XP to skills other than Strength and Fitness. The bonus applies as you earn eligible XP, even on your first day. It costs 6 character points.</p>
+            <h3>Which practice benefits most?</h3><p>Suppose a day of practice would give 60 Carpentry XP and 40 Cooking XP without the trait. Keeping everything else fixed, you would get 78 and 52 respectively. That totals 130 XP across the two skills, a gain of 30. Each skill still has its own progress bar.</p>
+            <h3>Now swap Cooking for Fitness</h3><p>Start with the same 60 Carpentry XP and replace the cooking session with exercise worth 40 Fitness XP. Carpentry still gives 78, but Fitness stays at 40. This time you gain just 18 extra XP. If you spend the entire session on Strength and Fitness, the bonus is zero.</p>
+            <h3>Is a specialist better off?</h3><p>Check your starting level in the skill you care about before choosing a trait. Starting levels also affect training speed. When comparing two characters, use the same occupation, books and sandbox settings to isolate the effect of Fast Learner.</p>
+            <nav class="related" aria-label="Related pages">
+      <h3>Related Pages</h3>
+      <div class="related-grid">
+        <a class="related-card" href="/skills/carpentry/">Plan a Carpentry session</a><a class="related-card" href="/skills/fitness/">Compare Fitness training</a><a class="related-card" href="/skills/strength/">Check Strength gains</a>
+      </div>
+    </nav>
             <aside class="source-notes" aria-label="Sources and update notes">
       <div class="src-head">Sources &amp; Update Notes</div>
       <div class="src-meta">
-        <span><strong>Last updated:</strong> 2026-05-22</span>
-        <span><strong>Release status:</strong> Build 42.23 stable as of 14 Dec 2026 · Build 41 legacy</span>
+        <span><strong>Last updated:</strong> 2026-12-26</span>
+        <span><strong>Release status:</strong> PC Build 42.23 · Unmodded character creation</span>
       </div>
       <div class="src-checked"><strong>Sources checked:</strong></div>
-      <ul class="src-list"><li><a href="https://store.steampowered.com/app/108600/Project_Zomboid/" target="_blank" rel="noopener noreferrer">Project Zomboid Steam Store</a><span> — Used for the official game description and broad feature categories.</span></li><li><a href="https://projectzomboid.com/blog/" target="_blank" rel="noopener noreferrer">Official Project Zomboid Blog</a><span> — Used for developer updates and roadmap context.</span></li><li><a href="https://pzwiki.net/wiki/Main_Page" target="_blank" rel="noopener noreferrer">Project Zomboid Wiki (community)</a><span> — Cross-referenced for trait, skill, weapon and map details.</span></li></ul>
+      <ul class="src-list"><li><a href="https://pindrop.gg/project-zomboid/traits" target="_blank" rel="noopener noreferrer">PinDrop · Build 42.23 traits</a><span> — Six-point cost and character creation rules.</span></li><li><a href="https://pindrop.gg/project-zomboid/skills" target="_blank" rel="noopener noreferrer">PinDrop · Skill XP</a><span> — Fast Learner multiplier, exclusions, starting levels, books and sandbox factors.</span></li><li><a href="https://pzwiki.net/wiki/Fast_Learner" target="_blank" rel="noopener noreferrer">PZwiki · Fast Learner</a><span> — Earlier build reference corroborating the multiplier and the two exceptions.</span></li><li><a href="https://projectzomboid.com/blog/news/2026/12/build-42-23-released/" target="_blank" rel="noopener noreferrer">The Indie Stone · Build 42.23</a><span> — Release branch and version.</span></li></ul>
 
       <p class="src-uncertain">Check the article date and your save version. Older guides may predate <a href="/patches/">Build 42.23</a>.</p>
     </aside>
@@ -195,7 +191,8 @@
             <dl>
               <dt>Type</dt><dd><span class="tag good">positive</span></dd>
               <dt>Points</dt><dd>-6</dd>
-              <dt>Difficulty</dt><dd>Moderate</dd>
+              <dt>Eligible XP</dt><dd>1.3 times normal</dd>
+              <dt>Excluded</dt><dd>Fitness and Strength</dd>
             </dl>
           </div>
         </div>
@@ -229,7 +226,7 @@
         <li><a href="/skills/">Skills</a></li>
       </ul>
       <h3>Survivor Tip</h3>
-      <p class="qd">&ldquo;Fill every water container before the water shutoff arrives.&rdquo;</p>
+      <p class="qd">&ldquo;Count only the XP you expect to earn in eligible skills. Multiply that subtotal by 0.3 to estimate the extra XP.&rdquo;</p>
       <h3>Build 42 News</h3>
       <p class="qd">Build 42.23 · Stable · 2026-12-14. <a href="/patches/">See the changes.</a></p>
 
