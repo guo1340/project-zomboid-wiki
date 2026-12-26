@@ -5,23 +5,23 @@
     <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- pzw:head -->
-    <title>Mods | Project Zomboid Survival Wiki</title>
-    <meta name="description" content="Project Zomboid mod guides — essential mods, multiplayer mods, load order and server-side mods, with compatibility notes." />
+    <title>Project Zomboid mods | Setup and troubleshooting for Build 42</title>
+    <meta name="description" content="Choose a Project Zomboid mod guide by symptom. Check an existing save, isolate a load order problem or investigate a missing server mod in Build 42." />
     <meta name="keywords" content="project zomboid, project zomboid mods" />
     <link rel="canonical" href="https://project-zomboid.gamewikihub.com/mods/" />
     <meta property="og:site_name" content="Project Zomboid Survival Wiki" />
-    <meta property="og:title" content="Mods | Project Zomboid Survival Wiki" />
-    <meta property="og:description" content="Project Zomboid mod guides — essential mods, multiplayer mods, load order and server-side mods, with compatibility notes." />
+    <meta property="og:title" content="Project Zomboid mods | Setup and troubleshooting for Build 42" />
+    <meta property="og:description" content="Choose a Project Zomboid mod guide by symptom. Check an existing save, isolate a load order problem or investigate a missing server mod in Build 42." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://project-zomboid.gamewikihub.com/mods/" />
     <meta property="og:image" content="https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Mods | Project Zomboid Survival Wiki" />
-    <meta name="twitter:description" content="Project Zomboid mod guides — essential mods, multiplayer mods, load order and server-side mods, with compatibility notes." />
+    <meta name="twitter:title" content="Project Zomboid mods | Setup and troubleshooting for Build 42" />
+    <meta name="twitter:description" content="Choose a Project Zomboid mod guide by symptom. Check an existing save, isolate a load order problem or investigate a missing server mod in Build 42." />
     <meta name="twitter:image" content="https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg" />
     <!-- /pzw:head -->
     <!-- pzw:jsonld -->
-    <script type="application/ld+json" id="pzw-jsonld">{"@context":"https://schema.org","@type":"CollectionPage","name":"Mods | Project Zomboid Survival Wiki","description":"Project Zomboid mod guides — essential mods, multiplayer mods, load order and server-side mods, with compatibility notes.","url":"https://project-zomboid.gamewikihub.com/mods/","isPartOf":{"@type":"WebSite","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"},"publisher":{"@type":"Organization","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"}}</script>
+    <script type="application/ld+json" id="pzw-jsonld">{"@context":"https://schema.org","@type":"CollectionPage","name":"Project Zomboid mods | Setup and troubleshooting for Build 42","description":"Choose a Project Zomboid mod guide by symptom. Check an existing save, isolate a load order problem or investigate a missing server mod in Build 42.","url":"https://project-zomboid.gamewikihub.com/mods/","isPartOf":{"@type":"WebSite","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"},"publisher":{"@type":"Organization","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"}}</script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -159,33 +159,55 @@
           data-full-width-responsive="true"></ins>
       </aside>
 
-      <div class="page">
-        <h1>Mods</h1>
+      <div class="page mod-guide-list">
+        <h1>Choosing and troubleshooting mods</h1>
         <div class="breadcrumb">Home / Mods</div>
-        <p>Start with the save you want to play. Check which mods it uses, resolve missing dependencies and try changes with a friend before updating your shared world.</p>
+        <p>Where did the change first go wrong? A mod that works in a fresh world but disappears in your usual save calls for a different check from one that never loads on a server.</p>
         <div class="cards">
 
             <a class="card" href="/mods/overview/">
-              <h4>Mods Overview</h4>
-              <p>If Steam says you subscribed but nothing changed in your world, check which save you opened. A new game uses the active mod list. An existing character has a separate selection you can inspect before loading.</p>
+              <h2>Mods Overview</h2>
+              <p>Subscribed on Steam but nothing changed? Compare the mods selected for a new game with those on an existing save.</p>
             </a>
             <a class="card" href="/mods/best-essential-mods/">
-              <h4>Best Essential Mods</h4>
-              <p>An essential mod should make the game easier to read, smoother to manage, or richer — without completely destroying survival balance.</p>
+              <h2>Best Essential Mods</h2>
+              <p>Want a cleaner view of equipment or fatigue? Compare two interface mods and decide whether to add a framework.</p>
             </a>
             <a class="card" href="/mods/best-multiplayer-mods/">
-              <h4>Best Multiplayer Mods</h4>
-              <p>For a group that loses track of meeting points, try Share Map Notes. For a shared kitchen, consider Project Cook. If your group only needs to share an occasional marker, start with the game’s Share button.</p>
+              <h2>Best Multiplayer Mods</h2>
+              <p>Can the rest of the group see the right map notes? Choose a sharing setting and test it with another player.</p>
             </a>
             <a class="card" href="/mods/mod-load-order/">
-              <h4>Mod Load Order</h4>
-              <p>Check what each mod needs before moving it up or down the list. If the required framework is missing, rearranging the remaining entries cannot supply it.</p>
+              <h2>Mod Load Order</h2>
+              <p>Missing a required mod? Check dependencies and try the smallest working set before adding optional extras.</p>
             </a>
             <a class="card" href="/mods/server-mods/">
-              <h4>Server Mods</h4>
-              <p>Server-side mods are the ones admins run to manage a community: moderation tools, claim systems, logging and event tools. They are less about gameplay flavour and more about keeping a shared world stable and fair.</p>
+              <h2>Server Mods</h2>
+              <p>The server downloaded the Workshop item but nothing appeared in game. Check which IDs went into each list.</p>
             </a>
         </div>
+        <h2>Find the first change that breaks your setup</h2>
+        <p>Back up the world and keep the original untouched. Write down your game build, enabled mods and their order. Pick one action you can repeat, such as opening a container. Use the same action in each trial.</p>
+        <details>
+          <summary>Two changes went in together. Which should I undo?</summary>
+          <p>Suppose you added an inventory panel and a map tool. In a disposable world, try the original setup first. Then try each addition separately with its required dependencies. If the panel fails on its own, check its requirements before changing the map tool. If both pass separately, try them together and record the first error.</p>
+          <p>That last result gives you a combination to investigate. It does not tell you which author needs to fix something. Send the build, enabled IDs and shortest steps that reproduce the problem when reporting it.</p>
+        </details>
+        <details>
+          <summary>Can I take a working setup into the next build?</summary>
+          <p>The Indie Stone tested the move from 42.22 to 42.23 with unmodded saves. Check the Workshop notes for each mod you need. Try a copy and repeat an action that depends on the mod before bringing other players back.</p>
+        </details>
+        <section class="source-notes" aria-label="Sources and update notes">
+      <div class="src-head">Sources &amp; Update Notes</div>
+      <div class="src-meta">
+        <span><strong>Last updated:</strong> 2026-12-26</span>
+        <span><strong>Release status:</strong> Steam PC · Build 42.23. The troubleshooting steps are suggested tests.</span>
+      </div>
+      <div class="src-checked"><strong>Sources checked:</strong></div>
+      <ul class="src-list"><li><a href="https://projectzomboid.com/blog/news/2026/12/build-42-23-released/" target="_blank" rel="noopener noreferrer">The Indie Stone · Build 42.23</a><span> — Save migration tests, backups and mod compatibility limits.</span></li><li><a href="https://prival.games/guides/mods-on-server" target="_blank" rel="noopener noreferrer">Prival · Server mods</a><span> — Workshop downloads, enabled IDs and optional modules.</span></li><li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3676995511" target="_blank" rel="noopener noreferrer">Steam Workshop · Share Map Notes</a><span> — Map annotation audiences in multiplayer.</span></li><li><a href="https://steamcommunity.com/sharedfiles/filedetails?id=3451167732" target="_blank" rel="noopener noreferrer">Steam Workshop · Modern Status</a><span> — Interface options and required framework.</span></li><li><a href="https://pzwiki.net/wiki/Mods" target="_blank" rel="noopener noreferrer">PZwiki · Mods</a><span> — Earlier Build 42 menus for new and existing saves.</span></li></ul>
+
+      <p class="src-uncertain">Check the article date and your save version. Older guides may predate <a href="/patches/">Build 42.23</a>.</p>
+    </section>
       </div>
 
       <aside class="ad-slot ad-in-article" aria-label="Advertisements">
@@ -213,7 +235,7 @@
       </ul>
 
       <h3>Survivor Tip</h3>
-      <p class="qd">&ldquo;A working car changes the entire game — make finding one an early priority.&rdquo;</p>
+      <p class="qd">&ldquo;Keep a copy of the last working selection. Compare the same action in both setups before replacing your save.&rdquo;</p>
       <h3>Build 42 News</h3>
       <p class="qd">Build 42.23 · Stable · 2026-12-14. <a href="/patches/">See the changes.</a></p>
 

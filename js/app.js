@@ -1099,19 +1099,32 @@
      MODS
      ============================================================ */
   function renderModsList() {
+    const directory = D.modDirectory;
     main.innerHTML = `
       ${adSlot('banner')}
-      <div class="page">
-        <h1>Mods</h1>
+      <div class="page mod-guide-list">
+        <h1>Choosing and troubleshooting mods</h1>
         <div class="breadcrumb">Home / Mods</div>
-        <p>Start with the save you want to play. Check which mods it uses, resolve missing dependencies and try changes with a friend before updating your shared world.</p>
+        <p>Where did the change first go wrong? A mod that works in a fresh world but disappears in your usual save calls for a different check from one that never loads on a server.</p>
         <div class="cards">
           ${D.mods.map((m) => `
             <a class="card" href="/mods/${esc(m.id)}/">
-              <h4>${esc(m.name)}</h4>
-              <p>${esc(m.intro)}</p>
+              <h2>${esc(m.name)}</h2>
+              <p>${esc(directory.prompts[m.id])}</p>
             </a>`).join('')}
         </div>
+        <h2>Find the first change that breaks your setup</h2>
+        <p>Back up the world and keep the original untouched. Write down your game build, enabled mods and their order. Pick one action you can repeat, such as opening a container. Use the same action in each trial.</p>
+        <details>
+          <summary>Two changes went in together. Which should I undo?</summary>
+          <p>Suppose you added an inventory panel and a map tool. In a disposable world, try the original setup first. Then try each addition separately with its required dependencies. If the panel fails on its own, check its requirements before changing the map tool. If both pass separately, try them together and record the first error.</p>
+          <p>That last result gives you a combination to investigate. It does not tell you which author needs to fix something. Send the build, enabled IDs and shortest steps that reproduce the problem when reporting it.</p>
+        </details>
+        <details>
+          <summary>Can I take a working setup into the next build?</summary>
+          <p>The Indie Stone tested the move from 42.22 to 42.23 with unmodded saves. Check the Workshop notes for each mod you need. Try a copy and repeat an action that depends on the mod before bringing other players back.</p>
+        </details>
+        ${sourceNotes(directory, true)}
       </div>
       ${adSlot('in-article')}
     `;

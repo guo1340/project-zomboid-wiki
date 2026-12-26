@@ -38,7 +38,7 @@
     maps: 'Plan a supply run in Rosewood, Muldraugh, West Point, Riverside or Louisville. Compare shelter routes and check map changes in Build 42.',
     build42: 'Project Zomboid Build 42 hub — crafting overhaul, animals, hunting, blacksmithing and the wilderness survival update.',
     vehicles: 'Project Zomboid vehicle guides — hotwiring, best cars, maintenance, fuel and towing for long-term survival.',
-    mods: 'Project Zomboid mod guides — essential mods, multiplayer mods, load order and server-side mods, with compatibility notes.',
+    mods: 'Choose a Project Zomboid mod guide by symptom. Check an existing save, isolate a load order problem or investigate a missing server mod in Build 42.',
     multiplayer: 'Project Zomboid multiplayer guides — server settings, co-op survival, PvP, server administration and etiquette.',
     tips: 'Plan a Project Zomboid supply run in Build 42.23. Check drinking water, freezer power and the skills needed to hotwire a car before you leave.',
     patches: 'Project Zomboid build news and patch notes, with a focus on the Build 42 update.'
@@ -155,6 +155,7 @@
       const label = (SECTIONS[info.section] && SECTIONS[info.section].label) ||
         (info.section === 'tips' ? 'Survivor Tips' : 'Build News');
       title = info.section === 'traits' ? 'Trait points and balance checker | Project Zomboid 42.23' :
+        info.section === 'mods' ? 'Project Zomboid mods | Setup and troubleshooting for Build 42' :
         info.section === 'occupations' ? 'Occupations and starting points | Project Zomboid 42.23' : label + ' | ' + S.titleSuffix;
       description = LIST_DESC[info.section] || S.defaultDescription;
       ogImage = abs(S.defaultOgImage);

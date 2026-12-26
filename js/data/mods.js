@@ -1,5 +1,44 @@
 /* Auto-generated lightweight Project Zomboid data chunk. */
 (function(){const root=typeof window!=='undefined'?window:globalThis;root.WikiData=root.WikiData||{};Object.assign(root.WikiData,{
+  "modDirectory": {
+    "lastUpdated": "2026-12-26",
+    "buildStatus": "Steam PC · Build 42.23. The troubleshooting steps are suggested tests.",
+    "sidebarTip": "Keep a copy of the last working selection. Compare the same action in both setups before replacing your save.",
+    "prompts": {
+      "overview": "Subscribed on Steam but nothing changed? Compare the mods selected for a new game with those on an existing save.",
+      "best-essential-mods": "Want a cleaner view of equipment or fatigue? Compare two interface mods and decide whether to add a framework.",
+      "best-multiplayer-mods": "Can the rest of the group see the right map notes? Choose a sharing setting and test it with another player.",
+      "mod-load-order": "Missing a required mod? Check dependencies and try the smallest working set before adding optional extras.",
+      "server-mods": "The server downloaded the Workshop item but nothing appeared in game. Check which IDs went into each list."
+    },
+    "sources": [
+      {
+        "label": "The Indie Stone · Build 42.23",
+        "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+        "note": "Save migration tests, backups and mod compatibility limits."
+      },
+      {
+        "label": "Prival · Server mods",
+        "url": "https://prival.games/guides/mods-on-server",
+        "note": "Workshop downloads, enabled IDs and optional modules."
+      },
+      {
+        "label": "Steam Workshop · Share Map Notes",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3676995511",
+        "note": "Map annotation audiences in multiplayer."
+      },
+      {
+        "label": "Steam Workshop · Modern Status",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails?id=3451167732",
+        "note": "Interface options and required framework."
+      },
+      {
+        "label": "PZwiki · Mods",
+        "url": "https://pzwiki.net/wiki/Mods",
+        "note": "Earlier Build 42 menus for new and existing saves."
+      }
+    ]
+  },
   "mods": [
     {
       "id": "overview",
@@ -61,86 +100,71 @@
     },
     {
       "id": "best-essential-mods",
-      "name": "Best Essential Mods",
-      "intro": "An essential mod should make the game easier to read, smoother to manage, or richer — without completely destroying survival balance.",
-      "heroAlt": "A Project Zomboid Steam Workshop mod collection screen",
-      "seo": {
-        "title": "Best Essential Mods | Project Zomboid Survival Wiki",
-        "description": "A practical list of essential Project Zomboid mods for quality of life, immersion, vehicles, UI, and smoother survival runs.",
-        "keywords": [
-          "project zomboid best mods",
-          "project zomboid essential mods",
-          "project zomboid workshop mods"
-        ]
-      },
       "sections": [
         {
-          "h": "What Counts As Essential?",
-          "body": "<p>\"Essential\" does not mean \"powerful.\" It means the mod improves clarity, comfort or depth without quietly removing the tension that makes survival matter. A mod that makes you safer is not essential — it is a difficulty setting in disguise.</p>"
+          "h": "Check equipment with Clean HotBar",
+          "body": "<p>Clean HotBar shows whether a flashlight is on and how much charge is left. The indicators work on equipment held in your hands too. The mod runs without a separate framework.</p><p>Try a battery check at home before taking a night trip. Equip a flashlight with a battery, switch it on and off, then compare the display with a flashlight missing its battery. Can you tell which one is ready to take without opening another panel?</p>"
         },
         {
-          "h": "Quality Of Life Mods",
-          "body": "<p>Use these for better inventory readability, a cleaner UI, faster repetitive actions and clearer item information. QoL mods are the safest category because they change how you <em>see</em> the game, not how hard it is.</p>"
+          "h": "Check your survivor with Modern Status",
+          "body": "<p>Enable NeatUI Framework first and Modern Status second. Right-click the heart on the left side of the screen and open Modern Status. Choose a layout under <strong>Presets</strong>. Use <strong>All Indicators</strong> to decide which bars to keep.</p><p>For a long supply run, start with thirst, fatigue and endurance. Open your inventory and see whether you can still read each bar. Move any that get covered. If you enjoy judging your condition from the game’s usual warnings, the extra detail may take some of the suspense out of the trip.</p>"
         },
         {
-          "h": "Vehicle Mods",
-          "body": "<p>Use these for more vehicle variety, better long-term car collecting and stronger roleplay servers. They mostly add flavour and choice rather than power, which keeps them low-risk.</p>"
-        },
-        {
-          "h": "Immersion Mods",
-          "body": "<p>Use these for sitting and lying animations, clothing variety, environmental detail and a stronger survivor fantasy. They deepen the world without touching combat balance.</p>"
-        },
-        {
-          "h": "Weapon Mods",
-          "body": "<p>Use weapon packs carefully. A big arsenal is fun, but if loot rates are not balanced alongside it, weapon mods quietly make the game far too easy. Treat them as a balance change, not a cosmetic one.</p>"
-        },
-        {
-          "h": "Important Warning",
-          "warn": "Build 42 Warning: never treat a mod list as permanently correct. Mods update, break, disappear and conflict. Always check each mod’s Workshop page, last update date and compatibility notes before trusting it on a real save."
+          "h": "When a second mod takes away a feature",
+          "body": "<p>Suppose Clean HotBar displays charge correctly but you cannot drag slots into a different order. Check for <strong>Reorder The Hotbar</strong>. When Clean HotBar detects it, Clean HotBar turns off its own slot reordering and hotbar dragging.</p><p>Back up your main save. Try Clean HotBar by itself in a new world and repeat the drag. If it works there, decide which mod you want to handle the slots before adding anything else.</p>"
         }
       ],
-      "modList": [
-        {
-          "name": "Brita's Weapons",
-          "why": "A massive expansion of firearms and melee weapons, popular with players who want a far deeper combat arsenal. High balance impact — pair with tuned loot settings."
-        },
-        {
-          "name": "Common Sense",
-          "why": "Adds intuitive interactions the base game lacks — sensible little actions that make the world feel more logical. Low balance impact."
-        },
-        {
-          "name": "Authentic Z",
-          "why": "Expands clothing, cosmetics and character customisation for far more visual variety. Low balance impact."
-        },
-        {
-          "name": "True Actions",
-          "why": "Adds immersive actions and animations such as sitting and lying down. Low balance impact, strong for roleplay."
-        },
-        {
-          "name": "Filibuster Rhymes' Used Cars",
-          "why": "Greatly expands the variety of vehicles spawning in the world, making car hunting more interesting. Low-to-medium balance impact."
-        }
-      ],
-      "modNote": "Mod names are listed as widely-known community examples. Always verify the current Workshop page, last-updated date, build compatibility and single-player/multiplayer suitability before installing.",
+      "sidebarTip": "Pick one question to answer at a glance. If an extra bar only repeats what you already notice, hide it.",
+      "articleTip": "Modern Status lets you save a layout as a preset. Save one you like before experimenting with larger bars.",
       "related": [
         {
-          "href": "/mods/overview",
-          "label": "Mods Overview"
+          "label": "Enable a mod on an existing save",
+          "href": "/mods/overview/"
         },
         {
-          "href": "/mods/mod-load-order",
-          "label": "Mod Load Order"
+          "label": "Check the dependency order",
+          "href": "/mods/mod-load-order/"
         },
         {
-          "href": "/mods/best-multiplayer-mods",
-          "label": "Best Multiplayer Mods"
+          "label": "Set up Modern Status on a server",
+          "href": "/mods/server-mods/"
+        },
+        {
+          "label": "Compare co-op tools",
+          "href": "/mods/best-multiplayer-mods/"
         }
       ],
       "sources": [
-        "steamStore",
-        "indieStoneForums",
-        "steamScreenshots"
-      ]
+        {
+          "label": "Clean HotBar · Steam Workshop",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3461263912",
+          "note": "Build 42.23 equipment indicators, battery states, standalone setup and the Reorder The Hotbar interaction."
+        },
+        {
+          "label": "Modern Status · Steam Workshop",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails?id=3451167732",
+          "note": "Build 42.23 support, indicators, menu path, required framework, both sets of IDs and order."
+        },
+        {
+          "label": "NeatUI Framework · Steam Workshop",
+          "url": "https://steamcommunity.com/workshop/filedetails/?id=3508537032",
+          "note": "Build 42.23 support, framework order, dedicated server entries and update troubleshooting."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "PC release, save backups and limits of compatibility testing for mod combinations."
+        }
+      ],
+      "buildStatus": "Steam PC · Build 42.23. The Workshop authors list support for this build. The checks are suggestions for your own save.",
+      "seo": {
+        "title": "Essential Project Zomboid mods | Clean HotBar or Modern Status?",
+        "description": "Compare two Build 42.23 interface mods with a flashlight check, a supply run layout and a fix to try when hotbar dragging disappears."
+      },
+      "name": "Best Essential Mods",
+      "intro": "If you keep opening your inventory to check a flashlight, try Clean HotBar. If you keep missing signs of thirst or fatigue, try Modern Status. If neither problem sounds familiar, keep your current interface.",
+      "hideHero": true,
+      "lastUpdated": "2026-12-26"
     },
     {
       "id": "best-multiplayer-mods",
@@ -276,65 +300,80 @@
     },
     {
       "id": "server-mods",
-      "name": "Server Mods",
-      "intro": "Server-side mods are the ones admins run to manage a community: moderation tools, claim systems, logging and event tools. They are less about gameplay flavour and more about keeping a shared world stable and fair.",
-      "heroAlt": "A Project Zomboid dedicated server mod administration screen",
-      "seo": {
-        "title": "Server Mods Guide | Project Zomboid Survival Wiki",
-        "description": "Learn what server-side mods do in Project Zomboid, which categories are worth running, and how to install them without breaking a live server.",
-        "keywords": [
-          "project zomboid server mods",
-          "project zomboid admin mods",
-          "project zomboid dedicated server mods"
-        ]
-      },
       "sections": [
         {
-          "h": "What Server Mods Do",
-          "body": "<p>Where gameplay mods change what players experience, server mods change what admins can manage. They add the tooling a healthy community needs — moderation, base protection, logging and quality-of-life systems that scale with player count.</p>"
+          "h": "Find the profile that starts your world",
+          "body": "<p>Stop the dedicated server and back up its world and configuration. In <code>Zomboid/Server/</code>, open the <code>.ini</code> file named after your server profile. The default profile uses <code>servertest.ini</code>. If you run several worlds, verify the profile name before editing.</p><p>On the Workshop page, find the numeric Workshop ID. For the second list, use the Mod ID given by the author or the <code>id=</code> entry in the relevant <code>mod.info</code> file. One download can contain several optional modules. Enable only the ones you intend to use and their requirements.</p>"
         },
         {
-          "h": "Categories Worth Running",
-          "list": [
-            "Admin and moderation tools",
-            "Safehouse and claim protection",
-            "Action and chat logging for grief investigation",
-            "Performance and optimisation helpers",
-            "Event and announcement tools"
-          ],
-          "body": "<p>These categories pay for themselves the first time a griefing dispute needs evidence or a base claim needs enforcing.</p>"
+          "h": "Add Modern Status with its required framework",
+          "body": "<p>Modern Status needs NeatUI Framework. On a test profile with empty lists, use the following two entries. The framework comes first on each line.</p><p><code>WorkshopItems=<wbr>3508537032;<wbr>3451167732</code></p><p><code>Mods=<wbr>NeatUI_Framework;<wbr>ModernStatus</code></p><p>Each setting belongs on one line in the file. On an existing server, keep the entries you already use, separate items with semicolons and check whether NeatUI is present before adding it again. This example follows the framework author’s plain ID format. If your host manages the list through a panel, follow its format for entering IDs.</p>"
         },
         {
-          "h": "Installing Server-Side Mods Safely",
-          "body": "<p>Test every server mod on a private save first, confirm it matches your current build, read its dependency list, and back up the server before deploying. Announce changes to players so nobody is surprised by new behaviour.</p>"
-        },
-        {
-          "h": "Beginner Mistake",
-          "mistake": "Do not add server mods to a live, populated server without testing. A broken admin mod can take the whole world offline — and the people on it will remember."
+          "h": "Find where the setup failed",
+          "body": "<p>Start the server and search the console for both Mod IDs. If the Workshop download succeeded but the framework never loads, check the underscore in <code>NeatUI_Framework</code> and the active profile. If only the framework loads, check that <code>ModernStatus</code> appears on the Mods line as a single name.</p><p>Once both load, ask a guest to join and right-click the heart icon. Look for the Modern Status menu. If the guest gets a file mismatch before joining, shut down the server and close the game on the affected clients. Check the build, branch and Workshop updates on both sides, let downloads finish and try again.</p>"
         }
       ],
+      "sidebarTip": "The display name Modern Status has a space. Its Mod ID is ModernStatus. Copy the identifier exactly.",
+      "articleTip": "Keep a copy of the two original settings next to your test notes so you can see which entries changed.",
       "related": [
         {
-          "href": "/mods/best-multiplayer-mods",
-          "label": "Best Multiplayer Mods"
+          "label": "Check the active server profile",
+          "href": "/multiplayer/best-server-settings/"
         },
         {
-          "href": "/mods/mod-load-order",
-          "label": "Mod Load Order"
+          "label": "Compare the two interface mods",
+          "href": "/mods/best-essential-mods/"
         },
         {
-          "href": "/multiplayer/server-admin-tips",
-          "label": "Server Admin Tips"
+          "label": "Check additional dependencies",
+          "href": "/mods/mod-load-order/"
         },
         {
-          "href": "/multiplayer/best-server-settings",
-          "label": "Best Server Settings"
+          "label": "Plan a multiplayer trial",
+          "href": "/mods/best-multiplayer-mods/"
+        },
+        {
+          "label": "Review server administration",
+          "href": "/multiplayer/server-admin-tips/"
         }
       ],
       "sources": [
-        "steamStore",
-        "indieStoneForums"
-      ]
+        {
+          "label": "NeatUI Framework · Steam Workshop",
+          "url": "https://steamcommunity.com/workshop/filedetails/?id=3508537032",
+          "note": "Build 42.23 support, framework order, dedicated server entries and update troubleshooting."
+        },
+        {
+          "label": "Modern Status · Steam Workshop",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails?id=3451167732",
+          "note": "Build 42.23 support, indicators, menu path, required framework, both sets of IDs and order."
+        },
+        {
+          "label": "Prival · Dedicated server mods",
+          "url": "https://prival.games/guides/mods-on-server",
+          "note": "Profile filenames, ID fields, optional modules, dependencies and startup logs."
+        },
+        {
+          "label": "Pine Hosting · Build 42 setup",
+          "url": "https://pinehosting.com/blog/how-to-install-mods-on-a-project-zomboid-build-42-server-self-hosting-server-hosting-guide/",
+          "note": "Stopping the server, semicolon separators, plain Mod IDs and panel-managed installation."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "PC release, save backups and limits of compatibility testing for mod combinations."
+        }
+      ],
+      "buildStatus": "Steam PC · Build 42.23 dedicated server. The example uses author-published IDs for an interface mod. Map mods can require additional settings.",
+      "seo": {
+        "title": "Project Zomboid server mods | WorkshopItems and Mods in Build 42",
+        "description": "Set up Modern Status and NeatUI on a dedicated Project Zomboid server. Match the two ID lists and check the log when a download fails to load."
+      },
+      "name": "Server Mods",
+      "intro": "If a Workshop item downloads but its features never appear, check both lists in the active server profile. WorkshopItems tells the server what to fetch. Mods tells it which entries to load.",
+      "hideHero": true,
+      "lastUpdated": "2026-12-26"
     }
   ]
 });})();

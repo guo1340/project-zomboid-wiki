@@ -127,13 +127,13 @@
       "href": "/traits/hearty-appetite"
     },
     {
-      "title": "Fire Officer",
-      "sub": "Occupation",
+      "title": "Firefighter (Fire Officer)",
+      "sub": "Occupation · Running, Fitness and Axe",
       "href": "/occupations/fire-officer"
     },
     {
       "title": "Burglar",
-      "sub": "Occupation",
+      "sub": "Occupation · Hotwire a car",
       "href": "/occupations/burglar"
     },
     {
@@ -143,7 +143,7 @@
     },
     {
       "title": "Veteran",
-      "sub": "Occupation",
+      "sub": "Occupation · Desensitized and Brave",
       "href": "/occupations/veteran"
     },
     {
@@ -153,12 +153,12 @@
     },
     {
       "title": "Lumberjack",
-      "sub": "Occupation",
+      "sub": "Occupation · Ax-pert and timber",
       "href": "/occupations/lumberjack"
     },
     {
       "title": "Mechanic",
-      "sub": "Occupation",
+      "sub": "Occupation · Vehicle classes and tires",
       "href": "/occupations/mechanic"
     },
     {
@@ -358,7 +358,7 @@
     },
     {
       "title": "Best Essential Mods",
-      "sub": "Mods",
+      "sub": "Mods · Clean HotBar and Modern Status",
       "href": "/mods/best-essential-mods"
     },
     {
@@ -373,7 +373,7 @@
     },
     {
       "title": "Server Mods",
-      "sub": "Mods",
+      "sub": "Mods · Workshop IDs and enabled entries",
       "href": "/mods/server-mods"
     },
     {

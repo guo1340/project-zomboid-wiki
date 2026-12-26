@@ -5,23 +5,23 @@
     <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- pzw:head -->
-    <title>Server Mods Guide | Project Zomboid Survival Wiki</title>
-    <meta name="description" content="Learn what server-side mods do in Project Zomboid, which categories are worth running, and how to install them without breaking a live server." />
-    <meta name="keywords" content="project zomboid server mods, project zomboid admin mods, project zomboid dedicated server mods" />
+    <title>Project Zomboid server mods | WorkshopItems and Mods in Build 42</title>
+    <meta name="description" content="Set up Modern Status and NeatUI on a dedicated Project Zomboid server. Match the two ID lists and check the log when a download fails to load." />
+    <meta name="keywords" content="project zomboid, project zomboid wiki, project zomboid server mods, project zomboid mods" />
     <link rel="canonical" href="https://project-zomboid.gamewikihub.com/mods/server-mods/" />
     <meta property="og:site_name" content="Project Zomboid Survival Wiki" />
-    <meta property="og:title" content="Server Mods Guide | Project Zomboid Survival Wiki" />
-    <meta property="og:description" content="Learn what server-side mods do in Project Zomboid, which categories are worth running, and how to install them without breaking a live server." />
+    <meta property="og:title" content="Project Zomboid server mods | WorkshopItems and Mods in Build 42" />
+    <meta property="og:description" content="Set up Modern Status and NeatUI on a dedicated Project Zomboid server. Match the two ID lists and check the log when a download fails to load." />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://project-zomboid.gamewikihub.com/mods/server-mods/" />
-    <meta property="og:image" content="https://project-zomboid.gamewikihub.com/assets/images/mods/server-mods.jpg" />
+    <meta property="og:image" content="https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Server Mods Guide | Project Zomboid Survival Wiki" />
-    <meta name="twitter:description" content="Learn what server-side mods do in Project Zomboid, which categories are worth running, and how to install them without breaking a live server." />
-    <meta name="twitter:image" content="https://project-zomboid.gamewikihub.com/assets/images/mods/server-mods.jpg" />
+    <meta name="twitter:title" content="Project Zomboid server mods | WorkshopItems and Mods in Build 42" />
+    <meta name="twitter:description" content="Set up Modern Status and NeatUI on a dedicated Project Zomboid server. Match the two ID lists and check the log when a download fails to load." />
+    <meta name="twitter:image" content="https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg" />
     <!-- /pzw:head -->
     <!-- pzw:jsonld -->
-    <script type="application/ld+json" id="pzw-jsonld">{"@context":"https://schema.org","@type":"Article","headline":"Server Mods","description":"Learn what server-side mods do in Project Zomboid, which categories are worth running, and how to install them without breaking a live server.","image":"https://project-zomboid.gamewikihub.com/assets/images/mods/server-mods.jpg","url":"https://project-zomboid.gamewikihub.com/mods/server-mods/","datePublished":"2026-05-22","dateModified":"2026-05-22","author":{"@type":"Organization","name":"Project Zomboid Survival Wiki"},"publisher":{"@type":"Organization","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://project-zomboid.gamewikihub.com/mods/server-mods/"}}</script>
+    <script type="application/ld+json" id="pzw-jsonld">{"@context":"https://schema.org","@type":"Article","headline":"Server Mods","description":"Set up Modern Status and NeatUI on a dedicated Project Zomboid server. Match the two ID lists and check the log when a download fails to load.","image":"https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg","url":"https://project-zomboid.gamewikihub.com/mods/server-mods/","datePublished":"2026-05-22","dateModified":"2026-12-26","author":{"@type":"Organization","name":"Project Zomboid Survival Wiki"},"publisher":{"@type":"Organization","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://project-zomboid.gamewikihub.com/mods/server-mods/"}}</script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -162,32 +162,28 @@
       <div class="page article">
         <div class="breadcrumb"><a href="/mods/">Mods</a> / Server Mods</div>
         <h1>Server Mods</h1>
-        <figure class="page-hero">
-      <img src="/assets/images/mods/server-mods.jpg" alt="A Project Zomboid dedicated server mod administration screen" width="1200" height="500"
-        onerror="this.closest('.page-hero').classList.add('hero-missing');this.remove();">
-      <span class="hero-fallback" aria-hidden="true">Server Mods</span>
-    </figure>
-        <p class="lore">Server-side mods are the ones admins run to manage a community: moderation tools, claim systems, logging and event tools. They are less about gameplay flavour and more about keeping a shared world stable and fair.</p>
-        <h3>What Server Mods Do</h3><p>Where gameplay mods change what players experience, server mods change what admins can manage. They add the tooling a healthy community needs — moderation, base protection, logging and quality-of-life systems that scale with player count.</p><h3>Categories Worth Running</h3><ul><li>Admin and moderation tools</li><li>Safehouse and claim protection</li><li>Action and chat logging for grief investigation</li><li>Performance and optimisation helpers</li><li>Event and announcement tools</li></ul><p>These categories pay for themselves the first time a griefing dispute needs evidence or a base claim needs enforcing.</p><h3>Installing Server-Side Mods Safely</h3><p>Test every server mod on a private save first, confirm it matches your current build, read its dependency list, and back up the server before deploying. Announce changes to players so nobody is surprised by new behaviour.</p><h3>Beginner Mistake</h3><div class="callout mistake"><span class="callout-label">Beginner Mistake</span>Do not add server mods to a live, populated server without testing. A broken admin mod can take the whole world offline — and the people on it will remember.</div>
 
-        <div class="survivor-tip"><span class="st-label">Survivor Tip</span><p>&ldquo;Fitness is harder to level than Strength, which is why Athletic is so valuable.&rdquo;</p></div>
+        <p class="lore">If a Workshop item downloads but its features never appear, check both lists in the active server profile. WorkshopItems tells the server what to fetch. Mods tells it which entries to load.</p>
+        <h3>Find the profile that starts your world</h3><p>Stop the dedicated server and back up its world and configuration. In <code>Zomboid/Server/</code>, open the <code>.ini</code> file named after your server profile. The default profile uses <code>servertest.ini</code>. If you run several worlds, verify the profile name before editing.</p><p>On the Workshop page, find the numeric Workshop ID. For the second list, use the Mod ID given by the author or the <code>id=</code> entry in the relevant <code>mod.info</code> file. One download can contain several optional modules. Enable only the ones you intend to use and their requirements.</p><h3>Add Modern Status with its required framework</h3><p>Modern Status needs NeatUI Framework. On a test profile with empty lists, use the following two entries. The framework comes first on each line.</p><p><code>WorkshopItems=<wbr>3508537032;<wbr>3451167732</code></p><p><code>Mods=<wbr>NeatUI_Framework;<wbr>ModernStatus</code></p><p>Each setting belongs on one line in the file. On an existing server, keep the entries you already use, separate items with semicolons and check whether NeatUI is present before adding it again. This example follows the framework author’s plain ID format. If your host manages the list through a panel, follow its format for entering IDs.</p><h3>Find where the setup failed</h3><p>Start the server and search the console for both Mod IDs. If the Workshop download succeeded but the framework never loads, check the underscore in <code>NeatUI_Framework</code> and the active profile. If only the framework loads, check that <code>ModernStatus</code> appears on the Mods line as a single name.</p><p>Once both load, ask a guest to join and right-click the heart icon. Look for the Modern Status menu. If the guest gets a file mismatch before joining, shut down the server and close the game on the affected clients. Check the build, branch and Workshop updates on both sides, let downloads finish and try again.</p>
+
+        <div class="survivor-tip"><span class="st-label">Survivor Tip</span><p>&ldquo;Keep a copy of the two original settings next to your test notes so you can see which entries changed.&rdquo;</p></div>
         <nav class="related" aria-label="Related pages">
       <h3>Related Pages</h3>
       <div class="related-grid">
-        <a class="related-card" href="/mods/best-multiplayer-mods/">Best Multiplayer Mods</a><a class="related-card" href="/mods/mod-load-order/">Mod Load Order</a><a class="related-card" href="/multiplayer/server-admin-tips/">Server Admin Tips</a><a class="related-card" href="/multiplayer/best-server-settings/">Best Server Settings</a>
+        <a class="related-card" href="/multiplayer/best-server-settings/">Check the active server profile</a><a class="related-card" href="/mods/best-essential-mods/">Compare the two interface mods</a><a class="related-card" href="/mods/mod-load-order/">Check additional dependencies</a><a class="related-card" href="/mods/best-multiplayer-mods/">Plan a multiplayer trial</a><a class="related-card" href="/multiplayer/server-admin-tips/">Review server administration</a>
       </div>
     </nav>
-        <aside class="source-notes" aria-label="Sources and update notes">
+        <section class="source-notes" aria-label="Sources and update notes">
       <div class="src-head">Sources &amp; Update Notes</div>
       <div class="src-meta">
-        <span><strong>Last updated:</strong> 2026-05-22</span>
-        <span><strong>Release status:</strong> Build 42.23 stable as of 14 Dec 2026 · Build 41 legacy</span>
+        <span><strong>Last updated:</strong> 2026-12-26</span>
+        <span><strong>Release status:</strong> Steam PC · Build 42.23 dedicated server. The example uses author-published IDs for an interface mod. Map mods can require additional settings.</span>
       </div>
       <div class="src-checked"><strong>Sources checked:</strong></div>
-      <ul class="src-list"><li><a href="https://store.steampowered.com/app/108600/Project_Zomboid/" target="_blank" rel="noopener noreferrer">Project Zomboid Steam Store</a><span> — Used for the official game description and broad feature categories.</span></li><li><a href="https://theindiestone.com/forums/" target="_blank" rel="noopener noreferrer">The Indie Stone Forums</a><span> — Used for patch discussion and official forum posts.</span></li></ul>
+      <ul class="src-list"><li><a href="https://steamcommunity.com/workshop/filedetails/?id=3508537032" target="_blank" rel="noopener noreferrer">NeatUI Framework · Steam Workshop</a><span> — Build 42.23 support, framework order, dedicated server entries and update troubleshooting.</span></li><li><a href="https://steamcommunity.com/sharedfiles/filedetails?id=3451167732" target="_blank" rel="noopener noreferrer">Modern Status · Steam Workshop</a><span> — Build 42.23 support, indicators, menu path, required framework, both sets of IDs and order.</span></li><li><a href="https://prival.games/guides/mods-on-server" target="_blank" rel="noopener noreferrer">Prival · Dedicated server mods</a><span> — Profile filenames, ID fields, optional modules, dependencies and startup logs.</span></li><li><a href="https://pinehosting.com/blog/how-to-install-mods-on-a-project-zomboid-build-42-server-self-hosting-server-hosting-guide/" target="_blank" rel="noopener noreferrer">Pine Hosting · Build 42 setup</a><span> — Stopping the server, semicolon separators, plain Mod IDs and panel-managed installation.</span></li><li><a href="https://projectzomboid.com/blog/news/2026/12/build-42-23-released/" target="_blank" rel="noopener noreferrer">The Indie Stone · Build 42.23</a><span> — PC release, save backups and limits of compatibility testing for mod combinations.</span></li></ul>
 
       <p class="src-uncertain">Check the article date and your save version. Older guides may predate <a href="/patches/">Build 42.23</a>.</p>
-    </aside>
+    </section>
       </div>
 
       <aside class="ad-slot ad-in-article" aria-label="Advertisements">
@@ -215,7 +211,7 @@
       </ul>
 
       <h3>Survivor Tip</h3>
-      <p class="qd">&ldquo;Mechanics XP gets much easier once you understand repetitive part removal.&rdquo;</p>
+      <p class="qd">&ldquo;The display name Modern Status has a space. Its Mod ID is ModernStatus. Copy the identifier exactly.&rdquo;</p>
       <h3>Build 42 News</h3>
       <p class="qd">Build 42.23 · Stable · 2026-12-14. <a href="/patches/">See the changes.</a></p>
 
