@@ -75,106 +75,73 @@
     },
     {
       "id": "best-server-settings",
-      "name": "Best Server Settings",
-      "intro": "A Project Zomboid server is not just hosted gameplay. The settings decide whether the world feels like a tense survival story, casual co-op, PvP chaos, or a roleplay colony.",
-      "heroAlt": "A Project Zomboid server settings configuration screen",
-      "seo": {
-        "title": "Best Server Settings | Project Zomboid Survival Wiki",
-        "description": "Recommended Project Zomboid server settings for beginner co-op, hardcore survival, roleplay, PvP, loot balance, and zombie population.",
-        "keywords": [
-          "project zomboid server settings",
-          "project zomboid best server settings",
-          "project zomboid co-op settings"
-        ]
-      },
+      "name": "Best Server Settings for Co-op",
+      "intro": "Set up a private four-player game, decide when time should stop and diagnose a server that ignores your changes.",
+      "opening": "For four friends on a dedicated server, start with PvP off, four player slots and the clock paused when everyone leaves. Decide whether one person should be able to advance the world while the rest are away.",
       "sections": [
         {
-          "h": "Settings Decide The Server’s Personality",
-          "body": "<p>Before touching a single slider, decide what kind of story you want the server to create. Every setting below should serve that decision — a tense survival epic and a casual hangout server need almost opposite configurations.</p>"
-        },
-        {
-          "h": "Beginner-Friendly Co-op Settings",
+          "h": "Set the rules for a four-player weekend",
+          "body": "<p>Stop the server and back up the world and its settings. In <code>Zomboid/Server/</code>, open the active profile’s <code>.ini</code> file. For the default profile this is <code>servertest.ini</code>. Edit the matching lines, save and start the server again.</p>",
           "list": [
-            "Lower initial zombie population",
-            "Slower population peak",
-            "More forgiving loot",
-            "Infection settings agreed by the group",
-            "Multi-hit enabled if players are new",
-            "Slightly improved vehicle condition",
-            "Safehouse protection enabled"
+            "PVP=false turns off player-versus-player combat.",
+            "MaxPlayers=4 allows four players at once. If all four friends are online, a fifth guest needs another slot.",
+            "PauseEmpty=true stops game time when the last player leaves.",
+            "Public=false keeps the server out of the public list. Set a separate join password under Password."
           ]
         },
         {
-          "h": "Hardcore Survival Settings",
-          "list": [
-            "Higher zombie population",
-            "Rare loot",
-            "Longer respawn pressure",
-            "Harsher weather",
-            "Limited safehouse abuse",
-            "Stricter death consequences"
-          ]
+          "h": "Why did the clock advance overnight?",
+          "body": "<p>Imagine three players log out at the base and the fourth stays to sort supplies. The server is still occupied. If you want everyone to resume at the same time, agree on a last departure and ask the sorter to leave too.</p><p>Test this in a spare world. Note the in-game time just before the last person leaves. Leave the server running and compare the clock on rejoining. Allow for time spent connected. If the clock moved much further than expected, check the active profile and whether anyone rejoined.</p>"
         },
         {
-          "h": "Roleplay Server Settings",
-          "list": [
-            "Safehouse systems enabled",
-            "PvP controlled by rules",
-            "Loot respawn carefully tuned",
-            "Profession diversity encouraged",
-            "Admin event tools available",
-            "Slower progression"
-          ]
+          "h": "Separate a missing invitation from a missing account",
+          "body": "<p>If your friend cannot see the server in the public list, give them the connection details privately. If they reach the server but cannot join, check the password, occupied slots and <code>Open</code>. With <code>Open=false</code>, an administrator has to create their account first. Keep that setting if you want an approved roster.</p>"
         },
         {
-          "h": "PvP Server Settings",
-          "list": [
-            "Clear, written PvP rules",
-            "Safehouse protection limits",
-            "Anti-grief rules",
-            "Loot scarcity tuned carefully",
-            "Balanced vehicle access",
-            "Admin logging and moderation tools"
-          ]
-        },
-        {
-          "h": "Settings That Need Care",
-          "list": [
-            "Loot respawn",
-            "Zombie respawn",
-            "Safehouse claiming",
-            "Fire spread",
-            "PvP damage",
-            "Infection mortality",
-            "Day length",
-            "Sleep requirements",
-            "Car spawn condition"
-          ],
-          "body": "<p>These are the settings that quietly reshape the whole experience. Change them deliberately, one at a time, and tell your players when you do.</p>"
-        },
-        {
-          "h": "Survivor Tip",
-          "tip": "Do not copy random server settings blindly. Decide what kind of story you want the server to create, then tune the settings around that."
+          "h": "When edits seem to disappear",
+          "body": "<p>Check the profile name used at startup. A server running a profile called <code>weekend</code> reads <code>weekend.ini</code>. Its loot and population rules live in <code>weekend_SandboxVars.lua</code>. If the player limit changes but the loot still feels wrong, check the sandbox file and compare a fresh world before changing the live save again.</p>"
         }
       ],
+      "survivorTip": "For an always-running world where time should pass even with nobody connected, try PauseEmpty=false on a copy first.",
+      "sidebarTip": "Ask the last person to leave to record the game clock. A screenshot from the first person to log off can make a working pause look broken.",
       "related": [
         {
-          "href": "/multiplayer/server-admin-tips",
-          "label": "Server Admin Tips"
+          "label": "Meet up after joining",
+          "href": "/multiplayer/co-op-survival/"
         },
         {
-          "href": "/multiplayer/co-op-survival",
-          "label": "Co-op Survival Guide"
+          "label": "Compare co-op mods",
+          "href": "/mods/best-multiplayer-mods/"
         },
         {
-          "href": "/mods/server-mods",
-          "label": "Server Mods"
+          "label": "Server administration",
+          "href": "/multiplayer/server-admin-tips/"
         }
       ],
       "sources": [
-        "steamStore",
-        "indieStoneForums"
-      ]
+        {
+          "label": "NolimitHost · Server profiles",
+          "url": "https://nolimit.host/docs/zomboid/configure-your-server",
+          "note": "Profile names, listing, password, player slots, approved accounts and the empty-server pause."
+        },
+        {
+          "label": "HytHost · Server and sandbox settings",
+          "url": "https://hythost.com/guides/project-zomboid-server-settings",
+          "note": "Build 42 server options, file locations, sandbox rules, backups and restarts."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "Version and save compatibility."
+        }
+      ],
+      "buildStatus": "PC Build 42 dedicated server. The four-player setup is a suggestion for friends.",
+      "seo": {
+        "title": "Project Zomboid co-op server settings | Pause time and control access",
+        "description": "Set up a four-player Project Zomboid server, check PauseEmpty and PVP, and find the correct profile when edits seem to disappear."
+      },
+      "hideHero": true,
+      "lastUpdated": "2026-12-26"
     },
     {
       "id": "co-op-survival",

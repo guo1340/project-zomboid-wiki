@@ -403,22 +403,100 @@
     },
     {
       "id": "hunting-rifle",
-      "name": "Hunting Rifle",
+      "name": "MSR788 Rifle (Hunting Rifle)",
       "weaponType": "ranged",
       "class": "Firearm",
-      "tone": "The Hunting Rifle reaches out and ends threats — and Build 42 finally gives it a job beyond zombies.",
-      "overview": "A high-damage long-range firearm. With Build 42 hunting systems it doubles as a genuine food-gathering tool.",
-      "durability": "Durable mechanically; ammunition is rare and worth hoarding.",
-      "damage": "Very high per shot, with the range to engage threats long before they reach you.",
-      "noise": "Very high — a rifle shot travels far and draws a wide response.",
-      "endurance": "Low physical cost; high noise cost.",
-      "multiTarget": "Single-target precision; not a crowd tool.",
-      "repairability": "The rifle lasts; rifle ammunition is among the scarcer firearm resources.",
-      "skillSynergies": [
-        "aiming"
+      "tone": "Look for MSR788 Rifle in the inventory. HuntingRifle is part of the game’s internal item ID. A guide that sends you looking for a separate MSR788 magazine is using different game data.",
+      "bestSituations": "Comparing hunting options and checking range",
+      "facts": [
+        [
+          "Item ID",
+          "Base.HuntingRifle"
+        ],
+        [
+          "Capacity",
+          "4 rounds"
+        ],
+        [
+          "Maximum range",
+          "40 squares"
+        ],
+        [
+          "Sound radius",
+          "170"
+        ]
       ],
-      "bestSituations": "Long-range threats, defending open ground, and — in Build 42 — hunting animals for meat.",
-      "worstSituations": "Close quarters and crowds, where the noise and slow handling work against you."
+      "sections": [
+        {
+          "heading": "Why do older guides say three rounds?",
+          "paragraphs": [
+            "An older PZwiki entry describes a three-round magazine. The unmodded Build 42.23 item record lists a capacity of four and a reload type of boltactionnomag. You can cross the separate magazine off your shopping list for this version.",
+            "Suppose you find a rifle in your stash and a friend offers to search another town for its magazine. Check the name and the save’s version before they leave. If your server changes the item through a mod, use its own description."
+          ]
+        },
+        {
+          "heading": "Which containers are worth checking?",
+          "paragraphs": [
+            "At a hunting supply store, check the display cases and lockers. At a pawn shop, try the display case in the shop and the shelves in the back office. The game lists the MSR788 in loot tables for those containers. Any particular store can come up empty.",
+            "If you already searched the pawn shop counter, the back office is still worth a look. Its shelves draw from a different table. I’d check there before making a special trip to the next town."
+          ]
+        },
+        {
+          "heading": "What do 40 and 170 mean?",
+          "paragraphs": [
+            "The game gives the MSR788 a maximum range of 40 squares. Its sound radius is 170. Only the first figure describes the range of the weapon, and it gives no guarantee of a hit.",
+            "If you already have an MSR700, its range is 30 squares. For a hunting trip, I’d spend the time learning to read tracks before making a detour for those ten extra squares. A wounded deer can run on, so look for a blood trail before abandoning the search."
+          ]
+        }
+      ],
+      "fieldNote": "If someone in your group asks for the hunting rifle, put MSR788 on the shared loot list. MSR700 is a different item.",
+      "related": [
+        {
+          "label": "Read deer tracks and plan the return trip",
+          "href": "/build42/animals-hunting/"
+        },
+        {
+          "label": "Compare other weapons",
+          "href": "/weapons/"
+        },
+        {
+          "label": "Report a correction",
+          "href": "/contact/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "PZ Mod Wiki · Vanilla 42.23.0",
+          "url": "https://pzmodwiki.net/game/items/Base.HuntingRifle/",
+          "note": "MSR788 display name, item ID, capacity, reload type, range, sound radius and container tables."
+        },
+        {
+          "label": "PinDrop · Firearms",
+          "url": "https://pindrop.gg/project-zomboid/guides/best-guns",
+          "note": "Build 42.23 item scripts confirm the four-round capacity and maximum range of 40."
+        },
+        {
+          "label": "PinDrop · Hunting",
+          "url": "https://pindrop.gg/project-zomboid/guides/hunting",
+          "note": "MSR700 and MSR788 range comparison, fleeing deer and blood trails."
+        },
+        {
+          "label": "PZwiki · Earlier magazine advice",
+          "url": "https://pzwiki.net/wiki/MSR788_Rifle",
+          "note": "The older entry describes a separate three-round magazine. Use the 42.23 data above for this build."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "Release and mod compatibility notes."
+        }
+      ],
+      "lastUpdated": "2026-12-26",
+      "buildStatus": "Unmodded PC Build 42.23 · English item names",
+      "seo": {
+        "title": "MSR788 Hunting Rifle in Project Zomboid 42.23 | Loot and capacity",
+        "description": "Find the MSR788 Rifle in Project Zomboid, check whether you need a separate magazine and distinguish its range from its sound radius in Build 42.23."
+      }
     }
   ]
 });})();

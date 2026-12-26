@@ -1104,7 +1104,7 @@
       <div class="page">
         <h1>Mods</h1>
         <div class="breadcrumb">Home / Mods</div>
-        <p>Project Zomboid has one of the most active modding communities in survival gaming. These guides cover the mods survivors most often reach for — and the compatibility traps to avoid.</p>
+        <p>Start with the save you want to play. Check which mods it uses, resolve missing dependencies and try changes with a friend before updating your shared world.</p>
         <div class="cards">
           ${D.mods.map((m) => `
             <a class="card" href="/mods/${esc(m.id)}/">
@@ -1138,9 +1138,9 @@
         <p class="lore">${esc(m.intro)}</p>
         ${sectionsHTML(m.sections)}
         ${modList}
-        ${tipBox()}
+        ${tipBox(m.articleTip)}
         ${relatedBlock(m)}
-        ${sourceNotes(m)}
+        ${sourceNotes(m, m.sources?.some(s => s.url))}
       </div>
       ${adSlot('in-article')}
     `;

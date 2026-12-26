@@ -3,68 +3,61 @@
   "mods": [
     {
       "id": "overview",
-      "name": "Mods Overview",
-      "intro": "Project Zomboid has a huge modding scene. Some mods quietly improve quality of life. Others rewrite the entire balance of survival. The dangerous part is not installing mods — it is installing twenty of them without understanding what they change.",
-      "heroAlt": "A Project Zomboid Workshop mod browser screen representing the modding guide",
-      "seo": {
-        "title": "Mods Guide | Project Zomboid Survival Wiki",
-        "description": "Learn how Project Zomboid mods change gameplay, what types of mods to install, and how to avoid unstable mod setups.",
-        "keywords": [
-          "project zomboid mods",
-          "project zomboid workshop",
-          "project zomboid mod guide"
-        ]
-      },
       "sections": [
         {
-          "h": "Mods Can Improve The Game Or Break The Run",
-          "body": "<p>Mods range from tiny convenience tweaks to total overhauls of how survival works. Used carefully they extend the game for hundreds of hours. Used carelessly they turn a stable save into an unexplainable mess of conflicts.</p>"
+          "h": "Install a Workshop item for a new game",
+          "body": "<p>In your Steam Library, open Project Zomboid, then Workshop. Read the item’s supported builds and required items before you subscribe. Wait for the download to finish. Restart the game if the item is missing from the list.</p><p>On the main menu, open <strong>Mods</strong>. Save your current selection as a preset so you can find it again. Enable the mod and any required items, confirm the selection and start a disposable world. Look for one specific change the author describes.</p>"
         },
         {
-          "h": "Mod Categories",
-          "list": [
-            "Quality of life",
-            "UI improvements",
-            "Vehicle expansions",
-            "Weapon packs",
-            "Clothing and cosmetics",
-            "Map expansions",
-            "Server administration",
-            "Immersion and roleplay",
-            "Hardcore survival changes"
-          ]
+          "h": "Change a world you already play",
+          "body": "<p>Back up the save first. Choose <strong>Load</strong>, select your world and open <strong>More</strong>, then <strong>Choose Mods</strong>. Compare that selection with your test world before changing anything. These are the menu names documented for earlier Build 42 versions.</p><p>Suppose a new cooking window appears in a fresh world but your old character still sees the usual controls. Check the old world’s enabled list before downloading everything again. If the lists agree, check the author’s notes about existing worlds before continuing.</p>"
         },
         {
-          "h": "Recommended Rule",
-          "body": "<p>Start with fewer mods than you think you need. Add more only after testing. A lean, understood mod list beats a huge, mysterious one every single time.</p>"
-        },
-        {
-          "h": "Beginner Mistake",
-          "mistake": "Do not build your first serious run around a giant mod pack. If something breaks, you will have no idea which mod caused it — and the save you lose will be the one you cared about."
+          "h": "Decide whether to carry a save forward",
+          "body": "<p>The Indie Stone tested the move from 42.22 to 42.23 with unmodded saves. If a mod you rely on has no compatibility information for the new build, keep the backup untouched and use a fresh test character. A successful first load tells you little about a feature you have yet to use.</p>"
         }
       ],
+      "sidebarTip": "Write down the name of the save you checked alongside its preset. It is easy to compare two different worlds by accident.",
+      "articleTip": "After a mod works once, close the test world and try the same action again after reloading.",
       "related": [
         {
-          "href": "/mods/best-essential-mods",
-          "label": "Best Essential Mods"
+          "label": "Check dependencies and load order",
+          "href": "/mods/mod-load-order/"
         },
         {
-          "href": "/mods/mod-load-order",
-          "label": "Mod Load Order"
+          "label": "Compare mods for a co-op group",
+          "href": "/mods/best-multiplayer-mods/"
         },
         {
-          "href": "/mods/server-mods",
-          "label": "Server Mods"
+          "label": "Browse essential mod ideas",
+          "href": "/mods/best-essential-mods/"
         },
         {
-          "href": "/multiplayer/best-server-settings",
-          "label": "Best Server Settings"
+          "label": "Plan server changes",
+          "href": "/mods/server-mods/"
         }
       ],
       "sources": [
-        "steamStore",
-        "indieStoneForums"
-      ]
+        {
+          "label": "PZwiki · Mods",
+          "url": "https://pzwiki.net/wiki/Mods",
+          "note": "Earlier Build 42 menu paths for Workshop installation, enabled presets and individual saves."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "Scope of save testing, backups and uncertainty about combinations of mods."
+        }
+      ],
+      "buildStatus": "Steam PC · Build 42 single player. Menu names follow earlier Build 42 documentation. Save update guidance covers 42.23.",
+      "seo": {
+        "title": "How to enable Project Zomboid mods on new and existing saves",
+        "description": "Find a missing Workshop mod, check a saved world’s own mod selection and decide when to test a new Build 42 setup on a fresh character."
+      },
+      "name": "Mods Overview",
+      "intro": "If Steam says you subscribed but nothing changed in your world, check which save you opened. A new game uses the active mod list. An existing character has a separate selection you can inspect before loading.",
+      "hideHero": true,
+      "lastUpdated": "2026-12-26"
     },
     {
       "id": "best-essential-mods",
@@ -151,127 +144,135 @@
     },
     {
       "id": "best-multiplayer-mods",
-      "name": "Best Multiplayer Mods",
-      "intro": "A mod that works fine alone can become a server problem when ten people use it. Multiplayer mods should be stable, understandable, and easy to explain to new players.",
-      "heroAlt": "A Project Zomboid multiplayer server mod configuration screen",
-      "seo": {
-        "title": "Best Multiplayer Mods | Project Zomboid Survival Wiki",
-        "description": "Recommended Project Zomboid multiplayer mods for quality of life, roleplay, server management, vehicles, and balanced co-op survival.",
-        "keywords": [
-          "project zomboid multiplayer mods",
-          "project zomboid server mods",
-          "project zomboid co-op mods"
-        ]
-      },
       "sections": [
         {
-          "h": "Multiplayer Mods Need More Discipline",
-          "body": "<p>Single-player modding only risks your own save. Server modding risks everyone’s. Every mod you add is something each player must download, keep updated and occasionally troubleshoot — so the bar for \"worth it\" is much higher.</p>"
+          "h": "Share Map Notes for a convoy",
+          "body": "<p>A scout can mark a blocked road while another player drives. Share Map Notes can send new annotations automatically. The author lists everyone as the default audience. On a server with rival groups, decide who should see your routes before anyone marks a stash.</p><p>Pick the faction or safehouse audience if that matches your group. Place a harmless test mark at a public junction. Ask a teammate and someone outside the group what they can see. If the audience is wrong, stop there and keep sensitive locations off the shared map.</p>"
         },
         {
-          "h": "Good Multiplayer Mod Types",
-          "list": [
-            "Admin tools",
-            "Map tools",
-            "Safehouse and claim improvements",
-            "Better vehicle variety",
-            "Roleplay clothing",
-            "Quality-of-life interface improvements",
-            "Server event tools"
-          ]
+          "h": "Project Cook for the base kitchen",
+          "body": "<p>Project Cook lets the cook browse ingredients from nearby containers and return eligible leftovers to their original location. It requires NeatUI Framework. The author reports reviewing Build 42.23.0 in multiplayer host mode. Treat a dedicated server as a separate test.</p><p>Try a single meal on a private world. Have the cook take an ingredient from a shared container and return the remainder. Ask another player to check what is left. Repeat after reconnecting. If the two players disagree, keep the usual kitchen setup and record the steps.</p>"
         },
         {
-          "h": "Risky Multiplayer Mod Types",
-          "list": [
-            "Huge weapon packs with unbalanced loot",
-            "Mods that change core professions or traits",
-            "Mods with outdated dependencies",
-            "Mods that add heavy map changes mid-save",
-            "Mods that require every player to manually troubleshoot files"
-          ]
-        },
-        {
-          "h": "Server Owner Rule",
-          "body": "<p>Before adding a mod to a live server: test it on a private save, check the comments and update date, read the dependency requirements, verify multiplayer compatibility, and back up the server. Skipping any of these is how a community loses a week of progress.</p>"
+          "h": "When to keep the server unmodded",
+          "body": "<p>If you only call out one rendezvous at the start of a session, share that marker by hand. If everyone already finds the supplies they need, skip the cooking changes. Back up your server before changing a setup that the group depends on. The proposals above are tests you can run with your group.</p>"
         }
       ],
-      "modNote": "Treat every multiplayer mod recommendation as a starting point. Confirm the Workshop page, last-updated date and current-build compatibility before deploying to a live server.",
+      "sidebarTip": "Use an ordinary crossroads to check map visibility. Keep the real supply cache off the map until the group agrees on who can see it.",
+      "articleTip": "Let a guest check the result. The host seeing a marker or an ingredient is only half of the test.",
       "related": [
         {
-          "href": "/mods/best-essential-mods",
-          "label": "Best Essential Mods"
+          "label": "Order Project Cook and NeatUI",
+          "href": "/mods/mod-load-order/"
         },
         {
-          "href": "/mods/server-mods",
-          "label": "Server Mods"
+          "label": "Choose co-op server settings",
+          "href": "/multiplayer/best-server-settings/"
         },
         {
-          "href": "/multiplayer/best-server-settings",
-          "label": "Best Server Settings"
+          "label": "Review server administration",
+          "href": "/multiplayer/server-admin-tips/"
         },
         {
-          "href": "/multiplayer/server-admin-tips",
-          "label": "Server Admin Tips"
+          "label": "Browse essential mod ideas",
+          "href": "/mods/best-essential-mods/"
         }
       ],
       "sources": [
-        "steamStore",
-        "indieStoneForums"
-      ]
+        {
+          "label": "Share Map Notes · Steam Workshop",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3676995511",
+          "note": "Author’s Build 42.23 multiplayer update, default audience and options for sharing annotations."
+        },
+        {
+          "label": "Project Cook · Steam Workshop",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3490188370",
+          "note": "Ingredient sources, return actions, required framework and the author’s 42.23.0 multiplayer host review."
+        },
+        {
+          "label": "NeatUI Framework · Steam Workshop",
+          "url": "https://steamcommunity.com/workshop/filedetails/?id=3508537032",
+          "note": "Framework author’s Build 42.23 support and instructions for loading dependent mods."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "Scope of save testing, backups and uncertainty about combinations of mods."
+        }
+      ],
+      "buildStatus": "PC Build 42.23 · Steam Workshop. Compatibility information comes from the authors. No live server test was performed.",
+      "seo": {
+        "title": "Best Project Zomboid multiplayer mods for maps and cooking",
+        "description": "Compare Share Map Notes and Project Cook for Build 42.23 co-op. Check who sees your routes and how two players see a shared kitchen."
+      },
+      "name": "Best Multiplayer Mods",
+      "intro": "For a group that loses track of meeting points, try Share Map Notes. For a shared kitchen, consider Project Cook. If your group only needs to share an occasional marker, start with the game’s Share button.",
+      "hideHero": true,
+      "lastUpdated": "2026-12-26"
     },
     {
       "id": "mod-load-order",
-      "name": "Mod Load Order",
-      "intro": "Project Zomboid modding is powerful, but load order and dependencies matter. When mods touch the same systems, one can override or break another.",
-      "heroAlt": "A Project Zomboid mod load order list screen",
-      "seo": {
-        "title": "Mod Load Order Guide | Project Zomboid Survival Wiki",
-        "description": "Learn how to think about Project Zomboid mod load order, dependencies, testing, backups, and avoiding broken saves.",
-        "keywords": [
-          "project zomboid mod load order",
-          "project zomboid mod conflicts",
-          "project zomboid mod dependencies"
-        ]
-      },
       "sections": [
         {
-          "h": "Load Order Is Damage Control",
-          "body": "<p>Load order will not make a bad mod list good. What it does is decide which mod wins when two of them touch the same system — and getting that wrong is how saves quietly corrupt.</p>"
+          "h": "Read the relationship between two entries",
+          "body": "<p>In the Mods menu, select the item and check its dependencies, incompatibilities and mod ID. If you are reading the author’s <code>mod.info</code> file, <code>require</code> identifies a dependency. An <code>incompatible</code> declaration means you should choose between the entries.</p><p>Look for <code>loadModAfter</code> or <code>loadModBefore</code> when checking the relative positions of two mods. Read the instruction from the perspective of the file you opened. If A says to load after B, put B first. Check the mod order in the manager before confirming your selection.</p>"
         },
         {
-          "h": "Practical Rules",
-          "list": [
-            "Install dependencies before the mods that need them",
-            "Add big system-changing mods slowly, one at a time",
-            "Avoid adding map mods to a world that is already explored",
-            "Keep written notes on what you changed and when",
-            "Test thoroughly before committing to a long-term save",
-            "Back up saves before any major mod change"
-          ]
+          "h": "Worked example with Project Cook",
+          "body": "<p>The authors recommend <strong>NeatUI Framework first, Project Cook second</strong>. If you want the Project Cook Pixel Icon Pack, put it after Project Cook. Leave the icons out of the first trial. NeatUI alone supplies the shared interface code, so you should not expect a new cooking window from the framework by itself.</p><p>The Project Cook Workshop page lists both <code>Project_Cook</code> and <code>Project_Cook_Pixel_Icon_Pack</code>. The first is the cooking mod. The second is optional. The numeric Workshop ID <code>3490188370</code> identifies the download that lists those entries.</p>"
         },
         {
-          "h": "Beginner Mistake",
-          "mistake": "Adding twenty mods at once feels efficient. It is not. It just guarantees that when something breaks, troubleshooting will be impossible."
+          "h": "Find the first failing combination",
+          "body": "<p>Try the framework and cooking mod together in a fresh test world. Open the cooking interface and find an ingredient. If that succeeds, add the icon pack and repeat the same action. If the failure appears only with the icons, reproduce it once more without them before reporting it.</p><p>If the pair already fails, leave the icon pack out. Record the build, the actual enabled IDs, their order and the first error. This gives the author a smaller case to reproduce.</p>"
         }
       ],
+      "sidebarTip": "Keep optional modules out of the first test. A smaller failing list is easier to explain to the author.",
+      "articleTip": "A Workshop page can list more than one mod ID. Check the entry you enabled before blaming the order.",
       "related": [
         {
-          "href": "/mods/overview",
-          "label": "Mods Overview"
+          "label": "Inspect a save’s enabled mods",
+          "href": "/mods/overview/"
         },
         {
-          "href": "/mods/best-multiplayer-mods",
-          "label": "Best Multiplayer Mods"
+          "label": "Plan a multiplayer trial",
+          "href": "/mods/best-multiplayer-mods/"
         },
         {
-          "href": "/mods/server-mods",
-          "label": "Server Mods"
+          "label": "Review server mods",
+          "href": "/mods/server-mods/"
         }
       ],
       "sources": [
-        "steamStore",
-        "indieStoneForums"
-      ]
+        {
+          "label": "Project Cook · Steam Workshop",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3490188370",
+          "note": "Author’s installation order, required framework, optional icons and module IDs."
+        },
+        {
+          "label": "NeatUI Framework · Steam Workshop",
+          "url": "https://steamcommunity.com/workshop/filedetails/?id=3508537032",
+          "note": "Framework author’s Build 42.23 support and instructions for loading dependent mods."
+        },
+        {
+          "label": "PZwiki · mod.info",
+          "url": "https://pzwiki.net/wiki/Mod.info",
+          "note": "Build 42 fields for required and incompatible mods and relative ordering."
+        },
+        {
+          "label": "PZwiki · Mods",
+          "url": "https://pzwiki.net/wiki/Mods",
+          "note": "Earlier Build 42 mod manager information panel and mod order controls."
+        }
+      ],
+      "buildStatus": "Steam PC · Build 42 mod metadata with a 42.23 example. The order shown applies to Project Cook.",
+      "seo": {
+        "title": "Project Zomboid mod load order with a Project Cook example",
+        "description": "Read dependency and ordering rules in Build 42, identify Project Cook’s optional icon pack and test the smallest working mod list."
+      },
+      "name": "Mod Load Order",
+      "intro": "Check what each mod needs before moving it up or down the list. If the required framework is missing, rearranging the remaining entries cannot supply it.",
+      "hideHero": true,
+      "lastUpdated": "2026-12-26"
     },
     {
       "id": "server-mods",

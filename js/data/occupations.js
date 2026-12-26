@@ -135,24 +135,83 @@
       "id": "carpenter",
       "name": "Carpenter",
       "beginnerFriendly": "High",
-      "cost": "0",
-      "tone": "Carpenter is the base-builder pick — it makes the single most important survival skill cheaper to develop.",
-      "summary": "Starts with a Carpentry bonus, accelerating barricades, walls and base construction.",
+      "cost": "-2",
+      "tone": "A Carpenter starts at Carpentry 4, enough for a rain collector crate and one level short of the round barrel. You need to cover a two-point deficit at character creation.",
+      "summary": "Pick Carpenter if you want to start building before spending time training. Check the recipe for the exact object you plan to build. A similar name can hide a different skill requirement.",
       "bonuses": [
-        "Significant head start in Carpentry",
-        "Faster, stronger early barricades and base building"
+        "Carpentry +4",
+        "Carving +1",
+        "Short Blunt +1",
+        "Masonry +1",
+        "Maintenance +1"
       ],
       "sections": [
         {
-          "h": "Why Carpentry First",
-          "body": "<p>Carpentry underpins base defence. Barricades, walls, stairs and rain collectors all run through it. Starting with the skill means your first base is genuinely defensible instead of theoretically defensible.</p>"
+          "h": "Which rain collector can you build first?",
+          "body": "<p>Suppose your group needs a collector before the next supply run. The crate requires Carpentry 3, so you already clear its skill requirement. If the menu shows level 5, check whether you picked the round collector. Switch to the crate and check the tools and materials before you send someone out to find a skill book.</p><p>For the round collector, plan to gain one Carpentry level first. If you were choosing between Carpenter and Engineer, the Engineer starts with one level of Carpentry and would need two more just to meet the crate requirement.</p>"
         },
         {
-          "h": "Long-Term Outlook",
-          "body": "<p>Carpentry never stops being useful — base expansion, repairs and furniture all draw on it. A Carpenter front-loads that value and keeps benefiting from it for the entire run.</p>"
+          "h": "Can you afford High Thirst on this run?",
+          "body": "<p>With no extra points or other traits, High Thirst refunds two points and brings Carpenter to zero. It also increases your water needs. Picture the trip to fetch materials before the first rain. If you are already cutting the return journey short to refill, consider a different drawback.</p>"
+        },
+        {
+          "h": "When the same two points buy a better start",
+          "body": "<p>Compare Construction Worker if the group already has a woodworker. Both jobs cost two points. Construction Worker starts with two levels each in Masonry and Short Blunt, one more in each than Carpenter, but only one level of Carpentry. You can swap jobs without changing your trait budget.</p>"
         }
       ],
-      "verdict": "A reliable, low-risk pick that experienced base-builders rate highly."
+      "verdict": "For the first water project, choose the collector shape first. Carpenter can skip the initial training for the crate. Pick Construction Worker if someone else can handle it and you want the extra Masonry level.",
+      "sidebarTip": "A level 5 requirement on the rain collector? Check the shape. The crate only needs Carpentry 3.",
+      "related": [
+        {
+          "label": "Plan the next Carpentry level",
+          "href": "/skills/carpentry/"
+        },
+        {
+          "label": "Budget water for the return trip",
+          "href": "/traits/high-thirst/"
+        },
+        {
+          "label": "Compare Engineer",
+          "href": "/occupations/engineer/"
+        },
+        {
+          "label": "Check another trait",
+          "href": "/traits/"
+        }
+      ],
+      "buildStatus": "PC Build 42.23 · Unmodded character creation and base Carpentry requirements",
+      "lastUpdated": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://pindrop.gg/project-zomboid/traits",
+          "label": "PinDrop · Build 42.23 game data",
+          "note": "Starting balances and skill levels for all three jobs, High Thirst and the zero-point minimum."
+        },
+        {
+          "url": "https://projectzom.com/occupations/carpenter.html",
+          "label": "ProjectZom · Carpenter",
+          "note": "Build 42.21 cross-check for Carpenter and Construction Worker costs and skill bonuses."
+        },
+        {
+          "url": "https://pindrop.gg/project-zomboid/skills/carpentry",
+          "label": "PinDrop · Carpentry recipes",
+          "note": "The Rain Collector and Rain Collector Round entries require levels 3 and 5 respectively."
+        },
+        {
+          "url": "https://projectzom.com/base-building.html",
+          "label": "ProjectZom · Base building",
+          "note": "Build 42.21 cross-check for the crate and barrel names, skill thresholds and required supplies."
+        },
+        {
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "label": "The Indie Stone · Build 42.23",
+          "note": "PC release and version."
+        }
+      ],
+      "seo": {
+        "title": "Carpenter in Project Zomboid 42.23 | Cost and rain collectors",
+        "description": "Check Carpenter’s two-point cost and five skill bonuses. Compare rain collector requirements at Carpentry 4 and decide when to take Construction Worker."
+      }
     },
     {
       "id": "veteran",
@@ -304,25 +363,81 @@
       "id": "engineer",
       "name": "Engineer",
       "beginnerFriendly": "Medium",
-      "cost": "0",
-      "tone": "Engineer is the explosives-and-electronics specialist — niche, but unmatched in its niche.",
-      "summary": "Bonuses to Electrical and the knowledge to craft traps and explosive devices.",
+      "cost": "-4",
+      "tone": "Choose Engineer for a mix of Electrical, Carpentry and Masonry. If you mainly want to run a generator, Electrician can do that too and costs two fewer points.",
+      "summary": "Engineer starts four points short. Before taking a drawback to cover the cost, check whether you want the starting recipes or a higher Electrical level.",
       "bonuses": [
-        "Bonus to Electrical skill",
-        "Access to crafting traps and explosive devices",
-        "Synergy with generators and hotwiring (with Mechanics)"
+        "Electrical +1",
+        "Carpentry +1",
+        "Masonry +1"
       ],
       "sections": [
         {
-          "h": "Electrical As A Foundation",
-          "body": "<p>Electrical underpins generators, hotwiring and advanced crafting. An Engineer gets a head start on the skill that keeps the lights and freezers on after the grid fails.</p>"
+          "h": "Which job should handle the generator?",
+          "body": "<p>Both jobs can operate generators and start with the Generator Maintenance recipe. If your group already has someone covering construction, Electrician starts at Electrical 5. Engineer starts at 1, a gap of four levels. Choose Engineer if you will also be taking on woodwork and masonry.</p>"
         },
         {
-          "h": "Traps And Crowd Control",
-          "body": "<p>The crafting knowledge lets an Engineer build noise traps and explosives to thin hordes without melee — a genuinely different way to handle large groups, and one that shines in base defence.</p>"
+          "h": "Check the recipe you actually want",
+          "body": "<p>Suppose your first side project is an improvised flashlight. Both jobs start with that recipe. Now change the project to an improvised gas mask. Engineer starts with that recipe and the one for making a gas mask filter. For a makeshift radio, Electrician has the starting recipe instead.</p><p>Once you have picked the job, check the crafting menu for required parts and skills. Knowing the recipe is only the first check.</p>"
+        },
+        {
+          "h": "Keep the same food drawback and switch jobs",
+          "body": "<p>Try Hearty Appetite as your only trait with no extra starting points. It gives back four points but makes you need food more often. Engineer finishes at zero. Electrician starts at −2 and finishes with two points left, enough for Dextrous to speed up inventory transfers. If regular meals will be difficult, look for a different way to cover the cost.</p>"
         }
       ],
-      "verdict": "A specialist pick that rewards players who want generators, traps and a tech-heavy base."
+      "verdict": "If your plan starts and ends with powering the base, take Electrician. Pick Engineer when the building skills or the gas mask recipes will earn their place in your first few projects.",
+      "sidebarTip": "Both jobs know Generator Maintenance. Check the next project on your list before spending the extra two points on Engineer.",
+      "related": [
+        {
+          "label": "Estimate generator runtime",
+          "href": "/skills/electrical/"
+        },
+        {
+          "label": "Compare Carpenter",
+          "href": "/occupations/carpenter/"
+        },
+        {
+          "label": "Plan meals for Hearty Appetite",
+          "href": "/traits/hearty-appetite/"
+        },
+        {
+          "label": "Check the Dextrous trade",
+          "href": "/traits/dextrous/"
+        }
+      ],
+      "buildStatus": "PC Build 42.23 · Unmodded starting skills and recipe knowledge",
+      "lastUpdated": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://pindrop.gg/project-zomboid/traits",
+          "label": "PinDrop · Build 42.23 game data",
+          "note": "Engineer and Electrician costs, generator operation, starting recipes, skill levels, Hearty Appetite and Dextrous."
+        },
+        {
+          "url": "https://projectzom.com/occupations/engineer.html",
+          "label": "ProjectZom · Engineer",
+          "note": "Build 42.21 cross-check for the four-point cost, three skill bonuses, mask, flashlight and generator recipes."
+        },
+        {
+          "url": "https://projectzom.com/occupations/electrician.html",
+          "label": "ProjectZom · Electrician",
+          "note": "Build 42.21 cross-check for the two-point cost, Electrical bonus and radio, flashlight and generator recipes."
+        },
+        {
+          "url": "https://pindrop.gg/project-zomboid/skills/electrical",
+          "label": "PinDrop · Electrical",
+          "note": "Starting Electrical levels and the distinction between knowing a recipe and meeting its skill requirement."
+        },
+        {
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "label": "The Indie Stone · Build 42.23",
+          "note": "PC release and version."
+        }
+      ],
+      "seo": {
+        "title": "Engineer vs Electrician in Project Zomboid 42.23 | Cost and recipes",
+        "description": "Compare generator access, starting recipes and Electrical levels for Engineer and Electrician. See how a four-point drawback changes both builds."
+      }
     },
     {
       "id": "unemployed",

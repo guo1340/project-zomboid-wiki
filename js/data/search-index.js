@@ -138,7 +138,7 @@
     },
     {
       "title": "Carpenter",
-      "sub": "Occupation",
+      "sub": "Occupation · Rain collectors and Carpentry",
       "href": "/occupations/carpenter"
     },
     {
@@ -163,7 +163,7 @@
     },
     {
       "title": "Engineer",
-      "sub": "Occupation",
+      "sub": "Occupation · Electrician comparison and recipes",
       "href": "/occupations/engineer"
     },
     {
@@ -267,8 +267,8 @@
       "href": "/weapons/shotgun"
     },
     {
-      "title": "Hunting Rifle",
-      "sub": "Weapon",
+      "title": "MSR788 Rifle (Hunting Rifle)",
+      "sub": "Weapon · MSR788 capacity and loot",
       "href": "/weapons/hunting-rifle"
     },
     {
@@ -353,7 +353,7 @@
     },
     {
       "title": "Mods Overview",
-      "sub": "Mods",
+      "sub": "Mods · Steam and existing saves",
       "href": "/mods/overview"
     },
     {
@@ -363,12 +363,12 @@
     },
     {
       "title": "Best Multiplayer Mods",
-      "sub": "Mods",
+      "sub": "Mods · Share Map Notes and Project Cook",
       "href": "/mods/best-multiplayer-mods"
     },
     {
       "title": "Mod Load Order",
-      "sub": "Mods",
+      "sub": "Mods · Dependencies and NeatUI",
       "href": "/mods/mod-load-order"
     },
     {
@@ -382,8 +382,8 @@
       "href": "/multiplayer/overview"
     },
     {
-      "title": "Best Server Settings",
-      "sub": "Multiplayer",
+      "title": "Best Server Settings for Co-op",
+      "sub": "Multiplayer · PauseEmpty and player slots",
       "href": "/multiplayer/best-server-settings"
     },
     {

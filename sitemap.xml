@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://project-zomboid.gamewikihub.com/weapons/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -80,13 +80,13 @@
   </url>
   <url>
     <loc>https://project-zomboid.gamewikihub.com/mods/</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://project-zomboid.gamewikihub.com/multiplayer/</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -254,7 +254,7 @@
   </url>
   <url>
     <loc>https://project-zomboid.gamewikihub.com/occupations/carpenter/</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -284,7 +284,7 @@
   </url>
   <url>
     <loc>https://project-zomboid.gamewikihub.com/occupations/engineer/</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -410,7 +410,7 @@
   </url>
   <url>
     <loc>https://project-zomboid.gamewikihub.com/weapons/hunting-rifle/</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -512,7 +512,7 @@
   </url>
   <url>
     <loc>https://project-zomboid.gamewikihub.com/mods/overview/</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -524,13 +524,13 @@
   </url>
   <url>
     <loc>https://project-zomboid.gamewikihub.com/mods/best-multiplayer-mods/</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://project-zomboid.gamewikihub.com/mods/mod-load-order/</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -548,7 +548,7 @@
   </url>
   <url>
     <loc>https://project-zomboid.gamewikihub.com/multiplayer/best-server-settings/</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
