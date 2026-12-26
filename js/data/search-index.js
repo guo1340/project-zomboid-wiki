@@ -63,7 +63,7 @@
     },
     {
       "title": "Keen Hearing",
-      "sub": "Trait",
+      "sub": "Trait · Rear awareness",
       "href": "/traits/keen-hearing"
     },
     {
@@ -78,7 +78,7 @@
     },
     {
       "title": "Brave",
-      "sub": "Trait",
+      "sub": "Trait · Panic and discomfort",
       "href": "/traits/brave"
     },
     {
@@ -87,13 +87,13 @@
       "href": "/traits/fast-learner"
     },
     {
-      "title": "Outdoorsman",
-      "sub": "Trait",
+      "title": "Outdoorsy",
+      "sub": "Trait · Formerly Outdoorsman",
       "href": "/traits/outdoorsman"
     },
     {
       "title": "Wakeful",
-      "sub": "Trait",
+      "sub": "Trait · Sleep and fatigue",
       "href": "/traits/wakeful"
     },
     {
@@ -103,7 +103,7 @@
     },
     {
       "title": "Dextrous",
-      "sub": "Trait",
+      "sub": "Trait · Transfer time",
       "href": "/traits/dextrous"
     },
     {
@@ -123,7 +123,7 @@
     },
     {
       "title": "Hearty Appetite",
-      "sub": "Trait",
+      "sub": "Trait · Food and refunds",
       "href": "/traits/hearty-appetite"
     },
     {
@@ -148,7 +148,7 @@
     },
     {
       "title": "Police Officer",
-      "sub": "Occupation",
+      "sub": "Occupation · Aiming +4, Reloading +1, Nimble +1",
       "href": "/occupations/police-officer"
     },
     {

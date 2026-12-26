@@ -182,25 +182,76 @@
       "id": "police-officer",
       "name": "Police Officer",
       "beginnerFriendly": "Medium",
-      "cost": "0",
-      "tone": "Police Officer is the firearms occupation — useful, but only if you actually have ammunition.",
-      "summary": "Starts with aiming and reloading bonuses geared toward effective gunplay.",
+      "cost": "-4",
+      "tone": "Police Officer starts four points short. You get four levels of Aiming, one of Reloading and one of Nimble. Decide which drawbacks you can manage before adding another skill.",
+      "summary": "Take Police Officer for an early lead in Aiming. Veteran costs four more points and comes with Desensitized. If you mainly want spare points for traits, compare both with Custom Occupation.",
       "bonuses": [
-        "Bonus to Aiming",
-        "Bonus to Reloading",
-        "Faster, more accurate firearm use"
+        "Aiming +4",
+        "Reloading +1",
+        "Nimble +1"
       ],
       "sections": [
         {
-          "h": "Firearm Focus",
-          "body": "<p>The Police Officer makes guns viable earlier by raising the two skills that govern hit chance and reload speed. With a pistol and ammo, an early Police Officer can handle threats a melee character would have to flee.</p>"
+          "h": "Why does the counter say −4?",
+          "body": "<p>The number is your remaining balance. With no extra starting points or other traits, adding Hearty Appetite gives back four and brings you to zero. You can finish there if you are comfortable needing food more often. Try planning the return leg of a supply run before taking that trade.</p>"
         },
         {
-          "h": "The Ammo Caveat",
-          "body": "<p>Firearms are loud and ammunition is finite. This occupation is only as good as your ammo supply and your discipline in not wasting it. As a long-term survivor you will still fight mostly with melee.</p>"
+          "h": "Can you fit Dextrous as well?",
+          "body": "<p>Dextrous costs two points, so it takes that same build back to −2. High Thirst would restore two points. Now the build balances, but you have to plan for both hunger and thirst. If you keep running out of supplies on the way home, try dropping Dextrous and High Thirst together.</p>"
+        },
+        {
+          "h": "Compare the same choices across jobs",
+          "body": "<p>Keep just Hearty Appetite and switch jobs. Police Officer finishes at zero. Veteran starts at −8 and ends at −4, while Custom Occupation starts at +8 and ends at +12. Check which starting bonus you would actually miss before accepting another drawback.</p>"
         }
       ],
-      "verdict": "Good for players who prioritise gunplay; weaker for runs that lean on stealth and melee."
+      "verdict": "My first test would be Police Officer with just Hearty Appetite. If keeping food in reserve is already the hardest part of your run, choose a cheaper start.",
+      "sidebarTip": "Compare two jobs with the same traits. Switching from Police Officer to Veteran needs four more points.",
+      "related": [
+        {
+          "label": "Check the next trait",
+          "href": "/traits/"
+        },
+        {
+          "label": "Plan your meal reserve",
+          "href": "/traits/hearty-appetite/"
+        },
+        {
+          "label": "Compare transfer times",
+          "href": "/traits/dextrous/"
+        },
+        {
+          "label": "Account for extra water",
+          "href": "/traits/high-thirst/"
+        }
+      ],
+      "buildStatus": "PC Build 42.23 · Unmodded character creation",
+      "lastUpdated": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://pindrop.gg/project-zomboid/traits",
+          "label": "PinDrop · Build 42.23",
+          "note": "Game data for costs, occupation bonuses, refunds and the minimum balance."
+        },
+        {
+          "url": "https://pindrop.gg/project-zomboid/guides/best-occupations",
+          "label": "PinDrop · Occupation comparison",
+          "note": "Build 42.23 skill levels and Veteran comparison."
+        },
+        {
+          "url": "https://projectzom.com/occupations/police-officer.html",
+          "label": "ProjectZom · Police Officer",
+          "note": "Build 42.21 cross-check for the same three skill levels and cost."
+        },
+        {
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "label": "The Indie Stone · Build 42.23",
+          "note": "PC release and version."
+        }
+      ],
+      "seo": {
+        "title": "Police Officer in Project Zomboid 42.23 | Skills and point cost",
+        "description": "Check the four-point Police Officer cost, compare Aiming, Reloading and Nimble bonuses and see which drawbacks cover Dextrous in Project Zomboid 42.23."
+      }
     },
     {
       "id": "lumberjack",

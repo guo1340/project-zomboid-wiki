@@ -1,5 +1,32 @@
 /* Auto-generated lightweight Project Zomboid data chunk. */
 (function(){const root=typeof window!=='undefined'?window:globalThis;root.WikiData=root.WikiData||{};Object.assign(root.WikiData,{
+  "traitDirectory": {
+    "lastUpdated": "2026-12-26",
+    "buildStatus": "PC Build 42.23 · Unmodded character creation · Selected traits only",
+    "sidebarTip": "Keep the same occupation while comparing traits. Enter the balance before you select the next one.",
+    "sources": [
+      {
+        "url": "https://pindrop.gg/project-zomboid/traits",
+        "label": "PinDrop · Build 42.23",
+        "note": "Game data for costs, occupation bonuses, refunds and the minimum balance."
+      },
+      {
+        "url": "https://pindrop.gg/project-zomboid/guides/best-traits",
+        "label": "PinDrop · Trait exclusions",
+        "note": "Smoker and Athletic conflict. Lucky is absent from the Build 42 files."
+      },
+      {
+        "url": "https://pzwiki.net/wiki/Outdoorsman",
+        "label": "PZwiki · Outdoorsy",
+        "note": "Previous name and Build 42 rename."
+      },
+      {
+        "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+        "label": "The Indie Stone · Build 42.23",
+        "note": "PC release and version."
+      }
+    ]
+  },
   "traits": [
     {
       "id": "smoker",
@@ -264,19 +291,76 @@
       "polarity": "positive",
       "cost": "-6",
       "difficulty": "Easy",
-      "tone": "Keen Hearing saves more runs than armour ever will.",
-      "whyPlayersTake": "It widens your awareness bubble — the cone in which zombies are detected and shown to you. More warning means fewer ambushes, and ambushes are what kill careful players.",
-      "earlyImpact": "Quietly huge. Most early deaths come from a zombie you did not know was there. Keen Hearing turns those flank attacks into \"noticed in time\" moments.",
-      "midImpact": "Pairs beautifully with stealthy play. Better detection lets you route around groups instead of fighting through them, conserving endurance and durability.",
-      "lateImpact": "Never stops mattering. Information is the resource that prevents the surprise death, and surprise deaths happen at every stage of the game.",
-      "hidden": "The benefit is psychological as much as mechanical — knowing what is behind you lets you commit to fights and movement with confidence instead of constant nervous turning.",
-      "worthIt": "Yes. Many veterans consider it close to mandatory on cautious, long-term builds.",
-      "occupationPairings": [
-        "burglar",
-        "police-officer",
-        "veteran"
+      "worthIt": "For earlier warning from behind",
+      "tone": "Keen Hearing costs 6 points and expands the radius in which you notice nearby threats. A zombie coming up behind your survivor can appear on screen sooner.",
+      "summaryRows": [
+        [
+          "Affects",
+          "Perception"
+        ],
+        [
+          "Version",
+          "42.23"
+        ]
       ],
-      "communityVerdict": "Frequently called an underrated must-have; the awareness it grants prevents exactly the deaths that feel \"unfair.\""
+      "sidebarTip": "At a wall cupboard, turn around before searching. Pick a second exit while the doorway is still clear.",
+      "sections": [
+        {
+          "h": "Where the extra warning matters",
+          "paragraphs": [
+            "Picture a kitchen with a cupboard against the far wall and a doorway behind you. Before opening the cupboard, look through the doorway and choose where to move if someone approaches. If a zombie appears behind you during the search, leave the cupboard and turn to check the exit."
+          ]
+        },
+        {
+          "h": "What did you miss on the last run?",
+          "paragraphs": [
+            "Think back to the first moment you spotted trouble. If a zombie was already at your back, extra perception could have helped. If you were facing a dark yard and struggled to make out the route, consider Cat’s Eyes for better night vision instead."
+          ]
+        },
+        {
+          "h": "Can you afford both?",
+          "paragraphs": [
+            "Custom Occupation starts with 8 points. Keen Hearing leaves 2. Cat’s Eyes costs 3, so the pair puts you 1 point short. If you want both, find a compatible drawback you can live with. Deaf and Hard of Hearing each rule out Keen Hearing."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "label": "Compare night vision",
+          "href": "/traits/cats-eyes/"
+        },
+        {
+          "label": "Budget for a second trait",
+          "href": "/traits/"
+        },
+        {
+          "label": "Compare panic responses",
+          "href": "/traits/brave/"
+        }
+      ],
+      "buildStatus": "PC Build 42.23 · Unmodded character creation",
+      "lastUpdated": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://pindrop.gg/project-zomboid/traits",
+          "label": "Build 42.23 character planner",
+          "note": "Perception radius, starting budget, trait prices and night vision."
+        },
+        {
+          "url": "https://pzwiki.net/wiki/Keen_Hearing",
+          "label": "Keen Hearing",
+          "note": "Visibility of approaching zombies behind you and incompatible hearing traits."
+        },
+        {
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "label": "The Indie Stone · Build 42.23",
+          "note": "PC release and version."
+        }
+      ],
+      "seo": {
+        "title": "Keen Hearing in Project Zomboid 42.23 | Rear awareness",
+        "description": "Decide whether Keen Hearing is worth 6 points in Project Zomboid. Compare rear awareness with night vision and check which hearing traits conflict."
+      }
     },
     {
       "id": "weak-stomach",
@@ -482,19 +566,76 @@
       "polarity": "positive",
       "cost": "-4",
       "difficulty": "Easy",
-      "tone": "Brave does not make you stronger — it stops fear from making you weaker.",
-      "whyPlayersTake": "It reduces panic. Panic hurts your combat accuracy and clouds the screen, so a calmer survivor simply fights better when surrounded.",
-      "earlyImpact": "Useful. Beginners spend a lot of the early game panicking, and panic-induced misses cause exactly the swarm deaths they fear.",
-      "midImpact": "Steady value. As you face larger groups intentionally, keeping accuracy under pressure is worth real points.",
-      "lateImpact": "Less critical once you naturally desensitise to zombies through experience, but it never becomes a liability.",
-      "hidden": "Panic resistance also smooths your mood and decision-making. A non-panicking survivor makes fewer frantic, fatal choices.",
-      "worthIt": "Yes for nervous or newer players; optional for veterans who have learned to stay calm anyway.",
-      "occupationPairings": [
-        "fire-officer",
-        "police-officer",
-        "veteran"
+      "worthIt": "For panic during zombie encounters",
+      "tone": "Brave costs 4 points and reduces the panic your survivor gains from seeing zombies. You can still become panicked, so check the moodle before committing to another encounter.",
+      "summaryRows": [
+        [
+          "Affects",
+          "Panic gain"
+        ],
+        [
+          "Version",
+          "42.23"
+        ]
       ],
-      "communityVerdict": "Solid mid-tier pick — especially recommended to beginners who notice panic wrecking their fights."
+      "sidebarTip": "Separate the peak panic stage from the time it takes to recover. They tell you different things about a build.",
+      "sections": [
+        {
+          "h": "Watch the first sighting",
+          "paragraphs": [
+            "On a familiar street, note the panic icon when you spot a group. If you keep turning away and looking back, spotting the same zombies again can add panic. Record what happens on the first look separately from what happens after several turns."
+          ]
+        },
+        {
+          "h": "Compare survivors of similar age",
+          "paragraphs": [
+            "How fast the icon fades once you get clear is a different question. Panic recovery improves with days survived. Comparing a new character with an established survivor can make the veteran look calmer even when neither has Brave. For a cleaner comparison, use two fresh starts and look at the highest panic stage reached in similar encounters."
+          ]
+        },
+        {
+          "h": "Why did my armour stop bothering me?",
+          "paragraphs": [
+            "Build 42.23 links discomfort to panic. At Alarmed or higher, new discomfort moodles are suppressed and existing ones gradually clear while panic stays that high. If the discomfort icon vanishes during a fight, wait until your survivor is calm before deciding whether the outfit works."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "label": "Compare rear awareness",
+          "href": "/traits/keen-hearing/"
+        },
+        {
+          "label": "Choose a starting occupation",
+          "href": "/occupations/"
+        },
+        {
+          "label": "Compare trait costs",
+          "href": "/traits/"
+        }
+      ],
+      "buildStatus": "PC Build 42.23 · Unmodded character creation",
+      "lastUpdated": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://pindrop.gg/project-zomboid/traits",
+          "label": "Build 42.23 character planner",
+          "note": "Brave costs 4 points and makes panic less likely."
+        },
+        {
+          "url": "https://pzwiki.net/wiki/Panic",
+          "label": "Panic",
+          "note": "Zombie sightings, repeated sightings, Brave and the effect of survival time on recovery."
+        },
+        {
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "label": "The Indie Stone · Build 42.23",
+          "note": "How the Alarmed panic stage and higher stages affect discomfort."
+        }
+      ],
+      "seo": {
+        "title": "Brave in Project Zomboid 42.23 | Panic and discomfort",
+        "description": "See when Brave helps with zombie encounters, how to tell panic gain from recovery and why armour discomfort can disappear in Project Zomboid Build 42.23."
+      }
     },
     {
       "id": "fast-learner",
@@ -580,42 +721,172 @@
     },
     {
       "id": "outdoorsman",
-      "name": "Outdoorsman",
+      "name": "Outdoorsy",
       "polarity": "positive",
       "cost": "-2",
       "difficulty": "Easy",
-      "tone": "Outdoorsman is cheap insurance against the wilderness quietly killing you.",
-      "whyPlayersTake": "It reduces the damage and chill from moving through trees and bushes, and softens cold-weather penalties. For two points, it removes a steady stream of small annoyances.",
-      "earlyImpact": "Modest in town, larger if your start involves forest travel or a rural base.",
-      "midImpact": "Grows in value as you forage, hunt and travel cross-country. Less scratching through brush means less infection-risk exposure under non-bite settings.",
-      "lateImpact": "Significant for wilderness-leaning Build 42 playstyles built around hunting and foraging.",
-      "hidden": "The cold-resistance component makes it a stealth winter trait — it takes some of the edge off the cold moodle before you even own warm clothing.",
-      "worthIt": "Yes. At two points it is one of the best value positive traits in the game for any nature-adjacent build.",
-      "occupationPairings": [
-        "lumberjack",
-        "veteran"
+      "worthIt": "For repeated woodland trips",
+      "tone": "Outdoorsy costs 2 points in Build 42. Older guides call it Outdoorsman. It reduces the risk of catching a cold and the chance of scratches when you move through trees.",
+      "summaryRows": [
+        [
+          "Affects",
+          "Weather and trees"
+        ],
+        [
+          "Version",
+          "42.23"
+        ]
       ],
-      "communityVerdict": "Considered excellent value, particularly with Build 42 pushing players toward wilderness systems."
+      "sidebarTip": "Mark the stretch you cross most often. A shortcut through trees on every supply run matters more than a single walk into town.",
+      "sections": [
+        {
+          "h": "Trace a regular trip",
+          "paragraphs": [
+            "Sketch the route from your shelter to a place you expect to visit often. Mark the stretches where you have to push through trees. If a short detour along a road avoids the only patch of trees, try the detour first. A wooded route you repeat for supplies gives the trait more chances to help."
+          ]
+        },
+        {
+          "h": "If you stop to forage",
+          "paragraphs": [
+            "Outdoorsy also improves your foraging search radius and reduces the effect of bad weather on the search. On a wooded supply run, choose a landmark where you will stop looking and head home. Stick to that limit even if you have found very little."
+          ]
+        },
+        {
+          "h": "Catching a cold and feeling cold",
+          "paragraphs": [
+            "Read the icon before changing your plans. Has a Cold tracks illness. Hypothermia tracks falling body temperature. If Chilly appears on the way out, shorten the trip and get warm. A lower chance of catching a cold still leaves you with a temperature problem to solve."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "label": "Plan a foraging trip",
+          "href": "/skills/foraging/"
+        },
+        {
+          "label": "Distinguish illness risks",
+          "href": "/traits/prone-to-illness/"
+        },
+        {
+          "label": "Prepare for winter",
+          "href": "/guides/surviving-winter/"
+        }
+      ],
+      "buildStatus": "PC Build 42.23 · Unmodded character creation",
+      "lastUpdated": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://pindrop.gg/project-zomboid/traits",
+          "label": "Build 42.23 character planner",
+          "note": "Outdoorsy name, cost and weather description."
+        },
+        {
+          "url": "https://pzwiki.net/wiki/Outdoorsy",
+          "label": "Outdoorsy",
+          "note": "Earlier Outdoorsman name and reduced risks from colds and tree scratches."
+        },
+        {
+          "url": "https://pzwiki.net/wiki/Foraging",
+          "label": "Foraging",
+          "note": "Outdoorsy search radius and weather modifiers."
+        },
+        {
+          "url": "https://pindrop.gg/project-zomboid/moodles",
+          "label": "Moodle guide",
+          "note": "Has a Cold, Hypothermia and the Chilly stage."
+        },
+        {
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "label": "The Indie Stone · Build 42.23",
+          "note": "PC release and version."
+        }
+      ],
+      "seo": {
+        "title": "Outdoorsy in Project Zomboid 42.23 | Formerly Outdoorsman",
+        "description": "Find Outdoorsman under its Build 42 name, Outdoorsy. Weigh the 2-point cost against your route, foraging plans and exposure to cold weather."
+      }
     },
     {
       "id": "wakeful",
       "name": "Wakeful",
       "polarity": "positive",
-      "cost": "-2",
+      "cost": "-3",
       "difficulty": "Easy",
-      "tone": "Wakeful buys you more usable hours in every single day of the run.",
-      "whyPlayersTake": "Your character needs less sleep. Less time unconscious means more time looting, building and travelling — and fewer vulnerable sleep windows.",
-      "earlyImpact": "Useful immediately. Sleep is dead time and a danger window; cutting it down is pure tempo.",
-      "midImpact": "Consistent value. More waking hours means faster base-building and skill grinding across the whole run.",
-      "lateImpact": "Steady. The benefit is the same on Day 200 as on Day 2 — a quietly efficient trait.",
-      "hidden": "Sleeping is when a base breach becomes lethal. Less required sleep is a small but real safety improvement, not just a productivity one.",
-      "worthIt": "Yes. Two points for permanently more daytime is an easy purchase.",
-      "occupationPairings": [
-        "carpenter",
-        "engineer",
-        "mechanic"
+      "worthIt": "For trips cut short by drowsiness",
+      "tone": "Wakeful costs 3 points in Build 42.23 and reduces your need for sleep. Consider it if drowsiness keeps cutting short the trip home. If you are simply out of breath after a sprint, check endurance first.",
+      "summaryRows": [
+        [
+          "Affects",
+          "Sleep needs"
+        ],
+        [
+          "Version",
+          "42.23"
+        ]
       ],
-      "communityVerdict": "Widely liked as cheap, reliable value with effectively no downside."
+      "sidebarTip": "Write down the first warning you see on the way home. Running out of breath and getting sleepy are different problems.",
+      "sections": [
+        {
+          "h": "Which warning stopped the trip?",
+          "paragraphs": [
+            "Look at the status icon the next time you turn back. Drowsy is the first stage of tiredness. Out of Breath belongs to endurance. If that second warning appears after running, try walking the same stretch and stopping to rest before you spend points on sleep."
+          ]
+        },
+        {
+          "h": "Pick a landmark on the return route",
+          "paragraphs": [
+            "Choose a regular stop such as the petrol station on the way home. Record when you wake up, which errands you finish and where you first see Drowsy. Compare another survivor with Wakeful on a similar schedule. If both get home before the warning, you may prefer another trait."
+          ]
+        },
+        {
+          "h": "Budget for the current price",
+          "paragraphs": [
+            "If your build has 2 points left, selecting Wakeful puts you one point below zero. With 3 available you finish at zero. Check the cost in your character screen before copying an older build."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "label": "Compare Fitness",
+          "href": "/skills/fitness/"
+        },
+        {
+          "label": "Check the food trade",
+          "href": "/traits/hearty-appetite/"
+        },
+        {
+          "label": "Plan your point balance",
+          "href": "/traits/"
+        }
+      ],
+      "buildStatus": "PC Build 42.23 · Unmodded character creation",
+      "lastUpdated": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://pindrop.gg/project-zomboid/traits",
+          "label": "Build 42.23 trait planner",
+          "note": "Wakeful costs three points, reduces sleep needs and follows the zero-or-higher point rule."
+        },
+        {
+          "url": "https://projectzom.com/traits/wakeful.html",
+          "label": "Wakeful in Build 42.21",
+          "note": "Earlier Build 42 reference independently confirms the three-point cost and sleep effect."
+        },
+        {
+          "url": "https://pindrop.gg/project-zomboid/moodles",
+          "label": "Build 42 moodles",
+          "note": "Drowsy belongs to tiredness and Out of Breath belongs to endurance."
+        },
+        {
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "label": "The Indie Stone · Build 42.23",
+          "note": "PC release and version."
+        }
+      ],
+      "seo": {
+        "title": "Wakeful in Project Zomboid 42.23 | Sleep and fatigue",
+        "description": "Choose Wakeful by checking which warning ends your trips. Compare Drowsy with Out of Breath and work out whether three points fit your Build 42.23 survivor."
+      }
     },
     {
       "id": "cats-eyes",
@@ -700,18 +971,76 @@
       "polarity": "positive",
       "cost": "-2",
       "difficulty": "Easy",
-      "tone": "Dextrous is a quality-of-life trait that pays you back every time you open an inventory.",
-      "whyPlayersTake": "It speeds up transferring items between inventories. Across a full run you move thousands of items, and faster transfers mean less standing-still time.",
-      "earlyImpact": "Minor but constant. Looting is faster, which means less time exposed in dangerous buildings.",
-      "midImpact": "Consistent. Base organisation, vehicle loading and big loot hauls all happen quicker.",
-      "lateImpact": "Stable. It never gets stronger, but it never stops paying out either.",
-      "hidden": "The real benefit is reduced time-standing-still in unsafe places. Faster looting is faster leaving, and leaving is survival.",
-      "worthIt": "Yes. A cheap, painless efficiency pick with no real downside.",
-      "occupationPairings": [
-        "burglar",
-        "unemployed"
+      "worthIt": "For frequent inventory transfers",
+      "tone": "Dextrous costs 2 points and speeds up inventory transfers. It suits a survivor who spends a long time emptying cupboards, packing a vehicle and unloading it again at home.",
+      "summaryRows": [
+        [
+          "Affects",
+          "Item transfers"
+        ],
+        [
+          "Version",
+          "42.23"
+        ]
       ],
-      "communityVerdict": "Seen as low-drama, reliably good value — rarely a regret pick."
+      "sidebarTip": "Try unloading into a crate beside the door. If you still spend the trip waiting for items to move, consider Dextrous.",
+      "sections": [
+        {
+          "h": "Trace one item from shelf to storage",
+          "paragraphs": [
+            "Follow a tin of food through your usual routine. Moving it from a shelf into a bag, then into a car boot and finally into a kitchen cupboard makes three transfers. Carrying the bag straight home and moving the tin into the cupboard takes two. Count how often you handle the same supplies before deciding how much faster transfers matter."
+          ]
+        },
+        {
+          "h": "Separate waiting from choosing",
+          "paragraphs": [
+            "Try the same small load between two nearby containers. Decide what to take before starting the transfer. Compare the time spent watching items move with the time spent reading labels or walking between rooms. If walking takes most of the trip, try moving the drop-off point closer to the door."
+          ]
+        },
+        {
+          "h": "Other reasons to take Dextrous",
+          "paragraphs": [
+            "Build 42.23 also lists quicker rope climbing, a lower chance of falling while climbing and faster weapon shouldering. A fall is still possible. Keep another way out in mind if a rope is part of your escape plan."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "label": "Compare carrying capacity",
+          "href": "/traits/strong/"
+        },
+        {
+          "label": "Price a Police Officer build",
+          "href": "/occupations/police-officer/"
+        },
+        {
+          "label": "Check the next trait",
+          "href": "/traits/"
+        }
+      ],
+      "buildStatus": "PC Build 42.23 · Unmodded character creation",
+      "lastUpdated": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://pindrop.gg/project-zomboid/traits",
+          "label": "Build 42.23 trait planner",
+          "note": "Current point cost, transfer speed, rope climbing, fall chance and weapon shouldering."
+        },
+        {
+          "url": "https://pzwiki.net/wiki/Dextrous",
+          "label": "Dextrous mechanics",
+          "note": "The trait description also lists faster transfers, climbing and shouldering and reduced fall chance."
+        },
+        {
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "label": "The Indie Stone · Build 42.23",
+          "note": "PC release and version."
+        }
+      ],
+      "seo": {
+        "title": "Dextrous in Project Zomboid 42.23 | Transfer time",
+        "description": "Check where time goes during a supply run in Project Zomboid. Compare transfer time with walking and sorting, then weigh the rope and weapon effects of Dextrous."
+      }
     },
     {
       "id": "slow-healer",
@@ -999,18 +1328,81 @@
       "polarity": "negative",
       "cost": "+4",
       "difficulty": "Moderate",
-      "tone": "Hearty Appetite is fine while the cans last and a real cost once they do not.",
-      "whyPlayersTake": "It grants 4 points for needing more food. With looted food piled up, the early downside is barely visible.",
-      "earlyImpact": "Low. Houses are full of food and your hunger system is not yet under pressure.",
-      "midImpact": "Noticeable. As looted food depletes, eating more means farming, fishing and hunting harder to keep pace.",
-      "lateImpact": "Real, but solvable with a strong renewable food base. Winter is when the trait stings most.",
-      "hidden": "It quietly raises the bar for how productive your farm and food systems must be — a self-sufficiency tax, not a survival sentence.",
-      "worthIt": "Situational. Fine for players who build serious food production; risky for those who do not.",
-      "occupationPairings": [
-        "lumberjack",
-        "unemployed"
+      "worthIt": "Only with a reliable meal plan",
+      "tone": "Hearty Appetite gives you 4 points in Build 42.23 and makes you hungry more often. Choose it only after deciding what those points buy and where your next meal will come from on a bad trip.",
+      "summaryRows": [
+        [
+          "Affects",
+          "Hunger"
+        ],
+        [
+          "Version",
+          "42.23"
+        ]
       ],
-      "communityVerdict": "Considered acceptable points for self-sufficient players, with the standard warning that it punishes weak food planning."
+      "sidebarTip": "On a supply run, check the food you brought from home before counting anything you found along the way.",
+      "sections": [
+        {
+          "h": "What do four points actually buy?",
+          "paragraphs": [
+            "Start with a balance of zero. Hearty Appetite gives you 4 points, enough for the 3-point Wakeful trait with one left over. If you also want Dextrous for 2 points, you will be one point short. Decide which purchase matters before you commit to the extra meals."
+          ]
+        },
+        {
+          "h": "Pack for an empty kitchen",
+          "paragraphs": [
+            "Pick a familiar trip and plan it as if the destination has no food. Separate your food for the outward journey from a reserve for the return. When you reach the destination, check how much of the reserve you have already used. If you had to open it before arriving, shorten the next trip or pack more."
+          ]
+        },
+        {
+          "h": "Use the first warning as a checkpoint",
+          "paragraphs": [
+            "Peckish is the first hunger warning. By the Hungry stage your survivor is growing weaker. If you see Peckish with a long walk ahead and little food left, make a decision about turning back while you still have options."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "label": "Compare extra water needs",
+          "href": "/traits/high-thirst/"
+        },
+        {
+          "label": "Check the price of Wakeful",
+          "href": "/traits/wakeful/"
+        },
+        {
+          "label": "Try the Police Officer start",
+          "href": "/occupations/police-officer/"
+        }
+      ],
+      "buildStatus": "PC Build 42.23 · Unmodded character creation",
+      "lastUpdated": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://pindrop.gg/project-zomboid/traits",
+          "label": "Build 42.23 trait planner",
+          "note": "Hearty Appetite grants four points and increases eating frequency. Wakeful and Dextrous cost three and two points respectively."
+        },
+        {
+          "url": "https://pzwiki.net/wiki/Hearty_Appetite",
+          "label": "Hearty Appetite mechanics",
+          "note": "Four-point drawback and increased hunger."
+        },
+        {
+          "url": "https://pindrop.gg/project-zomboid/moodles",
+          "label": "Build 42 moodles",
+          "note": "Peckish and Hungry stages and the weakness warning."
+        },
+        {
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "label": "The Indie Stone · Build 42.23",
+          "note": "PC release and version."
+        }
+      ],
+      "seo": {
+        "title": "Hearty Appetite in Project Zomboid 42.23 | Food and refunds",
+        "description": "Decide whether Hearty Appetite fits your Project Zomboid build. Check what four points buy and test your food reserve on a route without reliable restocks."
+      }
     }
   ]
 });})();

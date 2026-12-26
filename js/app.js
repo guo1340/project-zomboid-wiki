@@ -482,15 +482,27 @@
     main.innerHTML = `
       ${adSlot('banner')}
       <div class="page">
-        <h1>Traits</h1>
+        <h1>Trait points and balance checker</h1>
         <div class="breadcrumb">Home / Traits</div>
-        <p>Traits are the highest-leverage decision at character creation. Positive traits cost points; negative traits refund them. The art is funding the survivability you need with downsides you can live with.</p>
+        <p>Start with the points left on your character screen. A positive trait spends points and a negative one gives them back. Aim for zero or more before you finish.</p>
+        <div id="traitBalance" hidden>
+          <div class="trait-budget">
+            <label>Points left now<input type="number" step="1" value="8" id="traitStart"></label>
+            <label>Next trait<select id="traitChoice">${D.traits.filter(t => t.polarity !== 'removed').map(t =>
+              `<option value="${esc(t.id)}"${t.id === 'keen-hearing' ? ' selected' : ''}>${esc(t.name)} (${esc(t.cost)})</option>`).join('')}</select></label>
+            <output for="traitStart traitChoice" aria-live="polite" id="traitTotal"></output>
+          </div>
+          <p>Enter a negative number if you owe points. This checks one change at a time. Check availability and conflicts in the game.</p>
+        </div>
+        <p>For example, Custom Occupation starts with 8 points. Keen Hearing costs 6, leaving 2. Wakeful costs 3, so adding it leaves you 1 short. If you pick Dextrous instead of Wakeful, you finish at zero.</p>
+        <h2>Compare 15 traits in Build 42.23</h2>
+        <p>Look for Outdoorsy if an older guide says Outdoorsman. Lucky is listed for reference only. It was removed in Build 42. Difficulty and recommendations are editorial estimates.</p>
         <div class="toolbar" id="traitsTb">
           <div class="filter-group">
             <span class="filter-label">Type</span>
             ${['all', 'positive', 'negative'].map((t) => `<button data-f="polarity" data-v="${t}">${titleCase(t)}</button>`).join('')}
           </div>
-          <input type="text" class="filter-search" placeholder="Filter by name…" data-f="search" value="${esc(state.search)}">
+          <input type="text" class="filter-search" aria-label="Filter traits by name" placeholder="Filter by name…" data-f="search" value="${esc(state.search)}">
           <span class="result-count" id="traitsCount">${D.traits.length} of ${D.traits.length}</span>
         </div>
         <table class="data">
@@ -499,6 +511,11 @@
           </tr></thead>
           <tbody id="traitsBody">${traitRowsHTML(initialRows)}</tbody>
         </table>
+        <h2>Why a balanced build can still fail</h2>
+        <p>Smoker gives back 3 points, but it rules out Athletic. If you want to keep Athletic, remove Smoker first and check how many points you still need. To change the starting balance, <a href="/occupations/">compare occupations</a> or try the <a href="/occupations/police-officer/">Police Officer example</a>.</p>
+        <h2>Try a different starting occupation</h2>
+        <p>Keep your favorite trait fixed and try two starts. For building and repairs, compare <a href="/occupations/carpenter/">Carpenter</a>, <a href="/occupations/engineer/">Engineer</a> and <a href="/occupations/mechanic/">Mechanic</a>. For an axe build, compare <a href="/occupations/fire-officer/">Firefighter</a> with <a href="/occupations/lumberjack/">Lumberjack</a>. For firearms, try <a href="/occupations/veteran/">Veteran</a> alongside Police Officer. Which start lets you keep the trait with fewer drawbacks?</p>
+        ${sourceNotes(D.traitDirectory, true)}
       </div>
       ${adSlot('in-article')}
     `;
@@ -507,6 +524,24 @@
 
   function bindTraitsTable() {
     if (!D.traits || !D.traits.length) return;
+    const calculator = $('#traitBalance');
+    if (calculator) {
+      const start = $('#traitStart'), choice = $('#traitChoice'), total = $('#traitTotal');
+      function calculate() {
+        const points = start.valueAsNumber;
+        const trait = byId(D.traits, choice.value);
+        const balance = points + Number(trait && trait.cost);
+        if (!trait || !Number.isSafeInteger(points) || !Number.isSafeInteger(balance)) {
+          total.textContent = 'Enter a whole point balance.';
+          return;
+        }
+        total.textContent = balance < 0 ? Math.abs(balance) + ' short' : balance + ' left';
+      }
+      start.addEventListener('input', calculate);
+      choice.addEventListener('change', calculate);
+      calculate();
+      calculator.hidden = false;
+    }
     const toolbar = $('#traitsTb');
     const body = $('#traitsBody');
     const count = $('#traitsCount');
@@ -521,12 +556,15 @@
       let rows = D.traits.slice();
       if (state.polarity !== 'all') rows = rows.filter((t) => t.polarity === state.polarity);
       if (state.search) {
-        const q = state.search.toLowerCase();
-        rows = rows.filter((t) => t.name.toLowerCase().includes(q));
+        const q = state.search.trim().toLowerCase().replace(/’/g, "'");
+        rows = rows.filter((t) => (t.name + ' ' + t.id).toLowerCase().includes(q));
       }
       $('#traitsBody').innerHTML = traitRowsHTML(rows);
       $('#traitsCount').textContent = `${rows.length} of ${D.traits.length}`;
-      document.querySelectorAll('#traitsTb [data-f="polarity"]').forEach((b) => b.classList.toggle('active', b.dataset.v === state.polarity));
+      document.querySelectorAll('#traitsTb [data-f="polarity"]').forEach((b) => {
+        b.classList.toggle('active', b.dataset.v === state.polarity);
+        b.setAttribute('aria-pressed', String(b.dataset.v === state.polarity));
+      });
     }
     toolbar.querySelectorAll('[data-f="polarity"]').forEach((b) => {
       b.addEventListener('click', () => { state.polarity = b.dataset.v; applyAndRender(); });

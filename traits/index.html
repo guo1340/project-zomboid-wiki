@@ -5,23 +5,23 @@
     <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- pzw:head -->
-    <title>Traits | Project Zomboid Survival Wiki</title>
-    <meta name="description" content="Compare Smoker, Athletic, Strong, Weak Stomach and High Thirst in Project Zomboid 42.23. Find out why Lucky is missing from character creation." />
+    <title>Trait points and balance checker | Project Zomboid 42.23</title>
+    <meta name="description" content="Check your next trait against your Project Zomboid 42.23 point balance. Compare 15 trait costs and refunds, find Outdoorsy and see why Lucky is missing." />
     <meta name="keywords" content="project zomboid, project zomboid traits" />
     <link rel="canonical" href="https://project-zomboid.gamewikihub.com/traits/" />
     <meta property="og:site_name" content="Project Zomboid Survival Wiki" />
-    <meta property="og:title" content="Traits | Project Zomboid Survival Wiki" />
-    <meta property="og:description" content="Compare Smoker, Athletic, Strong, Weak Stomach and High Thirst in Project Zomboid 42.23. Find out why Lucky is missing from character creation." />
+    <meta property="og:title" content="Trait points and balance checker | Project Zomboid 42.23" />
+    <meta property="og:description" content="Check your next trait against your Project Zomboid 42.23 point balance. Compare 15 trait costs and refunds, find Outdoorsy and see why Lucky is missing." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://project-zomboid.gamewikihub.com/traits/" />
     <meta property="og:image" content="https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Traits | Project Zomboid Survival Wiki" />
-    <meta name="twitter:description" content="Compare Smoker, Athletic, Strong, Weak Stomach and High Thirst in Project Zomboid 42.23. Find out why Lucky is missing from character creation." />
+    <meta name="twitter:title" content="Trait points and balance checker | Project Zomboid 42.23" />
+    <meta name="twitter:description" content="Check your next trait against your Project Zomboid 42.23 point balance. Compare 15 trait costs and refunds, find Outdoorsy and see why Lucky is missing." />
     <meta name="twitter:image" content="https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg" />
     <!-- /pzw:head -->
     <!-- pzw:jsonld -->
-    <script type="application/ld+json" id="pzw-jsonld">{"@context":"https://schema.org","@type":"CollectionPage","name":"Traits | Project Zomboid Survival Wiki","description":"Compare Smoker, Athletic, Strong, Weak Stomach and High Thirst in Project Zomboid 42.23. Find out why Lucky is missing from character creation.","url":"https://project-zomboid.gamewikihub.com/traits/","isPartOf":{"@type":"WebSite","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"},"publisher":{"@type":"Organization","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"}}</script>
+    <script type="application/ld+json" id="pzw-jsonld">{"@context":"https://schema.org","@type":"CollectionPage","name":"Trait points and balance checker | Project Zomboid 42.23","description":"Check your next trait against your Project Zomboid 42.23 point balance. Compare 15 trait costs and refunds, find Outdoorsy and see why Lucky is missing.","url":"https://project-zomboid.gamewikihub.com/traits/","isPartOf":{"@type":"WebSite","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"},"publisher":{"@type":"Organization","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"}}</script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -160,15 +160,26 @@
       </aside>
 
       <div class="page">
-        <h1>Traits</h1>
+        <h1>Trait points and balance checker</h1>
         <div class="breadcrumb">Home / Traits</div>
-        <p><strong>Build 42.23 guides</strong> · Smoker, Athletic, Strong, Weak Stomach, Fast Learner, Cat's Eyes, Slow Healer, Prone to Illness, High Thirst</p><p><strong>Removed traits</strong> · Lucky. A dash in the Points column means the trait is unavailable.<span class="trait-filter-hint"> Choose All to include removed traits.</span></p><p>Positive traits cost points and negative traits give points back. Difficulty and recommendations are our estimates. Other rows are older guides. Check their prices and availability on your character screen.</p>
+        <p>Start with the points left on your character screen. A positive trait spends points and a negative one gives them back. Aim for zero or more before you finish.</p>
+        <div id="traitBalance" hidden>
+          <div class="trait-budget">
+            <label>Points left now<input type="number" step="1" value="8" id="traitStart"></label>
+            <label>Next trait<select id="traitChoice"><option value="smoker">Smoker (+3)</option><option value="athletic">Athletic (-10)</option><option value="strong">Strong (-10)</option><option value="keen-hearing" selected>Keen Hearing (-6)</option><option value="weak-stomach">Weak Stomach (+2)</option><option value="brave">Brave (-4)</option><option value="fast-learner">Fast Learner (-6)</option><option value="outdoorsman">Outdoorsy (-2)</option><option value="wakeful">Wakeful (-3)</option><option value="cats-eyes">Cat&#39;s Eyes (-3)</option><option value="dextrous">Dextrous (-2)</option><option value="slow-healer">Slow Healer (+3)</option><option value="prone-to-illness">Prone to Illness (+4)</option><option value="high-thirst">High Thirst (+2)</option><option value="hearty-appetite">Hearty Appetite (+4)</option></select></label>
+            <output for="traitStart traitChoice" aria-live="polite" id="traitTotal"></output>
+          </div>
+          <p>Enter a negative number if you owe points. This checks one change at a time. Check availability and conflicts in the game.</p>
+        </div>
+        <p>For example, Custom Occupation starts with 8 points. Keen Hearing costs 6, leaving 2. Wakeful costs 3, so adding it leaves you 1 short. If you pick Dextrous instead of Wakeful, you finish at zero.</p>
+        <h2>Compare 15 traits in Build 42.23</h2>
+        <p>Look for Outdoorsy if an older guide says Outdoorsman. Lucky is listed for reference only. It was removed in Build 42. Difficulty and recommendations are editorial estimates.</p>
         <div class="toolbar" id="traitsTb">
           <div class="filter-group">
             <span class="filter-label">Type</span>
             <button data-f="polarity" data-v="all">All</button><button data-f="polarity" data-v="positive">Positive</button><button data-f="polarity" data-v="negative">Negative</button>
           </div>
-          <input type="text" class="filter-search" placeholder="Filter by name…" data-f="search" value="">
+          <input type="text" class="filter-search" aria-label="Filter traits by name" placeholder="Filter by name…" data-f="search" value="">
           <span class="result-count" id="traitsCount">16 of 16</span>
         </div>
         <table class="data">
@@ -202,7 +213,7 @@
           <td><span class="tag good">positive</span></td>
           <td class="num">-6</td>
           <td>Easy</td>
-          <td>Yes</td>
+          <td>For earlier warning from behind</td>
         </tr>
         <tr>
           <td><a href="/traits/weak-stomach/" class="row-link">Weak Stomach</a></td>
@@ -223,7 +234,7 @@
           <td><span class="tag good">positive</span></td>
           <td class="num">-4</td>
           <td>Easy</td>
-          <td>Yes for nervous or newer players; optional for veterans who have learned to stay calm anyway</td>
+          <td>For panic during zombie encounters</td>
         </tr>
         <tr>
           <td><a href="/traits/fast-learner/" class="row-link">Fast Learner</a></td>
@@ -233,18 +244,18 @@
           <td>For several trainable skills</td>
         </tr>
         <tr>
-          <td><a href="/traits/outdoorsman/" class="row-link">Outdoorsman</a></td>
+          <td><a href="/traits/outdoorsman/" class="row-link">Outdoorsy</a></td>
           <td><span class="tag good">positive</span></td>
           <td class="num">-2</td>
           <td>Easy</td>
-          <td>Yes</td>
+          <td>For repeated woodland trips</td>
         </tr>
         <tr>
           <td><a href="/traits/wakeful/" class="row-link">Wakeful</a></td>
           <td><span class="tag good">positive</span></td>
-          <td class="num">-2</td>
+          <td class="num">-3</td>
           <td>Easy</td>
-          <td>Yes</td>
+          <td>For trips cut short by drowsiness</td>
         </tr>
         <tr>
           <td><a href="/traits/cats-eyes/" class="row-link">Cat&#39;s Eyes</a></td>
@@ -258,7 +269,7 @@
           <td><span class="tag good">positive</span></td>
           <td class="num">-2</td>
           <td>Easy</td>
-          <td>Yes</td>
+          <td>For frequent inventory transfers</td>
         </tr>
         <tr>
           <td><a href="/traits/slow-healer/" class="row-link">Slow Healer</a></td>
@@ -286,9 +297,24 @@
           <td><span class="tag bad">negative</span></td>
           <td class="num">+4</td>
           <td>Moderate</td>
-          <td>Situational</td>
+          <td>Only with a reliable meal plan</td>
         </tr></tbody>
         </table>
+        <h2>Why a balanced build can still fail</h2>
+        <p>Smoker gives back 3 points, but it rules out Athletic. If you want to keep Athletic, remove Smoker first and check how many points you still need. To change the starting balance, <a href="/occupations/">compare occupations</a> or try the <a href="/occupations/police-officer/">Police Officer example</a>.</p>
+        <h2>Try a different starting occupation</h2>
+        <p>Keep your favorite trait fixed and try two starts. For building and repairs, compare <a href="/occupations/carpenter/">Carpenter</a>, <a href="/occupations/engineer/">Engineer</a> and <a href="/occupations/mechanic/">Mechanic</a>. For an axe build, compare <a href="/occupations/fire-officer/">Firefighter</a> with <a href="/occupations/lumberjack/">Lumberjack</a>. For firearms, try <a href="/occupations/veteran/">Veteran</a> alongside Police Officer. Which start lets you keep the trait with fewer drawbacks?</p>
+        <section class="source-notes" aria-label="Sources and update notes">
+      <div class="src-head">Sources &amp; Update Notes</div>
+      <div class="src-meta">
+        <span><strong>Last updated:</strong> 2026-12-26</span>
+        <span><strong>Release status:</strong> PC Build 42.23 · Unmodded character creation · Selected traits only</span>
+      </div>
+      <div class="src-checked"><strong>Sources checked:</strong></div>
+      <ul class="src-list"><li><a href="https://pindrop.gg/project-zomboid/traits" target="_blank" rel="noopener noreferrer">PinDrop · Build 42.23</a><span> — Game data for costs, occupation bonuses, refunds and the minimum balance.</span></li><li><a href="https://pindrop.gg/project-zomboid/guides/best-traits" target="_blank" rel="noopener noreferrer">PinDrop · Trait exclusions</a><span> — Smoker and Athletic conflict. Lucky is absent from the Build 42 files.</span></li><li><a href="https://pzwiki.net/wiki/Outdoorsman" target="_blank" rel="noopener noreferrer">PZwiki · Outdoorsy</a><span> — Previous name and Build 42 rename.</span></li><li><a href="https://projectzomboid.com/blog/news/2026/12/build-42-23-released/" target="_blank" rel="noopener noreferrer">The Indie Stone · Build 42.23</a><span> — PC release and version.</span></li></ul>
+
+      <p class="src-uncertain">Check the article date and your save version. Older guides may predate <a href="/patches/">Build 42.23</a>.</p>
+    </section>
       </div>
 
       <aside class="ad-slot ad-in-article" aria-label="Advertisements">
@@ -319,7 +345,7 @@
         <li><a href="/skills/">Skills</a></li>
       </ul>
       <h3>Survivor Tip</h3>
-      <p class="qd">&ldquo;A working car changes the entire game — make finding one an early priority.&rdquo;</p>
+      <p class="qd">&ldquo;Keep the same occupation while comparing traits. Enter the balance before you select the next one.&rdquo;</p>
       <h3>Build 42 News</h3>
       <p class="qd">Build 42.23 · Stable · 2026-12-14. <a href="/patches/">See the changes.</a></p>
 

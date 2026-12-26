@@ -878,6 +878,27 @@ main {
    TOOLBAR / TABLES
    ============================================ */
 
+.trait-budget {
+  display:grid;
+  grid-template-columns:minmax(130px,1fr) minmax(205px,2fr) minmax(125px,1fr);
+  gap:14px;
+  align-items:end;
+  padding:16px;
+  border:1px solid var(--border-light);
+  border-left:4px solid var(--weathered);
+  background:var(--bg-3);
+}
+.trait-budget label { min-width:0; color:var(--text); font-size:14px; }
+.trait-budget input,.trait-budget select {
+  display:block; width:100%; min-width:0; min-height:44px; margin-top:6px;
+  padding:7px; font:16px var(--body-font); background:var(--bg); color:var(--text);
+  border:1px solid var(--border-light); border-radius:3px;
+}
+.trait-budget output { color:var(--link); font:600 20px/1.4 var(--head-font); padding:7px 0; overflow-wrap:anywhere; }
+@media(max-width:1180px) {
+  .trait-budget { grid-template-columns:minmax(0,1fr); gap:10px; }
+  .trait-budget output { padding:0; }
+}
 .toolbar {
   display: flex;
   flex-wrap: wrap;

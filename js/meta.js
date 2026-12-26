@@ -31,7 +31,7 @@
 
   const LIST_DESC = {
     guides: 'Practical Project Zomboid survival guides — first day, infection, first week, winter, helicopter events and long-term strategy.',
-    traits: 'Compare Smoker, Athletic, Strong, Weak Stomach and High Thirst in Project Zomboid 42.23. Find out why Lucky is missing from character creation.',
+    traits: 'Check your next trait against your Project Zomboid 42.23 point balance. Compare 15 trait costs and refunds, find Outdoorsy and see why Lucky is missing.',
     occupations: 'Compare nine Project Zomboid occupations in Build 42.23. Check starting points, price a trait and decide between Burglar and Mechanic for a vehicle run.',
     skills: 'Project Zomboid skill guides — what each skill governs, the fastest XP methods, the best books and common mistakes.',
     weapons: 'Project Zomboid weapon guides — durability, damage, noise, endurance and the best and worst situations for each.',
@@ -154,7 +154,8 @@
     } else if (info.kind === 'list') {
       const label = (SECTIONS[info.section] && SECTIONS[info.section].label) ||
         (info.section === 'tips' ? 'Survivor Tips' : 'Build News');
-      title = info.section === 'occupations' ? 'Occupations and starting points | Project Zomboid 42.23' : label + ' | ' + S.titleSuffix;
+      title = info.section === 'traits' ? 'Trait points and balance checker | Project Zomboid 42.23' :
+        info.section === 'occupations' ? 'Occupations and starting points | Project Zomboid 42.23' : label + ' | ' + S.titleSuffix;
       description = LIST_DESC[info.section] || S.defaultDescription;
       ogImage = abs(S.defaultOgImage);
       keywords = ['project zomboid', 'project zomboid ' + label.toLowerCase()];
