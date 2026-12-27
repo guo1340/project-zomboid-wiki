@@ -312,8 +312,8 @@ function sitemapFreq(route) {
 }
 
 function routeLastmod(route) {
-  if (route === "/skills") return "2026-12-27";
-  if (["/mods", "/weapons", "/multiplayer"].includes(route)) return "2026-12-26";
+  if (["/skills", "/weapons"].includes(route)) return "2026-12-27";
+  if (["/mods", "/multiplayer"].includes(route)) return "2026-12-26";
   for (const section of ["mods", "weapons"]) {
     const entry = D[section].find(item => route === "/" + section + "/" + item.id);
     if (entry && entry.lastUpdated) return entry.lastUpdated;

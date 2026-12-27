@@ -5,23 +5,23 @@
     <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- pzw:head -->
-    <title>Weapons | Project Zomboid Survival Wiki</title>
-    <meta name="description" content="Project Zomboid weapon guides — durability, damage, noise, endurance and the best and worst situations for each." />
+    <title>Project Zomboid weapons | Compare melee tools and firearms</title>
+    <meta name="description" content="Compare ten Project Zomboid weapon guides by type, model and job. Find the right axe for your pack or check which magazine fits a pistol in Build 42.23." />
     <meta name="keywords" content="project zomboid, project zomboid weapons" />
     <link rel="canonical" href="https://project-zomboid.gamewikihub.com/weapons/" />
     <meta property="og:site_name" content="Project Zomboid Survival Wiki" />
-    <meta property="og:title" content="Weapons | Project Zomboid Survival Wiki" />
-    <meta property="og:description" content="Project Zomboid weapon guides — durability, damage, noise, endurance and the best and worst situations for each." />
+    <meta property="og:title" content="Project Zomboid weapons | Compare melee tools and firearms" />
+    <meta property="og:description" content="Compare ten Project Zomboid weapon guides by type, model and job. Find the right axe for your pack or check which magazine fits a pistol in Build 42.23." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://project-zomboid.gamewikihub.com/weapons/" />
     <meta property="og:image" content="https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Weapons | Project Zomboid Survival Wiki" />
-    <meta name="twitter:description" content="Project Zomboid weapon guides — durability, damage, noise, endurance and the best and worst situations for each." />
+    <meta name="twitter:title" content="Project Zomboid weapons | Compare melee tools and firearms" />
+    <meta name="twitter:description" content="Compare ten Project Zomboid weapon guides by type, model and job. Find the right axe for your pack or check which magazine fits a pistol in Build 42.23." />
     <meta name="twitter:image" content="https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg" />
     <!-- /pzw:head -->
     <!-- pzw:jsonld -->
-    <script type="application/ld+json" id="pzw-jsonld">{"@context":"https://schema.org","@type":"CollectionPage","name":"Weapons | Project Zomboid Survival Wiki","description":"Project Zomboid weapon guides — durability, damage, noise, endurance and the best and worst situations for each.","url":"https://project-zomboid.gamewikihub.com/weapons/","isPartOf":{"@type":"WebSite","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"},"publisher":{"@type":"Organization","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"}}</script>
+    <script type="application/ld+json" id="pzw-jsonld">{"@context":"https://schema.org","@type":"CollectionPage","name":"Project Zomboid weapons | Compare melee tools and firearms","description":"Compare ten Project Zomboid weapon guides by type, model and job. Find the right axe for your pack or check which magazine fits a pistol in Build 42.23.","url":"https://project-zomboid.gamewikihub.com/weapons/","isPartOf":{"@type":"WebSite","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"},"publisher":{"@type":"Organization","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"}}</script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -162,79 +162,83 @@
       <div class="page">
         <h1>Weapons</h1>
         <div class="breadcrumb">Home / Weapons</div>
-        <p>A weapon is a long-term relationship. The best one is rarely the one that hits hardest — it is the one that lasts, does not exhaust you, and does not bring the whole street down on your head.</p>
+        <p>Need an axe for a supply run? The Hand Axe weighs 2 and leaves one hand free. The two-handed Firefighter Axe weighs 3. If you plan to carry a bag in your other hand, start with the Hand Axe.</p>
+        <p>For firearms, check the model on the item first. An M9 magazine belongs with the M9 pistol. A JS-2000 holds shells inside the shotgun.</p>
+        <div id="wpnControls" hidden>
         <div class="toolbar" id="wpnTb">
           <div class="filter-group">
             <span class="filter-label">Type</span>
             <button data-f="type" data-v="all">All</button><button data-f="type" data-v="melee">Melee</button><button data-f="type" data-v="ranged">Ranged</button>
           </div>
-          <input type="text" class="filter-search" placeholder="Filter by name…" data-f="search" value="">
-          <span class="result-count" id="wpnCount">10 of 10</span>
+          <input type="search" aria-label="Filter by name, model or use" class="filter-search" placeholder="Name, model or use…" data-f="search" value="">
+          <span class="result-count" id="wpnCount" aria-live="polite">10 of 10</span>
+        </div>
         </div>
         <table class="data">
-          <thead><tr><th>Weapon</th><th>Type</th><th>Class</th><th>Best For</th></tr></thead>
+          <thead><tr><th>Weapon</th><th>When to choose it</th></tr></thead>
           <tbody id="wpnBody">
         <tr>
-          <td><a href="/weapons/crowbar/" class="row-link">Crowbar</a></td>
-          <td><span class="tag ">melee</span></td>
-          <td><span class="tag ">Long Blunt</span></td>
+          <td><a href="/weapons/crowbar/" class="row-link">Crowbar</a><br>
+            <small>Melee · Long Blunt</small></td>
           <td>Removing planks and forcing ordinary locked doors</td>
         </tr>
         <tr>
-          <td><a href="/weapons/axe/" class="row-link">Firefighter Axe</a></td>
-          <td><span class="tag ">melee</span></td>
-          <td><span class="tag ">Axe</span></td>
+          <td><a href="/weapons/axe/" class="row-link">Firefighter Axe</a><br>
+            <small>Melee · Axe</small></td>
           <td>Chopping trees and removing barricades on the same trip</td>
         </tr>
         <tr>
-          <td><a href="/weapons/spear/" class="row-link">Spear</a></td>
-          <td><span class="tag ">melee</span></td>
-          <td><span class="tag ">Spear</span></td>
-          <td>Controlled fights with room to space zombies out</td>
+          <td><a href="/weapons/spear/" class="row-link">Spear</a><br>
+            <small>Melee · Spear</small></td>
+          <td>Compare two-handed crafted spears, such as a spear with a hunting knife.</td>
         </tr>
         <tr>
-          <td><a href="/weapons/baseball-bat/" class="row-link">Baseball Bat</a></td>
-          <td><span class="tag ">melee</span></td>
-          <td><span class="tag ">Long Blunt</span></td>
+          <td><a href="/weapons/baseball-bat/" class="row-link">Baseball Bat</a><br>
+            <small>Melee · Long Blunt</small></td>
           <td>A Long Blunt weapon you can reinforce with cans</td>
         </tr>
         <tr>
-          <td><a href="/weapons/hand-axe/" class="row-link">Hand Axe</a></td>
-          <td><span class="tag ">melee</span></td>
-          <td><span class="tag ">Axe</span></td>
-          <td>Players who want axe-class damage without exhaustion deaths</td>
+          <td><a href="/weapons/hand-axe/" class="row-link">Hand Axe</a><br>
+            <small>Melee · Axe</small></td>
+          <td>Carry a one-handed axe with a base weight of 2.</td>
         </tr>
         <tr>
-          <td><a href="/weapons/machete/" class="row-link">Machete</a></td>
-          <td><span class="tag ">melee</span></td>
-          <td><span class="tag ">Blade</span></td>
-          <td>Players who want a single reliable weapon for nearly every situation</td>
+          <td><a href="/weapons/machete/" class="row-link">Machete</a><br>
+            <small>Melee · Blade</small></td>
+          <td>Use Long Blade with a one-handed weapon.</td>
         </tr>
         <tr>
-          <td><a href="/weapons/hunting-knife/" class="row-link">Hunting Knife</a></td>
-          <td><span class="tag ">melee</span></td>
-          <td><span class="tag ">Blade</span></td>
-          <td>Stealth kills, finishing downed zombies, conserving endurance on isolated targets</td>
+          <td><a href="/weapons/hunting-knife/" class="row-link">Hunting Knife</a><br>
+            <small>Melee · Blade</small></td>
+          <td>Carry a Short Blade with a base weight of 1.</td>
         </tr>
         <tr>
-          <td><a href="/weapons/pistol/" class="row-link">Pistol</a></td>
-          <td><span class="tag bad">ranged</span></td>
-          <td><span class="tag ">Firearm</span></td>
-          <td>Emergencies — a base breach, a rescue, a threat melee cannot safely handle</td>
+          <td><a href="/weapons/pistol/" class="row-link">M9 and M1911 Pistols</a><br>
+            <small>Ranged · Firearm</small></td>
+          <td>Compare M9 and M1911 magazines and noise.</td>
         </tr>
         <tr>
-          <td><a href="/weapons/shotgun/" class="row-link">Shotgun</a></td>
-          <td><span class="tag bad">ranged</span></td>
-          <td><span class="tag ">Firearm</span></td>
-          <td>Last-ditch defence of a base, breaking out of a surround when you have already accepted the noise</td>
+          <td><a href="/weapons/shotgun/" class="row-link">Shotguns</a><br>
+            <small>Ranged · Firearm</small></td>
+          <td>Compare the Double Barrel, JS-2000 and JS-3T.</td>
         </tr>
         <tr>
-          <td><a href="/weapons/hunting-rifle/" class="row-link">MSR788 Rifle (Hunting Rifle)</a></td>
-          <td><span class="tag bad">ranged</span></td>
-          <td><span class="tag ">Firearm</span></td>
-          <td>Comparing hunting options and checking range</td>
+          <td><a href="/weapons/hunting-rifle/" class="row-link">MSR788 Rifle (Hunting Rifle)</a><br>
+            <small>Ranged · Firearm</small></td>
+          <td>Check the MSR788 and its four-round internal capacity.</td>
         </tr></tbody>
         </table>
+        <section class="source-notes" aria-label="Sources and update notes">
+      <div class="src-head">Sources &amp; Update Notes</div>
+      <div class="src-meta">
+        <span><strong>Last updated:</strong> 2026-12-27</span>
+        <span><strong>Release status:</strong> Project Zomboid on PC, Build 42.23. This is a selection of guides. Each firearm guide can cover more than one model.</span>
+      </div>
+      <div class="src-checked"><strong>Sources checked:</strong></div>
+      <ul class="src-list"><li><a href="https://pindrop.gg/project-zomboid/weapons" target="_blank" rel="noopener noreferrer">PinDrop · Build 42.23 equipment</a><span> — Weapon groups, tool uses, spear variants, bat upgrades, melee weights and firearm models.</span></li><li><a href="https://projectzom.com/items/hand-axe.html" target="_blank" rel="noopener noreferrer">ProjectZom · Hand Axe</a><span> — One-handed use and weight compared with the Firefighter Axe.</span></li><li><a href="https://projectzom.com/items/firefighter-axe.html" target="_blank" rel="noopener noreferrer">ProjectZom · Firefighter Axe</a><span> — Two-handed use and base weight.</span></li><li><a href="https://projectzom.com/weapons.html" target="_blank" rel="noopener noreferrer">ProjectZom · Weapon tables</a><span> — Build 42 comparison of ammunition, magazines and sound radius.</span></li><li><a href="https://projectzomboid.com/blog/news/2026/12/build-42-23-released/" target="_blank" rel="noopener noreferrer">The Indie Stone · Build 42.23</a><span> — PC release and version.</span></li></ul>
+
+      <p class="src-uncertain">Check the article date and your save version. Older guides may predate <a href="/patches/">Build 42.23</a>.</p>
+    </section>
       </div>
 
       <aside class="ad-slot ad-in-article" aria-label="Advertisements">
@@ -265,7 +269,7 @@
         <li><a href="/guides/first-day-survival/">Combat basics</a></li>
       </ul>
       <h3>Survivor Tip</h3>
-      <p class="qd">&ldquo;Do not trust a single queasy moodle. Stress feels a lot like infection.&rdquo;</p>
+      <p class="qd">&ldquo;If you have a spare magazine in your bag, check which model it fits before counting it in your supplies.&rdquo;</p>
       <h3>Build 42 News</h3>
       <p class="qd">Build 42.23 · Stable · 2026-12-14. <a href="/patches/">See the changes.</a></p>
 

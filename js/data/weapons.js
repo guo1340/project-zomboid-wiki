@@ -1,5 +1,46 @@
 /* Auto-generated lightweight Project Zomboid data chunk. */
 (function(){const root=typeof window!=='undefined'?window:globalThis;root.WikiData=root.WikiData||{};Object.assign(root.WikiData,{
+  "weaponDirectory": {
+    "lastUpdated": "2026-12-27",
+    "buildStatus": "Project Zomboid on PC, Build 42.23. This is a selection of guides. Each firearm guide can cover more than one model.",
+    "sidebarTip": "If you have a spare magazine in your bag, check which model it fits before counting it in your supplies.",
+    "sources": [
+      {
+        "label": "PinDrop · Build 42.23 equipment",
+        "url": "https://pindrop.gg/project-zomboid/weapons",
+        "note": "Weapon groups, tool uses, spear variants, bat upgrades, melee weights and firearm models."
+      },
+      {
+        "label": "ProjectZom · Hand Axe",
+        "url": "https://projectzom.com/items/hand-axe.html",
+        "note": "One-handed use and weight compared with the Firefighter Axe."
+      },
+      {
+        "label": "ProjectZom · Firefighter Axe",
+        "url": "https://projectzom.com/items/firefighter-axe.html",
+        "note": "Two-handed use and base weight."
+      },
+      {
+        "label": "ProjectZom · Weapon tables",
+        "url": "https://projectzom.com/weapons.html",
+        "note": "Build 42 comparison of ammunition, magazines and sound radius."
+      },
+      {
+        "label": "The Indie Stone · Build 42.23",
+        "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+        "note": "PC release and version."
+      }
+    ],
+    "choices": {
+      "spear": "Compare two-handed crafted spears, such as a spear with a hunting knife.",
+      "hand-axe": "Carry a one-handed axe with a base weight of 2.",
+      "machete": "Use Long Blade with a one-handed weapon.",
+      "hunting-knife": "Carry a Short Blade with a base weight of 1.",
+      "pistol": "Compare M9 and M1911 magazines and noise.",
+      "shotgun": "Compare the Double Barrel, JS-2000 and JS-3T.",
+      "hunting-rifle": "Check the MSR788 and its four-round internal capacity."
+    }
+  },
   "weapons": [
     {
       "id": "crowbar",
@@ -364,42 +405,188 @@
     },
     {
       "id": "pistol",
-      "name": "Pistol",
+      "name": "M9 and M1911 Pistols",
       "weaponType": "ranged",
       "class": "Firearm",
-      "tone": "The Pistol is an emergency tool. Treat it like one and it saves runs; treat it like a primary weapon and it ends them.",
-      "overview": "A common handgun — manageable recoil, moderate ammo availability, and the most beginner-accessible firearm.",
-      "durability": "Good as a mechanism; the real limit is ammunition, not the gun.",
-      "damage": "Solid per hit, but accuracy at low Aiming is poor — early shots miss often.",
-      "noise": "Very high. A gunshot is one of the loudest things you can do and pulls every zombie in earshot.",
-      "endurance": "Minimal physical cost, but the noise cost is enormous.",
-      "multiTarget": "Single-target per shot; useful against a line of zombies only if you can manage the horde the noise summons.",
-      "repairability": "The firearm itself is durable; ammunition is the finite, irreplaceable resource.",
-      "skillSynergies": [
-        "aiming"
+      "tone": "Found a pistol in a locker and a box of ammo in the next room? Check the model before you carry both home. An M9 takes 9x19mm rounds. An M1911 takes .45 ACP.",
+      "bestSituations": "Matching a pistol with its magazines and ammo",
+      "sections": [
+        {
+          "heading": "Which magazine belongs in the bag?",
+          "paragraphs": [
+            "The M9 uses a 15-round magazine. The M1911 uses a seven-round magazine. If your survivor has an M9, a box of 9x19mm and only an M1911 magazine, the missing item is an M9 magazine. A second box of the same ammo leaves you with the same problem.",
+            "At home, sort each model with its own magazines. Leave the loose rounds in a separate stack so you can count how much is already in magazines."
+          ]
+        },
+        {
+          "heading": "One box and three empty magazines",
+          "paragraphs": [
+            "Suppose you find one box of 50 rounds for each pistol. You also have three empty magazines for each model. Count just the magazines and the boxes, leaving the pistols out of the total.",
+            "Three M9 magazines hold 45 rounds, leaving five loose. Three M1911 magazines hold 21 rounds, leaving 29 loose. If you are sharing the M1911 supplies with another survivor, those 29 rounds can fill four more magazines with one round left over.",
+            "If you find a fourth empty M9 magazine, only five rounds remain for it. That leaves ten spaces. Check which item you need before making another trip."
+          ]
+        },
+        {
+          "heading": "Which pistol would you take?",
+          "paragraphs": [
+            "If you have both sets of supplies, the M9 gives you more rounds in the same number of magazines. If you want the lower noise value, the M1911 has a base sound radius of 70 tiles compared with 100 for the M9. Both pistols have the same listed weight of 1.5 before you count supplies.",
+            "When a quiet return matters, I would leave both in the locker. A smaller sound radius still leaves room for nearby zombies to hear the shot."
+          ]
+        }
       ],
-      "bestSituations": "Emergencies — a base breach, a rescue, a threat melee cannot safely handle.",
-      "worstSituations": "Routine clearing. Every shot spends finite ammo and advertises your position for free."
+      "fieldNote": "If you are sharing a loot list, write down the model, the number of magazines and the number of loose rounds separately.",
+      "facts": [
+        [
+          "M9",
+          "9x19mm"
+        ],
+        [
+          "M9 magazine",
+          "15 rounds"
+        ],
+        [
+          "M1911",
+          ".45 ACP"
+        ],
+        [
+          "M1911 magazine",
+          "7 rounds"
+        ]
+      ],
+      "related": [
+        {
+          "label": "Check your Aiming level",
+          "href": "/skills/aiming/"
+        },
+        {
+          "label": "Compare shotgun noise",
+          "href": "/weapons/shotgun/"
+        },
+        {
+          "label": "Browse the weapon list",
+          "href": "/weapons/"
+        }
+      ],
+      "lastUpdated": "2026-12-27",
+      "buildStatus": "Unmodded Project Zomboid on PC, Build 42.23. Values use the base items and default firearm noise setting.",
+      "sources": [
+        {
+          "label": "PinDrop · Build 42.23 weapons",
+          "url": "https://pindrop.gg/project-zomboid/weapons",
+          "note": "Firearms table, ammunition, capacity, weight, pellet counts and noise values."
+        },
+        {
+          "label": "ProjectZom · Weapon tables",
+          "url": "https://projectzom.com/weapons.html",
+          "note": "Build 42 comparison of ammunition, magazines and sound radius."
+        },
+        {
+          "label": "ProjectZom · M9",
+          "url": "https://projectzom.com/items/m9-pistol.html",
+          "note": "M9 cartridge and magazine size."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "PC release and version."
+        }
+      ],
+      "seo": {
+        "title": "Project Zomboid pistols | M9 and M1911 magazines",
+        "description": "Sort M9 and M1911 magazines, count what fits from a box of ammo and compare noise values for two pistols in Project Zomboid Build 42.23."
+      }
     },
     {
       "id": "shotgun",
-      "name": "Shotgun",
+      "name": "Shotguns",
       "weaponType": "ranged",
       "class": "Firearm",
-      "tone": "The Shotgun is the loudest decision in the game — it clears a room and announces it to the whole map.",
-      "overview": "A devastating short-range firearm that can drop multiple zombies per shot and is forgiving of low Aiming.",
-      "durability": "Durable mechanically; ammunition is the constraint.",
-      "damage": "Extremely high at close range, with the spread hitting multiple targets at once.",
-      "noise": "The highest in the game. A shotgun blast can pull zombies from a vast radius.",
-      "endurance": "Low physical cost; catastrophic noise cost.",
-      "multiTarget": "Excellent — the spread is genuine crowd-clearing power.",
-      "repairability": "The weapon lasts; shells are scarce and precious.",
-      "skillSynergies": [
-        "aiming",
-        "strength"
+      "tone": "If your survivor finds a JS-2000 and a JS-3T Tactical Shotgun, check the shell count before taking the heavier one. With five shells or fewer, either has room for the lot.",
+      "bestSituations": "Comparing shell capacity, weight and noise",
+      "sections": [
+        {
+          "heading": "Which one fits the shells you have?",
+          "paragraphs": [
+            "All three full-length models use 12 gauge shells and take both hands. They hold shells internally. The Double Barrel holds two, the JS-2000 five and the JS-3T seven. These are the listed capacities for the unmodified items.",
+            "With six shells and an empty shotgun, the Double Barrel leaves four loose and the JS-2000 leaves one. The JS-3T fits all six with room for one more. With eight shells, even the JS-3T leaves one loose."
+          ]
+        },
+        {
+          "heading": "What the extra capacity costs",
+          "paragraphs": [
+            "The JS-2000 and Double Barrel each have a base weight of 4. The JS-3T weighs 4.5. If you count only the gun, moving from the JS-2000 to the JS-3T costs half a unit of weight for two more shell spaces.",
+            "For a supply run with only five shells I would keep the JS-2000 and leave the extra weight for loot. With six or seven shells and plenty of free space I would consider the JS-3T. Check the load on your survivor after adding the shells and other gear."
+          ]
+        },
+        {
+          "heading": "Will a different shotgun make less noise?",
+          "paragraphs": [
+            "All three have a base sound radius of 200 tiles. Switching from the JS-3T to the Double Barrel changes the capacity while leaving this value alone. If your server uses different noise settings, check the Firearm Noise Multiplier.",
+            "Each shell produces nine pellets in the game. That figure counts projectiles. It cannot tell you how many zombies will be hit. If your goal is to avoid drawing attention while you loot, compare the melee options before you leave."
+          ]
+        }
       ],
-      "bestSituations": "Last-ditch defence of a base, breaking out of a surround when you have already accepted the noise.",
-      "worstSituations": "Anywhere you do not want a horde. The shotgun does not solve a zombie problem so much as relocate the entire county to you."
+      "fieldNote": "Count the loose shells in your inventory separately from the ones already inside the shotgun.",
+      "facts": [
+        [
+          "Double Barrel",
+          "2 shells"
+        ],
+        [
+          "JS-2000",
+          "5 shells"
+        ],
+        [
+          "JS-3T Tactical",
+          "7 shells"
+        ],
+        [
+          "Base sound radius",
+          "200 tiles"
+        ]
+      ],
+      "related": [
+        {
+          "label": "Compare pistol magazines",
+          "href": "/weapons/pistol/"
+        },
+        {
+          "label": "Look up Aiming books",
+          "href": "/skills/aiming/"
+        },
+        {
+          "label": "Compare melee options",
+          "href": "/weapons/"
+        }
+      ],
+      "lastUpdated": "2026-12-27",
+      "buildStatus": "Unmodded Project Zomboid on PC, Build 42.23. Values use the base items and default firearm noise setting.",
+      "sources": [
+        {
+          "label": "PinDrop · Build 42.23 weapons",
+          "url": "https://pindrop.gg/project-zomboid/weapons",
+          "note": "Firearms table, ammunition, capacity, weight, pellet counts and noise values."
+        },
+        {
+          "label": "ProjectZom · Shotguns",
+          "url": "https://projectzom.com/shotguns.html",
+          "note": "Full-length models, internal shell counts, two-handed use and the Firearm Noise Multiplier."
+        },
+        {
+          "label": "ProjectZom · Weapon tables",
+          "url": "https://projectzom.com/weapons.html",
+          "note": "Build 42 comparison of ammunition, magazines and sound radius."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "PC release and version."
+        }
+      ],
+      "seo": {
+        "title": "Project Zomboid shotguns | JS-2000, JS-3T and Double Barrel",
+        "description": "Compare three full-length shotguns in Project Zomboid Build 42.23. See how many shells fit, what each weighs and why changing models will not lower the sound radius."
+      }
     },
     {
       "id": "hunting-rifle",

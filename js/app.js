@@ -827,13 +827,12 @@
      ============================================================ */
   function weaponRowsHTML(rows) {
     return rows.length === 0
-      ? `<tr><td colspan="4"><div class="empty-result">No weapons match.</div></td></tr>`
+      ? `<tr><td colspan="2"><div class="empty-result">No weapons match. Try All or clear the search.</div></td></tr>`
       : rows.map((w) => `
         <tr>
-          <td><a href="/weapons/${esc(w.id)}/" class="row-link">${esc(w.name)}</a></td>
-          <td>${tag(w.weaponType, w.weaponType === 'ranged' ? 'bad' : '')}</td>
-          <td>${tag(w.class)}</td>
-          <td>${esc((w.bestSituations || '').split(/[;.]/)[0])}</td>
+          <td><a href="/weapons/${esc(w.id)}/" class="row-link">${esc(w.name)}</a><br>
+            <small>${esc(titleCase(w.weaponType))} · ${esc(w.class)}</small></td>
+          <td>${esc(D.weaponDirectory.choices[w.id] || w.bestSituations)}</td>
         </tr>`).join('');
   }
 
@@ -846,19 +845,23 @@
       <div class="page">
         <h1>Weapons</h1>
         <div class="breadcrumb">Home / Weapons</div>
-        <p>A weapon is a long-term relationship. The best one is rarely the one that hits hardest — it is the one that lasts, does not exhaust you, and does not bring the whole street down on your head.</p>
+        <p>Need an axe for a supply run? The Hand Axe weighs 2 and leaves one hand free. The two-handed Firefighter Axe weighs 3. If you plan to carry a bag in your other hand, start with the Hand Axe.</p>
+        <p>For firearms, check the model on the item first. An M9 magazine belongs with the M9 pistol. A JS-2000 holds shells inside the shotgun.</p>
+        <div id="wpnControls" hidden>
         <div class="toolbar" id="wpnTb">
           <div class="filter-group">
             <span class="filter-label">Type</span>
             ${['all', 'melee', 'ranged'].map((t) => `<button data-f="type" data-v="${t}">${titleCase(t)}</button>`).join('')}
           </div>
-          <input type="text" class="filter-search" placeholder="Filter by name…" data-f="search" value="${esc(state.search)}">
-          <span class="result-count" id="wpnCount">${D.weapons.length} of ${D.weapons.length}</span>
+          <input type="search" aria-label="Filter by name, model or use" class="filter-search" placeholder="Name, model or use…" data-f="search" value="${esc(state.search)}">
+          <span class="result-count" id="wpnCount" aria-live="polite">${D.weapons.length} of ${D.weapons.length}</span>
+        </div>
         </div>
         <table class="data">
-          <thead><tr><th>Weapon</th><th>Type</th><th>Class</th><th>Best For</th></tr></thead>
+          <thead><tr><th>Weapon</th><th>When to choose it</th></tr></thead>
           <tbody id="wpnBody">${weaponRowsHTML(initialRows)}</tbody>
         </table>
+        ${sourceNotes(D.weaponDirectory, true)}
       </div>
       ${adSlot('in-article')}
     `;
@@ -875,24 +878,30 @@
     const stateKey = 'weapons-filters';
     const state = loadState(stateKey, { type: 'all', search: search.value || '' });
     state.type = ['all', 'melee', 'ranged'].includes(state.type) ? state.type : 'all';
-    if (state.search) search.value = state.search;
+    if (typeof state.search !== 'string') state.search = '';
+    search.value = state.search;
     function applyAndRender() {
       saveState(stateKey, state);
       let rows = D.weapons.slice();
       if (state.type !== 'all') rows = rows.filter((w) => w.weaponType === state.type);
       if (state.search) {
-        const q = state.search.toLowerCase();
-        rows = rows.filter((w) => w.name.toLowerCase().includes(q));
+        const q = state.search.toLowerCase().trim();
+        rows = rows.filter((w) => [w.name, w.class, D.weaponDirectory.choices[w.id] || w.bestSituations]
+          .some((value) => value.toLowerCase().includes(q)));
       }
       $('#wpnBody').innerHTML = weaponRowsHTML(rows);
       $('#wpnCount').textContent = `${rows.length} of ${D.weapons.length}`;
-      document.querySelectorAll('#wpnTb [data-f="type"]').forEach((b) => b.classList.toggle('active', b.dataset.v === state.type));
+      document.querySelectorAll('#wpnTb [data-f="type"]').forEach((b) => {
+        b.classList.toggle('active', b.dataset.v === state.type);
+        b.setAttribute('aria-pressed', String(b.dataset.v === state.type));
+      });
     }
     toolbar.querySelectorAll('[data-f="type"]').forEach((b) => {
       b.addEventListener('click', () => { state.type = b.dataset.v; applyAndRender(); });
     });
     search.addEventListener('input', () => { state.search = search.value; applyAndRender(); });
     applyAndRender();
+    $('#wpnControls').hidden = false;
   }
 
   function renderWeaponDetail(id) {

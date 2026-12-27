@@ -257,13 +257,13 @@
       "href": "/weapons/hunting-knife"
     },
     {
-      "title": "Pistol",
-      "sub": "Weapon",
+      "title": "M9 and M1911 Pistols",
+      "sub": "Weapon · Sorting magazines",
       "href": "/weapons/pistol"
     },
     {
-      "title": "Shotgun",
-      "sub": "Weapon",
+      "title": "Shotguns",
+      "sub": "Weapon · JS-2000, JS-3T and Double Barrel",
       "href": "/weapons/shotgun"
     },
     {
