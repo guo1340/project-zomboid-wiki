@@ -243,17 +243,17 @@
     },
     {
       "title": "Hand Axe",
-      "sub": "Weapon",
+      "sub": "Weapon · Hatchet and Firefighter Axe comparison",
       "href": "/weapons/hand-axe"
     },
     {
       "title": "Machete",
-      "sub": "Weapon",
+      "sub": "Weapon · Sharpness, condition and smaller blade",
       "href": "/weapons/machete"
     },
     {
       "title": "Hunting Knife",
-      "sub": "Weapon",
+      "sub": "Weapon · Short Blade, spear comparison and loot",
       "href": "/weapons/hunting-knife"
     },
     {

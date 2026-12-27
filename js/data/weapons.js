@@ -349,59 +349,291 @@
       "name": "Hand Axe",
       "weaponType": "melee",
       "class": "Axe",
-      "tone": "The Hand Axe is the axe you can actually afford to swing all day.",
-      "overview": "A short axe that delivers strong damage at a far lower endurance cost than a full-size axe.",
-      "durability": "Good. It holds up well and is a dependable mid-term weapon.",
-      "damage": "High for its weight class — not full-axe burst, but well above most short weapons.",
-      "noise": "Low as a melee weapon.",
-      "endurance": "Efficient. This is the headline feature — strong damage without the exhaustion tax of a long axe.",
-      "multiTarget": "Modest. It is a single-target tool that happens to be very stamina-friendly.",
-      "repairability": "Repairable and reasonably common.",
-      "skillSynergies": [
-        "strength",
-        "fitness"
+      "tone": "If you need to keep a bag in your other hand, take the Hand Axe or the Hatchet. Both use one hand. The Hatchet is lighter, so check the full item name before picking up a spare.",
+      "bestSituations": "Keeping a hand free on a supply run",
+      "sections": [
+        {
+          "heading": "Two small axes on a shelf",
+          "paragraphs": [
+            "The Hand Axe and Hatchet both use the Axe skill. They share a listed reach of 1.1 and a base damage range of 0.7 to 1.5. The Hand Axe weighs 2 and the Hatchet weighs 1.5.",
+            "If both are in similar condition, I would pack the Hatchet. If the Hatchet is nearly broken, the extra half unit for a fresh Hand Axe may be worth it."
+          ]
+        },
+        {
+          "heading": "What fits on the return trip?",
+          "paragraphs": [
+            "Suppose your bag has 3.5 units of free capacity and you need to carry tools back to base. A Hand Axe and a Hatchet together fill the space exactly. A pair of Hand Axes weighs 4, which puts you half a unit over.",
+            "If you have only 3 units free, two Hatchets fit. So does one Firefighter Axe. Check the bag’s own capacity before looking at the load on your survivor."
+          ]
+        },
+        {
+          "heading": "When to take the Firefighter Axe",
+          "paragraphs": [
+            "For a woodcutting trip with both hands available, I would take the Firefighter Axe. It is a two-handed tool with a tree damage value of 35, compared with 15 for the Hand Axe. Those are the game’s tree values. Use the separate weapon damage figures when comparing combat stats.",
+            "If you are going to split up and both survivors need a tool, the pair of Hatchets gives you one each for the same total base weight as the Firefighter Axe."
+          ]
+        }
       ],
-      "bestSituations": "Players who want axe-class damage without exhaustion deaths; sustained day-to-day clearing.",
-      "worstSituations": "Large crowds where reach and knockback matter more than per-hit damage."
+      "fieldNote": "Look at the full name and the condition bar. A spare Hand Axe needs half a unit more bag space than a Hatchet.",
+      "facts": [
+        [
+          "Skill",
+          "Axe"
+        ],
+        [
+          "Hands",
+          "One"
+        ],
+        [
+          "Base weight",
+          "2"
+        ],
+        [
+          "Maximum condition",
+          "10"
+        ]
+      ],
+      "related": [
+        {
+          "label": "Check the Firefighter Axe",
+          "href": "/weapons/axe/"
+        },
+        {
+          "label": "Work out your carrying load",
+          "href": "/skills/strength/"
+        },
+        {
+          "label": "Compare all melee options",
+          "href": "/weapons/"
+        }
+      ],
+      "lastUpdated": "2026-12-27",
+      "buildStatus": "Unmodded Project Zomboid on PC, Build 42.23. Comparisons use base item values.",
+      "sources": [
+        {
+          "label": "PinDrop · Build 42.23 weapons",
+          "url": "https://pindrop.gg/project-zomboid/weapons",
+          "note": "Axe table with weights, damage, reach, maximum condition and tree damage."
+        },
+        {
+          "label": "ProjectZom · Hand Axe",
+          "url": "https://projectzom.com/items/hand-axe.html",
+          "note": "One-handed use, Axe skill and item values."
+        },
+        {
+          "label": "ProjectZom · Hatchet",
+          "url": "https://projectzom.com/items/hatchet.html",
+          "note": "One-handed use and lighter weight."
+        },
+        {
+          "label": "ProjectZom · Firefighter Axe",
+          "url": "https://projectzom.com/items/firefighter-axe.html",
+          "note": "Two-handed use, woodcutting and base weight."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "PC release and version."
+        }
+      ],
+      "seo": {
+        "title": "Project Zomboid Hand Axe | Hatchet or Firefighter Axe?",
+        "description": "Compare three Project Zomboid axes for a supply run. See which leaves a hand free, what fits in your bag and when to bring the Firefighter Axe for wood."
+      }
     },
     {
       "id": "machete",
       "name": "Machete",
       "weaponType": "melee",
       "class": "Blade",
-      "tone": "The Machete is the all-rounder veterans reach for when they want one weapon that does everything well.",
-      "overview": "A long blade with strong damage, good durability and solid handling — one of the best-balanced melee weapons in the game.",
-      "durability": "Good. Better than most blades and dependable across a long run.",
-      "damage": "High. It kills quickly without the extreme endurance cost of an axe.",
-      "noise": "Low as a melee weapon.",
-      "endurance": "Efficient relative to its damage — a key reason it is so highly rated.",
-      "multiTarget": "Good with multi-hit; the long blade handles small groups capably.",
-      "repairability": "Repairable, though machetes are rarer loot than crowbars or bats.",
-      "skillSynergies": [
-        "strength",
-        "fitness"
+      "tone": "For Long Blade, look for the item named Machete. The Machete Blade Knife belongs to Short Blade. Check the last word before you make room in your bag.",
+      "bestSituations": "Choosing a one-handed Long Blade and checking its condition",
+      "sections": [
+        {
+          "heading": "Read the full name",
+          "paragraphs": [
+            "The Machete takes one hand, weighs 2 and has a listed reach of 1.23. The smaller Machete Blade Knife weighs 1 and reaches 0.9. Choosing the full Machete adds 0.33 to the reach value and one unit to the base weight.",
+            "A full-condition Machete has 13 condition points. The knife has 10. If you see a bar below the maximum, check the item name before you judge how much wear it has taken."
+          ]
+        },
+        {
+          "heading": "Why is sharpening unavailable?",
+          "paragraphs": [
+            "Check the sharpness and condition readings separately. The Machete can be sharpened with a Whetstone or an Improvised Whetstone. The recipe requires sharpness to be lower than condition. If they are equal, finding another stone will not solve the problem.",
+            "A low condition reading needs a different decision. The standard tape and glue fixes available to a Hand Axe do not apply to the Machete. If yours is close to breaking, I would keep it at home until I had a spare."
+          ]
+        },
+        {
+          "heading": "Where to check for a spare",
+          "paragraphs": [
+            "If you are near a pawn shop, look in the cupboards. At an army surplus store, check the shelves. These are possible Machete locations in the game’s loot tables. You may need to search more than one shop.",
+            "If you find two, compare their remaining condition before choosing one. With only 2 units of bag space left, you have room for a single Machete."
+          ]
+        }
       ],
-      "bestSituations": "Players who want a single reliable weapon for nearly every situation.",
-      "worstSituations": "There are few — its main weakness is simply that it is harder to find than common weapons."
+      "fieldNote": "If you see “Blade Knife” at the end of the name, check Short Blade in the skills panel before comparing it with your Long Blade progress.",
+      "facts": [
+        [
+          "Skill",
+          "Long Blade"
+        ],
+        [
+          "Hands",
+          "One"
+        ],
+        [
+          "Base weight",
+          "2"
+        ],
+        [
+          "Maximum condition",
+          "13"
+        ]
+      ],
+      "related": [
+        {
+          "label": "Compare another Short Blade",
+          "href": "/weapons/hunting-knife/"
+        },
+        {
+          "label": "Look up the Hand Axe",
+          "href": "/weapons/hand-axe/"
+        },
+        {
+          "label": "Browse all weapons",
+          "href": "/weapons/"
+        }
+      ],
+      "lastUpdated": "2026-12-27",
+      "buildStatus": "Unmodded Project Zomboid on PC, Build 42.23. Comparisons use base item values.",
+      "sources": [
+        {
+          "label": "PinDrop · Build 42.23 weapons",
+          "url": "https://pindrop.gg/project-zomboid/weapons",
+          "note": "Long Blade and Short Blade categories, sharpness check, stone types and repair groups."
+        },
+        {
+          "label": "ProjectZom · Machete",
+          "url": "https://projectzom.com/items/machete.html",
+          "note": "One-handed use, skill and condition."
+        },
+        {
+          "label": "ProjectZom · Machete Blade Knife",
+          "url": "https://projectzom.com/items/machete-blade-knife.html",
+          "note": "Weight, condition and reach for the smaller item."
+        },
+        {
+          "label": "PZ Mod Wiki · Machete",
+          "url": "https://pzmodwiki.net/game/items/Base.Machete/",
+          "note": "Build 42.23 sharpening flag and loot containers."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "PC release and version."
+        }
+      ],
+      "seo": {
+        "title": "Project Zomboid Machete | Check the blade before packing",
+        "description": "Compare the Machete with the Machete Blade Knife in Project Zomboid, check why sharpening is unavailable and find a replacement in the loot tables."
+      }
     },
     {
       "id": "hunting-knife",
       "name": "Hunting Knife",
       "weaponType": "melee",
       "class": "Blade",
-      "tone": "The Hunting Knife is a finisher, not a fighter — devastating from stealth, fragile in a brawl.",
-      "overview": "A short blade with powerful instant-kill potential against unaware or downed zombies.",
-      "durability": "Poor. Knives break quickly under sustained use — carry several.",
-      "damage": "Low in a stand-up fight; extremely high as a stealth or finishing attack.",
-      "noise": "Low as a melee weapon.",
-      "endurance": "Very efficient — light and quick to swing.",
-      "multiTarget": "Effectively none. This is a strict single-target tool.",
-      "repairability": "Poor; treat hunting knives as consumables and keep spares.",
-      "skillSynergies": [
-        "strength"
+      "tone": "A Hunting Knife uses Short Blade. A Spear with Hunting Knife uses Spear. If your survivor has been training Short Blade, read the entire item name before swapping weapons.",
+      "bestSituations": "Saving space for loot and keeping one hand available",
+      "sections": [
+        {
+          "heading": "Which one would you carry?",
+          "paragraphs": [
+            "Take the knife when you want one hand free. It weighs 1 and has a listed reach of 0.9. The spear takes both hands, weighs 3 and reaches 1.48. That buys 0.58 more listed reach at a cost of two extra units of base weight.",
+            "For a survivor who already uses spears and has room for one, I would take the longer option. On a trip to collect supplies, the knife leaves more space for the return journey."
+          ]
+        },
+        {
+          "heading": "A spare for a teammate",
+          "paragraphs": [
+            "Say two survivors each want a knife and one person has to bring both back. With 3 units of free bag capacity, two knives use 2 and leave 1 free. A single spear fills all 3. If you need both a spear and a loose knife, clear one more unit first.",
+            "Check the condition of each knife while you are sorting them. A new Hunting Knife has a maximum condition of 10. A spear with that knife has a maximum of 9. Those numbers alone cannot tell you how many attacks each will last."
+          ]
+        },
+        {
+          "heading": "Where to look for another knife",
+          "paragraphs": [
+            "Try shelves in a camping gear store or the display cases at a bait and tackle shop. Both appear in the Hunting Knife loot tables. A listed container can still be empty.",
+            "If you find a knife on the shelves, check it before spending the rest of the day searching display cases. A usable spare may be all you came for."
+          ]
+        }
       ],
-      "bestSituations": "Stealth kills, finishing downed zombies, conserving endurance on isolated targets.",
-      "worstSituations": "Open fights against multiple standing zombies — the knife will break and leave you exposed."
+      "fieldNote": "If a teammate asks for a Hunting Knife, check whether they want a loose knife or the spear that includes its name.",
+      "facts": [
+        [
+          "Skill",
+          "Short Blade"
+        ],
+        [
+          "Hands",
+          "One"
+        ],
+        [
+          "Base weight",
+          "1"
+        ],
+        [
+          "Maximum condition",
+          "10"
+        ]
+      ],
+      "related": [
+        {
+          "label": "Compare the Machete",
+          "href": "/weapons/machete/"
+        },
+        {
+          "label": "Check your load",
+          "href": "/skills/strength/"
+        },
+        {
+          "label": "Look up melee skills by weapon",
+          "href": "/weapons/"
+        }
+      ],
+      "lastUpdated": "2026-12-27",
+      "buildStatus": "Unmodded Project Zomboid on PC, Build 42.23. Comparisons use base item values.",
+      "sources": [
+        {
+          "label": "PinDrop · Build 42.23 weapons",
+          "url": "https://pindrop.gg/project-zomboid/weapons",
+          "note": "Short Blade and Spear tables, including reach, weight and maximum condition."
+        },
+        {
+          "label": "ProjectZom · Hunting Knife",
+          "url": "https://projectzom.com/items/hunting-knife.html",
+          "note": "One-handed use and Short Blade values."
+        },
+        {
+          "label": "ProjectZom · Spear with Hunting Knife",
+          "url": "https://projectzom.com/items/spear-with-hunting-knife.html",
+          "note": "Two-handed use, Spear skill and item values."
+        },
+        {
+          "label": "PZ Mod Wiki · Hunting Knife",
+          "url": "https://pzmodwiki.net/game/items/Base.HuntingKnife/",
+          "note": "Vanilla 42.23 camping store shelves and fishing shop display cases."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "PC release and version."
+        }
+      ],
+      "seo": {
+        "title": "Project Zomboid Hunting Knife | Knife or spear?",
+        "description": "Compare the Hunting Knife and Spear with Hunting Knife in Project Zomboid. Check skill, reach and spare weight, then find places to look for a second knife."
+      }
     },
     {
       "id": "pistol",
