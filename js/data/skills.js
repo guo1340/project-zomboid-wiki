@@ -408,32 +408,151 @@
     {
       "id": "cooking",
       "name": "Cooking",
-      "overview": "Cooking improves the quality, safety and nutrition of prepared food, and unlocks better recipes.",
-      "whyItMatters": "Good cooking stretches your food supply, improves mood through tastier meals, and reduces the risk of food-borne illness. On long runs, a skilled cook turns marginal ingredients into reliable nutrition.",
-      "fastestXP": "Prepare meals constantly — even simple ones. Cooking on a stove or campfire grants XP, and skill books multiply it. Higher levels let you safely use ingredients a beginner would have to discard.",
-      "bestBooks": "The Cooking book series, tiered 1 through 5. Read before grinding meals.",
-      "vhsPriority": "Cooking-themed VHS tapes give bonus XP and are a pleasant supplement to the books.",
-      "commonMistakes": "Not cooking enough early to bank XP while ingredients are plentiful; eating food raw or spoiled and getting sick when a cooked meal was an option.",
-      "build42Changes": "Build 42 adjusts food and crafting systems; confirm recipes in your build.",
-      "pairings": [
-        "farming",
-        "foraging"
-      ]
+      "overview": "Have fresh vegetables but no working stove? Start a salad in a bowl. If you can heat a pot of water, you can use the same vegetables in soup. Cooking also gives you more recipes as you level up.",
+      "sections": [
+        {
+          "h": "One harvest, two ways to use it",
+          "body": "<p>Suppose you bring home fresh radishes, carrots, cabbage and broccoli. All four can go into either dish. To make a salad, start with a bowl and add each vegetable once. You can eat the finished salad without cooking it.</p><p>For soup, start with a cooking pot of water. Add the same four vegetables, then cook the pot. If you have a potato and an onion too, add those before heating it. Four additions leave two spaces. Six fill the pot, so save a seventh vegetable for your next meal.</p><p>Both recipes take up to six ingredients. You can finish with fewer. When you have only one kind of vegetable, try to find another before adding the same one a third time. A third helping of the same ingredient cancels its mood bonus.</p>"
+        },
+        {
+          "h": "What counts toward Cooking XP?",
+          "body": "<p>Open the crafting menu and look for Pour Bowl of Cereal, Pour Bowl of Oatmeal or Slice Bread. Each of those recipes lists three base Cooking XP. Completing one of each gives nine base XP before multipliers. If you have no bread, the two bowls together give six.</p><p>Use that comparison to decide what to make with food already in your kitchen. The skill bar can move by a different amount because your starting skills and reading affect XP gains. Adding ingredients to a dish like soup can also train Cooking.</p>"
+        },
+        {
+          "h": "When the TV stops helping",
+          "body": "<p>Under default sandbox settings, Cooking shows and VHS tapes stop giving XP at level 3. At that point, read Cooking II for the step to level 4 and keep preparing meals. At level 4, switch to Cooking III for levels 5 and 6.</p><p>If bread is your goal, look for the recipe called Prepare Bread Dough. Reaching Cooking 7 teaches it. Slicing a loaf you already found is a separate recipe.</p>"
+        }
+      ],
+      "sidebarTip": "Before you spend a potato on soup, check whether you need it for planting. A salad can use the other vegetables while you save the potato.",
+      "related": [
+        {
+          "label": "Check the planting calendar",
+          "href": "/skills/farming/"
+        },
+        {
+          "label": "Find more ingredients",
+          "href": "/skills/foraging/"
+        },
+        {
+          "label": "Plan freezer power",
+          "href": "/skills/electrical/"
+        }
+      ],
+      "lastUpdated": "2026-12-27",
+      "buildStatus": "PC Build 42.23. The meal example uses fresh vegetables in the base game. XP figures are base recipe values.",
+      "sources": [
+        {
+          "label": "ProjectZom · Soup",
+          "url": "https://projectzom.com/cooking/soup.html",
+          "note": "Pot, ingredient limit and six compatible vegetables."
+        },
+        {
+          "label": "ProjectZom · Salad",
+          "url": "https://projectzom.com/cooking/salad.html",
+          "note": "Bowl, ingredient limit and the four shared vegetables."
+        },
+        {
+          "label": "ProjectZom · Cooking",
+          "url": "https://projectzom.com/cooking.html",
+          "note": "Heat, soup base, ingredient variety and how adding food trains Cooking."
+        },
+        {
+          "label": "PinDrop · Cooking",
+          "url": "https://pindrop.gg/project-zomboid/skills/cooking",
+          "note": "Recipe XP, book ranges, broadcast and tape limits, and learning bread dough."
+        },
+        {
+          "label": "pype · Cooking XP",
+          "url": "https://www.pype.org/en/zomboid/skills/cooking/xp-list/",
+          "note": "Base XP for both bowls and Slice Bread."
+        },
+        {
+          "label": "PinDrop · Farming",
+          "url": "https://pindrop.gg/project-zomboid/farming",
+          "note": "Planting a potato directly."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "PC release and version."
+        }
+      ],
+      "seo": {
+        "title": "Project Zomboid Cooking | Soup, salad and recipe XP",
+        "description": "Turn vegetables into soup or salad in Project Zomboid. Compare six ingredient slots, check Cooking XP for three simple recipes and find the next skill book."
+      }
     },
     {
       "id": "farming",
       "name": "Farming",
-      "overview": "Farming covers planting, tending and harvesting crops — the backbone of renewable food.",
-      "whyItMatters": "Looted food is a countdown timer. Farming converts that timer into a renewable supply, and a productive farm is what makes a multi-month run genuinely stable.",
-      "fastestXP": "Plant and tend crops actively — watering, removing pests and disease, harvesting. Each stage grants XP, and farming books multiply it. Start a farm early so it is producing before looted food runs low.",
-      "bestBooks": "Farming skill books raise the XP multiplier and improve your ability to manage crop disease.",
-      "vhsPriority": "Gardening VHS content gives bonus XP and is worth watching.",
-      "commonMistakes": "Starting a farm too late and facing a food gap; ignoring crop disease and losing a whole harvest; forgetting that most crops stall through winter.",
-      "build42Changes": "Build 42 revisits farming and seasons; verify crop behaviour and timings in your build.",
-      "pairings": [
-        "cooking",
-        "foraging"
-      ]
+      "overview": "Have potato and radish seeds in July? Plant the radishes and save the potato seeds. With growing seasons on, July is a preferred month for radishes and falls outside the potato window. Look for Agriculture in the skills panel.",
+      "sections": [
+        {
+          "h": "Which seeds go in first?",
+          "body": "<p>Radishes have a February through August sowing window. March and July are their best months, while August carries extra risk. Potatoes have a shorter window from February through April. March is best and April is risky.</p><p>Imagine you have space for one crop in March and can open another bed in July. Sow potatoes first. You keep the chance to plant both crops in a preferred month. Reversing the order leaves you with potato seeds in July and no suitable month left for them that year.</p><p>If you start in April instead, you can still plant either crop. With only one packet of each, I would sow radishes and keep the potato seeds for next spring. A risky sowing can leave the plant more vulnerable to disease and missed watering.</p>"
+        },
+        {
+          "h": "Food now or seeds for next time?",
+          "body": "<p>If you want radish seeds, wait for the seed-bearing stage before harvesting. Suppose the harvest from one seed-bearing plant gives you nine radishes. The seed calculation takes half the count and rounds down, so you get four seeds. A tenth radish would bring that to five.</p><p>Potatoes give you another option. You can plant the potato itself. If the next planting window is close, set some aside before deciding how many to put in soup.</p>"
+        },
+        {
+          "h": "Which book should you read before harvest?",
+          "body": "<p>Harvesting crops you planted trains Agriculture. If you are starting at level 0, look for Agriculture I, Better Gardening. It covers levels 1 and 2. A new Farmer starting at level 4 can use Agriculture III for levels 5 and 6.</p><p>Check Plant Growing Seasons in the sandbox options if your results differ from the calendar. Check the plants themselves before planning a meal. Dry soil or disease can delay a harvest.</p>"
+        }
+      ],
+      "sidebarTip": "Planning a July garden in March? Label a packet for the second bed. Radishes have a second preferred month, while potatoes have only March.",
+      "related": [
+        {
+          "label": "Use the harvest in two meals",
+          "href": "/skills/cooking/"
+        },
+        {
+          "label": "Forage while crops grow",
+          "href": "/skills/foraging/"
+        },
+        {
+          "label": "Compare rain collectors",
+          "href": "/skills/carpentry/"
+        }
+      ],
+      "lastUpdated": "2026-12-27",
+      "buildStatus": "PC Build 42.23. Outdoor growing with Plant Growing Seasons enabled. The example uses a hypothetical harvest from one seed-bearing radish plant.",
+      "sources": [
+        {
+          "label": "PinDrop · Farming",
+          "url": "https://pindrop.gg/project-zomboid/farming",
+          "note": "Build 42.23 sow months, seasonal risks, health, seed-bearing yield calculation and planting potatoes."
+        },
+        {
+          "label": "ProjectZom · Crop calendar",
+          "url": "https://projectzom.com/crop-data.html",
+          "note": "Best and risky months for potatoes and radishes."
+        },
+        {
+          "label": "ProjectZom · Farming",
+          "url": "https://projectzom.com/farming.html",
+          "note": "Sowing windows, preferred months and delayed harvests."
+        },
+        {
+          "label": "ProjectZom · Agriculture",
+          "url": "https://projectzom.com/skills/agriculture.html",
+          "note": "Skill name, harvest XP and reading order."
+        },
+        {
+          "label": "PinDrop · Agriculture",
+          "url": "https://pindrop.gg/project-zomboid/skills/agriculture",
+          "note": "Farmer starting level and Agriculture book ranges."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "PC release and version."
+        }
+      ],
+      "seo": {
+        "title": "Project Zomboid Farming | When to sow radishes and potatoes",
+        "description": "Compare radish and potato planting months in Project Zomboid Build 42. Check Agriculture books, plan a second crop and decide when to wait for seeds."
+      }
     },
     {
       "id": "foraging",

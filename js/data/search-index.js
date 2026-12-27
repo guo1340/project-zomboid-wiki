@@ -203,12 +203,12 @@
     },
     {
       "title": "Cooking",
-      "sub": "Skill",
+      "sub": "Skill · Soup, salad and recipe XP",
       "href": "/skills/cooking"
     },
     {
       "title": "Farming",
-      "sub": "Skill",
+      "sub": "Skill · Agriculture, planting months and seed returns",
       "href": "/skills/farming"
     },
     {

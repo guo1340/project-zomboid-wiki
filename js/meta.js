@@ -33,7 +33,7 @@
     guides: 'Practical Project Zomboid survival guides — first day, infection, first week, winter, helicopter events and long-term strategy.',
     traits: 'Check your next trait against your Project Zomboid 42.23 point balance. Compare 15 trait costs and refunds, find Outdoorsy and see why Lucky is missing.',
     occupations: 'Compare nine Project Zomboid occupations in Build 42.23. Check starting points, price a trait and decide between Burglar and Mechanic for a vehicle run.',
-    skills: 'Find a Project Zomboid skill guide for your next job. Compare Carpentry recipes, track Mechanics XP and choose an Aiming book.',
+    skills: 'Choose from ten Project Zomboid skill guides. Plan meals, find ingredients or sow crops, then check the books and XP rules for your next job.',
     weapons: 'Project Zomboid weapon guides — durability, damage, noise, endurance and the best and worst situations for each.',
     maps: 'Plan a supply run in Rosewood, Muldraugh, West Point, Riverside or Louisville. Compare shelter routes and check map changes in Build 42.',
     build42: 'Project Zomboid Build 42 hub — crafting overhaul, animals, hunting, blacksmithing and the wilderness survival update.',
@@ -154,7 +154,8 @@
     } else if (info.kind === 'list') {
       const label = (SECTIONS[info.section] && SECTIONS[info.section].label) ||
         (info.section === 'tips' ? 'Survivor Tips' : 'Build News');
-      title = info.section === 'traits' ? 'Trait points and balance checker | Project Zomboid 42.23' :
+      title = info.section === 'skills' ? 'Project Zomboid skills | Choose your next job and book' :
+          info.section === 'traits' ? 'Trait points and balance checker | Project Zomboid 42.23' :
         info.section === 'mods' ? 'Project Zomboid mods | Setup and troubleshooting for Build 42' :
         info.section === 'occupations' ? 'Occupations and starting points | Project Zomboid 42.23' : label + ' | ' + S.titleSuffix;
       description = LIST_DESC[info.section] || S.defaultDescription;
