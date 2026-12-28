@@ -1269,27 +1269,28 @@
         body: `
           <p><strong>Project Zomboid Wiki</strong> is an unofficial, fan-made survival guide for players navigating the Knox Event. It collects practical guidance on traits, occupations, skills, weapons, maps, vehicles, Build 42 systems and long-term survival strategy.</p>
           <p>This site is built and maintained as a static community resource. It is not affiliated with, endorsed by, or sponsored by The Indie Stone or any rights holder of Project Zomboid.</p>
-          <h3>Our approach</h3>
-          <p>This wiki is written to sound like advice from survivors who have actually put in the hours — practical, opinionated, and focused on the long game. Every page leads with what matters, explains why, and names the mistakes that get new players killed.</p>
-          <h3>Content accuracy</h3>
-          <p>Project Zomboid is in active development, and Build 42 changes systems substantially. Patch updates, balance changes and community discoveries can make older pages incomplete. Use the <a href="/contact">Contact page</a> to report corrections.</p>
+          <h3>How we check guides</h3>
+          <p>We use developer announcements, item data and community references to check mechanics. AI tools help draft material and flag claims for review. A worked example explains a decision. Only treat it as a playtest if the guide describes the test and its results.</p>
+          <h3>When a guide differs from your game</h3>
+          <p>Check your exact build, active mods and server settings first. For example, The Indie Stone tested the <a href="https://projectzomboid.com/blog/news/2026/12/build-42-23-released/">42.23 update</a> with unmodded 42.22 saves. That test leaves compatibility with your particular mod list open.</p>
+          <p>To <a href="/contact">report a correction</a>, send the page link, the disputed line, your build and what you observed. Include any relevant setting or mod name. Leave out server passwords and personal details.</p>
           <h3>Advertising</h3>
-          <p>This site may display advertising to help cover hosting, domain and maintenance costs. Ads are placed so they do not block core wiki content.</p>
+          <p>This site may display advertising. Our <a href="/privacy-policy">privacy policy</a> explains advertising, browser storage and how we handle correction emails.</p>
         `
       },
       'privacy-policy': {
         title: 'Privacy Policy',
         crumb: 'Privacy Policy',
         body: `
-          <p><strong>Effective date:</strong> December 18, 2026</p>
+          <p><strong>Effective date:</strong> December 18, 2026. Updated December 28, 2026.</p>
           <p>This Privacy Policy explains how Project Zomboid Wiki handles information when you visit this website.</p>
           <h3>Information we collect</h3>
-          <p>Reading guides requires no account. If you email us, we receive your address and the information you include so we can respond. Please leave out sensitive details.</p>
+          <p>Reading guides requires no account. If you email us, we receive your address and the information you include so we can respond. Messages go to a private QQ Mail inbox that only the site operator can currently read. There is no regular deletion schedule. Messages may remain indefinitely, subject to the mail provider&rsquo;s retention practices. Please leave out sensitive details.</p>
           <p>Basic technical information may be processed automatically by hosting, security, analytics and advertising providers. This can include IP address, browser type, device type, pages visited, referring pages, approximate location and timestamps.</p>
           <h3>Cookies and local storage</h3>
-          <p>The site may use browser storage such as <code>localStorage</code> to remember interface preferences, such as table filters. Third-party services such as analytics or advertising providers may use cookies or similar technologies according to their own policies.</p>
+          <p>The Traits and Weapons tables can save your filter selections and search text in <code>localStorage</code> on this browser. On a shared computer, clear site data if you do not want those entries to remain. Third-party services may use cookies or similar technologies according to their own policies.</p>
           <h3>Analytics</h3>
-          <p>We may use analytics tools to understand site traffic, popular pages, search behaviour and technical issues.</p>
+          <p>We use Cloudflare&rsquo;s default services and Google AdSense. We have added no separate visitor tracking tools. The wiki search matches text in your browser. Pages also request fonts from Google, which can receive your IP address and browser information when your browser loads those files.</p>
           <h3>Advertising</h3>
           <p>Pages on this network load Google AdSense code. Google and other vendors use advertising cookies where permitted. These let Google and its partners show ads based on previous visits to this site or other websites. They may also process IP addresses and device identifiers to measure ads and detect fraud.</p><p>You can turn off personalized ads in <a href="https://www.google.com/settings/ads">Google Ads Settings</a>. This does not turn off all ads. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses site data</a> and <a href="https://optout.aboutads.info/">choices for participating third parties</a>.</p><p>See the <a href="https://gamewikihub.com/privacy-policy">GameWikiHub privacy policy</a> for network-wide data practices and privacy choices.</p><p>You can block cookies or clear site data in your browser. Clearing data may remove saved preferences and consent choices for that site.</p>
           <h3>Third-party links</h3>

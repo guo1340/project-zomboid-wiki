@@ -326,7 +326,7 @@ function routeLastmod(route) {
   if (town && town.lastUpdated) return town.lastUpdated;
   const buildTopic = D.build42.find((b) => route === "/build42/" + b.id);
   if (buildTopic && buildTopic.lastUpdated) return buildTopic.lastUpdated;
-  if (route === '/privacy-policy') return '2026-12-18';
+  if (route === '/privacy-policy' || route === '/about') return '2026-12-28';
   if (route === '/' || route === '/guides' || route === '/guides/surviving-winter') return '2026-12-18';
   if (route === "/occupations") return D.occupationDirectory.lastUpdated;
   const occupation = D.occupations.find((o) => route === "/occupations/" + o.id);
