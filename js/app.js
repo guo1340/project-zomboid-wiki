@@ -1067,19 +1067,23 @@
      VEHICLES
      ============================================================ */
   function renderVehiclesList() {
+    const directory = D.vehicleDirectory;
     main.innerHTML = `
       ${adSlot('banner')}
       <div class="page">
         <h1>Vehicles</h1>
         <div class="breadcrumb">Home / Vehicles</div>
-        <p>A working car is storage, shelter and an escape plan in one. These guides cover getting one running and choosing the right one for the job.</p>
+        <p>Which part of the trip has gone wrong? If you already see wires in the ignition, skip the hotwiring steps. Check the fuel gauge and battery before trying to move the car.</p>
         <div class="cards">
           ${D.vehicles.map((v) => `
             <a class="card" href="/vehicles/${esc(v.id)}/">
               <h4>${esc(v.name)}</h4>
-              <p>${esc(v.intro)}</p>
+              <p>${esc(directory.cards[v.id] || v.intro)}</p>
             </a>`).join('')}
         </div>
+        <h2>What should you bring back from base?</h2>
+        <p>If a friend reports a dead car, ask whether the tank is empty, the battery is missing or the driver lacks a key. A can of gas helps with the first problem. For a missing battery, ask for the vehicle class before picking up a replacement.</p>
+        ${sourceNotes(directory, true)}
       </div>
       ${adSlot('in-article')}
     `;

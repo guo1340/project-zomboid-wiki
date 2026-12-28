@@ -338,7 +338,9 @@ function routeLastmod(route) {
   if (trait && trait.lastUpdated) return trait.lastUpdated;
   if (['/weapons', '/weapons/crowbar', '/weapons/axe', '/weapons/baseball-bat'].includes(route)) return '2026-12-17';
   if (route === '/vehicles/how-to-hotwire-cars') return '2026-12-18';
-  if (['/vehicles', '/vehicles/vehicle-maintenance', '/vehicles/towing-guide'].includes(route)) return '2026-12-17';
+  if (route === '/vehicles') return D.vehicleDirectory.lastUpdated;
+  if (route === '/vehicles/overview') return D.vehicles.find(v => v.id === 'overview').lastUpdated;
+  if (['/vehicles/vehicle-maintenance', '/vehicles/towing-guide'].includes(route)) return '2026-12-17';
   if (['/skills/electrical', '/build42'].includes(route)) return '2026-12-18';
   if (['/patches', '/contact', '/vehicles/fuel-guide'].includes(route)) return '2026-12-17';
   if (['/guides/first-day-survival', '/guides/common-beginner-mistakes', '/guides/first-week', '/guides/how-infection-works', '/guides/helicopter-event', '/guides/long-term-survival'].includes(route)) return '2026-12-17';

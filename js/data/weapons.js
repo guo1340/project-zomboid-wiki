@@ -234,20 +234,87 @@
       "name": "Spear",
       "weaponType": "melee",
       "class": "Spear",
-      "tone": "Spears are terrifyingly efficient once you understand spacing. They are also one of the easiest ways to get overconfident and die.",
-      "overview": "A reach weapon capable of instant-kill attacks on properly positioned zombies. High skill ceiling, high reward.",
-      "durability": "Poor to moderate — many spears, especially crafted ones, break quickly. Carry spares.",
-      "damage": "Very high, with access to instant-kill attacks when a zombie is lined up correctly.",
-      "noise": "Low as a melee weapon.",
-      "endurance": "Reasonable for the damage output, though spamming attacks still tires you.",
-      "multiTarget": "Weak. The spear is a precise single-target tool, not a crowd weapon.",
-      "repairability": "Limited; the fragility is the trade-off for the kill power. Treat spears as semi-disposable.",
-      "skillSynergies": [
-        "strength",
-        "fitness"
+      "tone": "Before you carve your last Long Stick, decide which spear you want. A Wooden Spear and a Spear with Hunting Knife start with different recipes.",
+      "seo": {
+        "title": "Project Zomboid Spear | Carve a shaft or bind a knife?",
+        "description": "Compare the Wooden Spear and Spear with Hunting Knife in Project Zomboid Build 42.23. Check recipes, reach, condition and the weight of a spare."
+      },
+      "sections": [
+        {
+          "heading": "Choose a recipe before using the stick",
+          "paragraphs": [
+            "For a Wooden Spear, look for Carve Spear. A Long Stick or Sapling supplies the wood and a sharp knife serves as the tool. Keep the knife for the next job.",
+            "For a Spear with Hunting Knife, keep the shaft uncarved. Search the crafting menu for Bind Spear Head With Duct Tape and check that you can select the Hunting Knife as the head. If you already carved the stick into a Wooden Spear, set that weapon aside and look for another shaft."
+          ]
+        },
+        {
+          "heading": "What does the heavier spear buy you?",
+          "paragraphs": [
+            "Both use the Spear skill and take two hands. The Wooden Spear has a maximum attack range of 1.40 and the knife version reaches 1.48 in the game data. That gain of 0.08 gives you little extra room. Keep an open path behind you in case the first thrust leaves a zombie standing.",
+            "The bigger difference is maximum condition. A Wooden Spear tops out at 5 and the knife version at 9. A used weapon can have less left. Check the actual bar before setting out and avoid treating those numbers as a count of attacks."
+          ]
+        },
+        {
+          "heading": "Packing a spare for the walk home",
+          "paragraphs": [
+            "Suppose you set aside 4 base weight units for spare weapons. Two Wooden Spears use all 4. One spear with a knife uses 3, leaving 1. Taking one of each costs 5, so you would go over by 1.",
+            "I would take two wooden spares if I wanted a separate replacement for a friend. For a solo trip with a nearly full supply bag, I would take one sound knife spear. This comparison uses base weights before any equipment or container reductions."
+          ]
+        }
       ],
-      "bestSituations": "Controlled fights with room to space zombies out; experienced players who respect the weapon.",
-      "worstSituations": "Tight crowds and panic situations — the spacing requirement collapses and so does the spear."
+      "facts": [
+        [
+          "Grip",
+          "Two-handed"
+        ],
+        [
+          "Wooden Spear weight",
+          "2"
+        ],
+        [
+          "Knife spear weight",
+          "3"
+        ]
+      ],
+      "fieldNote": "Check the name of the finished item in the recipe preview before spending your last shaft.",
+      "related": [
+        {
+          "label": "Keep a loose Hunting Knife?",
+          "href": "/weapons/hunting-knife/"
+        },
+        {
+          "label": "Compare melee weapons",
+          "href": "/weapons/"
+        },
+        {
+          "label": "Pack a Hand Axe",
+          "href": "/weapons/hand-axe/"
+        }
+      ],
+      "lastUpdated": "2026-12-28",
+      "buildStatus": "Unmodded PC Build 42.23 item data. Recipe steps follow the Build 42.22 crafting reference.",
+      "sources": [
+        {
+          "label": "PZ Mod Wiki · Wooden Spear",
+          "url": "https://pzmodwiki.net/game/items/Base.SpearCrafted/",
+          "note": "Vanilla 42.23.0 grip, reach, weight, condition and Carve Spear recipe."
+        },
+        {
+          "label": "PZ Mod Wiki · Spear with Hunting Knife",
+          "url": "https://pzmodwiki.net/game/items/Base.SpearHuntingKnife/",
+          "note": "Vanilla 42.23.0 weapon properties and binding recipes."
+        },
+        {
+          "label": "ProjectZom · Spears",
+          "url": "https://projectzom.com/spears.html",
+          "note": "Carving inputs, binding an uncarved shaft and limits of single-hit attacks."
+        },
+        {
+          "label": "ProjectZom · Spear comparison",
+          "url": "https://projectzom.com/items/spear-with-hunting-knife.html",
+          "note": "Spear skill and both weapon rows."
+        }
+      ]
     },
     {
       "id": "baseball-bat",

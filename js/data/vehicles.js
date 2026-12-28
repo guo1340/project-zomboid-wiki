@@ -4,72 +4,70 @@
     {
       "id": "overview",
       "name": "Vehicles Overview",
-      "intro": "A working car is not just transportation. It is escape, storage, scouting, generator-hauling, and a way to abandon a doomed neighbourhood before pride turns into a bite wound.",
-      "heroAlt": "Abandoned car on a Project Zomboid road used for the vehicle survival guide",
+      "intro": "Before moving supplies into a parked car, find out whether you can start it. Check the ignition from the driver’s seat, then look at the engine light, battery and fuel gauge.",
       "seo": {
-        "title": "Vehicles Guide | Project Zomboid Survival Wiki",
-        "description": "Learn why vehicles matter in Project Zomboid, how to choose a car, manage fuel, avoid noise mistakes, and survive long-distance travel.",
-        "keywords": [
-          "project zomboid vehicles",
-          "project zomboid cars",
-          "project zomboid vehicle guide"
-        ]
+        "title": "Project Zomboid Vehicles | Will this car start and get you home?",
+        "description": "Check the ignition, matching key, battery and fuel before loading a car in Project Zomboid. Learn what a hotwired dashboard can tell you."
       },
       "sections": [
         {
-          "h": "Why Vehicles Change The Whole Run",
-          "body": "<p>New players treat cars as optional. Experienced survivors treat mobility as insurance. A working car lets you choose your fights, scout safely, haul a generator across the map, and walk away from a base that is no longer worth defending.</p><p>If the helicopter event, a migration wave, or a failed loot run ruins your area, a car lets you leave instead of trying to win a fight you never needed to have.</p>"
+          "h": "A key in your pocket and an empty ignition",
+          "body": "<p>Each key belongs to a particular vehicle. If you can get inside, check the ignition and the glove box for this car’s key. A key from another car of the same model will not help.</p><p>If you see wires in the key slot, check the engine indicator. The wires mean someone has already hotwired the car. They stay visible with the engine off, so look for a green engine light before assuming it is running. With default PC controls, try <strong>W</strong> to start a car with its key available or the ignition already hotwired.</p>"
         },
         {
-          "h": "What Makes A Good Vehicle",
-          "list": [
-            "Enough cargo space for real loot runs",
-            "Decent engine condition",
-            "Usable tyres",
-            "Enough fuel to move immediately",
-            "Windows and doors that are not already ruined",
-            "Trunk capacity for a generator or base supplies"
-          ],
-          "body": "<p>Avoid cars boxed in by wrecks, cars surrounded by zombies, cars with terrible engine condition, and cars that would need loud repairs in an unsafe area before they will even move.</p>"
+          "h": "The car still will not start",
+          "body": "<p>Read the fuel gauge. If the tank is empty, plan a fuel run. If the gauge shows fuel, check whether a battery is installed and how much charge it holds in Vehicle Mechanics. A battery in good condition can still be flat.</p><p>If you bring a replacement, match the vehicle class. A sports battery will not fit a standard car. If fuel and battery checks pass, inspect the engine before spending time on another battery.</p>"
         },
         {
-          "h": "Beginner Mistakes",
-          "list": [
-            "Starting the engine in a dense area with no planned exit",
-            "Attracting a crowd with engine noise or an accidental horn",
-            "Driving too fast through wreck-strewn roads",
-            "Relying on a single vehicle with no spare parts",
-            "Forgetting that bad tyres turn an escape into a crash"
-          ],
-          "body": "<p>Almost every early vehicle disaster is one of these. None of them are bad luck.</p>"
-        },
-        {
-          "h": "Long-Term Survival Value",
-          "body": "<p>Cars matter more as the run goes on. Long-distance loot runs, generator transport, spare-part hunting, fuel storage and safe map movement all depend on mobility. A survivor with a working vehicle network has options. A survivor stuck on foot has problems.</p>"
+          "h": "Which car would you load?",
+          "body": "<p>Imagine a van with the key in the glove box and a flat battery beside a smaller car that starts and has fuel. If you need to leave now, take the smaller car and pack the essentials first. Mark the van’s location and battery class so you can return with a matching charged battery.</p><p>Before committing to the trip, check that you can drive out of the parking space and turn around. If the only exit is blocked, keep your supplies with you until you have another way out.</p>"
         }
       ],
       "related": [
         {
-          "href": "/skills/mechanics",
-          "label": "Mechanics Skill"
+          "label": "No matching key",
+          "href": "/vehicles/how-to-hotwire-cars/"
         },
         {
-          "href": "/vehicles/how-to-hotwire-cars",
-          "label": "How To Hotwire Cars"
+          "label": "Check the battery",
+          "href": "/vehicles/vehicle-maintenance/"
         },
         {
-          "href": "/vehicles/fuel-guide",
-          "label": "Fuel Guide"
+          "label": "Bring fuel to the car",
+          "href": "/vehicles/fuel-guide/"
         },
         {
-          "href": "/guides/first-week",
-          "label": "Surviving The First Week"
+          "label": "Recover a stranded vehicle",
+          "href": "/vehicles/towing-guide/"
         }
       ],
       "sources": [
-        "steamStore",
-        "pzwiki"
-      ]
+        {
+          "label": "PZwiki · Car Key",
+          "url": "https://pzwiki.net/wiki/Car_Key",
+          "note": "Vehicle-specific keys, ignition and glove box locations."
+        },
+        {
+          "label": "PZwiki · Vehicle",
+          "url": "https://pzwiki.net/wiki/Vehicle",
+          "note": "Dashboard indicators, fuel gauge, hotwiring, pump position and towing menu."
+        },
+        {
+          "label": "PZwiki · Car Battery",
+          "url": "https://pzwiki.net/wiki/Car_Battery",
+          "note": "Charge, condition, vehicle class and power use when parked."
+        },
+        {
+          "label": "ProjectZom · Vehicles and Mechanics",
+          "url": "https://projectzom.com/vehicles.html",
+          "note": "Build 42 key locations, ignition, dashboard and parts inspection."
+        }
+      ],
+      "hideHero": true,
+      "survivorTip": "Switch off the headlights and radio when you park. They can drain the battery while the engine is off.",
+      "sidebarTip": "If you leave a car for later, write down where it is and which part or supply you need to bring back.",
+      "lastUpdated": "2026-12-28",
+      "buildStatus": "PC Build 42, default controls. Dashboard and key references cover earlier Build 42 releases. Check your active controls if you have rebound the keys."
     },
     {
       "id": "how-to-hotwire-cars",
@@ -549,5 +547,35 @@
       ],
       "modNote": "Two ordinary cars, single-player and default controls. Menu steps use the 42.22 game scripts and 42.16 vehicle reference. Server settings, wrecks and mods are outside this example."
     }
-  ]
+  ],
+  "vehicleDirectory": {
+    "lastUpdated": "2026-12-28",
+    "buildStatus": "Project Zomboid on PC, Build 42. Check each guide for its menu version.",
+    "sidebarTip": "Write down what you saw on the dashboard before walking back to base for parts.",
+    "cards": {
+      "overview": "You found a parked car. Read the dashboard and decide whether to load it or keep looking.",
+      "how-to-hotwire-cars": "No key fits. Check the driver’s seat menu and skill requirements in Build 42.22.",
+      "best-vehicles": "You have a choice of cars. Compare the space you need for a supply trip with the room you have to turn.",
+      "vehicle-maintenance": "The car has fuel. Check battery charge, engine readings and tire pressure before collecting parts.",
+      "fuel-guide": "A pump fills your can but the car has no refuel option. Find the cap side and check the distance.",
+      "towing-guide": "You have a second car. Check where to stand to connect the vehicles and how to detach them."
+    },
+    "sources": [
+      {
+        "label": "PZwiki · Vehicle",
+        "url": "https://pzwiki.net/wiki/Vehicle",
+        "note": "Dashboard indicators, fuel gauge, hotwiring, pump position and towing menu."
+      },
+      {
+        "label": "PZwiki · Car Battery",
+        "url": "https://pzwiki.net/wiki/Car_Battery",
+        "note": "Charge, condition, vehicle class and power use when parked."
+      },
+      {
+        "label": "ProjectZom · Vehicles and Mechanics",
+        "url": "https://projectzom.com/vehicles.html",
+        "note": "Build 42 key locations, ignition, dashboard and parts inspection."
+      }
+    ]
+  }
 });})();
