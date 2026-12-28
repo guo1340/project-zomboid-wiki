@@ -5,73 +5,70 @@
       "id": "overview",
       "name": "Multiplayer Overview",
       "intro": "Solo Project Zomboid is about discipline. Multiplayer is about coordination. The zombies are still dangerous, but other players create the real complexity: shared loot, noisy plans, base trust, vehicles and different risk tolerance.",
-      "heroAlt": "A group of Project Zomboid survivors representing the multiplayer guide",
+      "heroAlt": "A car and several figures outside a large warehouse.",
       "seo": {
-        "title": "Multiplayer Guide | Project Zomboid Survival Wiki",
-        "description": "Learn how Project Zomboid multiplayer changes survival, base building, loot, vehicles, PvP, co-op roles, and server settings.",
+        "title": "Project Zomboid Multiplayer | Hosting, joining and access checks",
+        "description": "Choose split screen, a Steam invitation or an existing Project Zomboid server. Diagnose a missing listing, account rejection or mismatched build.",
         "keywords": [
-          "project zomboid multiplayer",
-          "project zomboid co-op",
-          "project zomboid server guide"
+          "Project Zomboid multiplayer",
+          "Multiplayer Overview"
         ]
       },
       "sections": [
         {
-          "h": "Multiplayer Changes The Game Completely",
-          "body": "<p>A group can survive far longer than one player — but only if it behaves like a group. More people means more noise, more food eaten, more mistakes, and more chances that someone opens the wrong door at the wrong time.</p>"
+          "h": "Two friends starting a private game",
+          "body": "<p>Choose <strong>Host</strong> from the main menu. Once the host is in the game, open the Escape menu and choose <strong>Invite Friends</strong>. Ask the other player to accept the Steam invitation and confirm they can enter before the group starts adding mods.</p><p>If your group already has a dedicated server, use its browser entry or the address and port supplied by the operator. Starting another hosted game would put your friends in a different session.</p>"
         },
         {
-          "h": "What Multiplayer Adds",
-          "list": [
-            "Shared base logistics",
-            "Group combat",
-            "Role specialisation",
-            "Loot disputes",
-            "Server rules",
-            "PvP risk",
-            "Safehouse politics",
-            "Mod compatibility problems"
-          ]
+          "h": "Identify where the join failed",
+          "body": "<p><strong>Missing from the list.</strong> Ask whether the host lists the server publicly. With <code>Public=false</code>, get the connection details privately. A blank browser alone tells you little about that particular world.</p><p><strong>Password accepted but account rejected.</strong> A join password and an approved account are separate checks. If the operator uses <code>Open=false</code>, ask them to confirm your server username is on the approved roster. Keep your password to yourself.</p><p><strong>Version mismatch.</strong> Compare the complete game build shown by each player with the server build. Two players saying “Build 42” may still be on different updates.</p>"
         },
         {
-          "h": "Good Group Roles",
-          "list": [
-            "Driver / scout",
-            "Carpenter / base builder",
-            "Mechanic",
-            "Medic",
-            "Cook / farmer",
-            "Combat escort",
-            "Loot organiser"
-          ]
-        },
-        {
-          "h": "Beginner Mistake",
-          "mistake": "Do not let everyone loot randomly. A group without roles becomes five people filling bags with junk while nobody brings tools, fuel or medical supplies."
+          "h": "When only the modded group gets stuck",
+          "body": "<p>Suppose a fresh, unmodded game works for both friends but their usual world fails to load after an update. Save a backup and compare the enabled mods and their versions on a separate test copy. A successful clean join gives you a starting point. It cannot identify a particular mod as the cause.</p><p>The Indie Stone tested 42.23 with unmodded 42.22 saves. If you are bringing a modded world forward, check the authors’ update notes before asking the host to replace the live save.</p>"
         }
       ],
       "related": [
         {
-          "href": "/multiplayer/co-op-survival",
-          "label": "Co-op Survival Guide"
+          "label": "Meet a teammate in the world",
+          "href": "/multiplayer/co-op-survival/"
         },
         {
-          "href": "/multiplayer/best-server-settings",
-          "label": "Best Server Settings"
+          "label": "Configure a private server",
+          "href": "/multiplayer/best-server-settings/"
         },
         {
-          "href": "/mods/best-multiplayer-mods",
-          "label": "Best Multiplayer Mods"
-        },
-        {
-          "href": "/guides/how-infection-works",
-          "label": "How Infection Works"
+          "label": "Back up an existing world",
+          "href": "/multiplayer/server-admin-tips/"
         }
       ],
       "sources": [
-        "steamStore",
-        "indieStoneForums"
-      ]
+        {
+          "label": "Steam · Project Zomboid",
+          "url": "https://store.steampowered.com/app/108600/Project_Zomboid/",
+          "note": "Online and split-screen co-op."
+        },
+        {
+          "label": "ProjectZom · Build 42.21 multiplayer",
+          "url": "https://projectzom.com/multiplayer.html",
+          "note": "Steam invitations, server address, port and matching builds."
+        },
+        {
+          "label": "HytHost · Build 42 settings",
+          "url": "https://hythost.com/guides/project-zomboid-server-settings",
+          "note": "Public listings, join passwords and approved accounts."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "Server browser changes and the limits of save testing."
+        }
+      ],
+      "opening": "Sharing a PC? Try split screen. Playing on separate PCs for one evening? Have one friend host and send a Steam invitation. Joining an existing community? Get its server details and access rules first.",
+      "survivorTip": "Ask a friend who joined successfully to read out the server name and full game version before changing your installation.",
+      "sidebarTip": "For a useful help request, include the exact error and whether it appeared before or after the account prompt.",
+      "buildStatus": "PC Build 42. Steam invitations follow the 42.21 guide. The save example covers 42.22 to 42.23.",
+      "lastUpdated": "2026-12-28"
     },
     {
       "id": "best-server-settings",
@@ -229,59 +226,70 @@
       "id": "pvp-guide",
       "name": "PvP Guide",
       "intro": "Project Zomboid PvP is less about clean duels and more about information, positioning, sound and preparation. The person who sees first usually controls the fight.",
-      "heroAlt": "A tense Project Zomboid PvP standoff between survivors",
+      "heroAlt": "Several characters gathered in a wooden room with furniture and scattered objects.",
       "seo": {
-        "title": "PvP Guide | Project Zomboid Survival Wiki",
-        "description": "Learn the basics of Project Zomboid PvP, including risk management, safehouses, ambushes, vehicle danger, and server etiquette.",
+        "title": "Project Zomboid PvP Guide | Safety toggles and server rules",
+        "description": "Check server PvP, individual safety, skull visibility and the controller shortcut in Project Zomboid. Work through a duel request before taking a shot.",
         "keywords": [
-          "project zomboid pvp",
-          "project zomboid multiplayer pvp",
-          "project zomboid pvp guide"
+          "Project Zomboid multiplayer",
+          "PvP Guide"
         ]
       },
       "sections": [
         {
-          "h": "PvP Is Not Fair, And That Is The Point",
-          "body": "<p>Do not expect honourable showdowns. Knox PvP rewards the survivor who scouted, who heard the footsteps first, who chose the ground. If a fight feels fair, you probably walked into someone else’s ambush.</p>"
+          "h": "Read the server settings in order",
+          "body": "<p><strong>PVP</strong> controls player combat at the server level. If the host set <code>PVP=false</code>, changing your personal safety setting is no way to start a duel.</p><p><strong>SafetySystem</strong> lets players switch their own safety when the server allows PvP. Ask the host whether that system is enabled before relying on a toggle.</p><p><strong>ShowSafety</strong> controls whether players can see a skull marking someone with safety off. If the host hides that indicator, an unmarked stranger could still have safety off.</p>"
         },
         {
-          "h": "PvP Survival Principles",
-          "list": [
-            "Never reveal your main base casually",
-            "Avoid predictable routes",
-            "Do not drive directly home after a conflict",
-            "Keep backup supplies away from your main base",
-            "Assume gunshots attract both players and zombies",
-            "Use darkness, buildings and trees deliberately"
-          ]
+          "h": "Why a switch can feel unresponsive",
+          "body": "<p>Build 42.23 added a PvP toggle to the controller’s Back button menu. If the setting seems slow to change, ask about two different timers. <code>SafetyToggleTimer</code> governs the transition. <code>SafetyCooldownTimer</code> governs the wait before another switch.</p><p>Check the actual configuration before planning a practice session. Ask the host to help verify the indicator with a willing partner somewhere approved for testing. Keep weapons lowered while checking.</p>"
         },
         {
-          "h": "Safehouse Thinking",
-          "body": "<p>A safehouse is not safe if everyone knows where it is. Real security comes from secrecy, escape routes, storage discipline and not leaving an obvious vehicle trail leading to your door.</p>"
-        },
-        {
-          "h": "Beginner Mistake",
-          "mistake": "Do not treat PvP like a shooter. A loud victory can still kill you when the zombies the gunfire summoned arrive a minute later."
+          "h": "A duel request outside a trading post",
+          "body": "<p>Imagine a server that permits combat only at an arena. Another player challenges you at the trading post and their skull is visible. The indicator describes a setting. It tells you nothing about whether the trading post is inside the arena.</p><p>Decline until you have confirmed the boundary and agreed on a stopping signal. If a fight crosses it, stop and report the location, approximate time and rule in question to the moderator.</p>"
         }
       ],
       "related": [
         {
-          "href": "/multiplayer/best-server-settings",
-          "label": "Best Server Settings"
+          "label": "Check multiplayer etiquette",
+          "href": "/multiplayer/multiplayer-etiquette/"
         },
         {
-          "href": "/multiplayer/multiplayer-etiquette",
-          "label": "Multiplayer Etiquette"
+          "label": "Set up a co-op server",
+          "href": "/multiplayer/best-server-settings/"
         },
         {
-          "href": "/multiplayer/server-admin-tips",
-          "label": "Server Admin Tips"
+          "label": "Troubleshoot a server",
+          "href": "/multiplayer/server-admin-tips/"
         }
       ],
       "sources": [
-        "steamStore",
-        "indieStoneForums"
-      ]
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "Controller Back menu change."
+        },
+        {
+          "label": "PZwiki · Server settings",
+          "url": "https://pzwiki.net/wiki/Server_settings",
+          "note": "Earlier configuration reference for safety, skull visibility and the two timer names."
+        },
+        {
+          "label": "ProjectZom · Build 42.21 multiplayer",
+          "url": "https://projectzom.com/multiplayer.html",
+          "note": "Personal safety and cooldown behavior in Build 42.21."
+        },
+        {
+          "label": "HytHost · Build 42 settings",
+          "url": "https://hythost.com/guides/project-zomboid-server-settings",
+          "note": "Build 42 server PvP option."
+        }
+      ],
+      "opening": "Before accepting a duel, check whether the server allows player combat, whether its safety system is active and whether the local rules allow fighting at that location.",
+      "survivorTip": "Before a practice fight, agree on what happens to dropped gear and who will call a stop.",
+      "sidebarTip": "When reporting a missing toggle, include the game build, input device and what the host said about the safety system.",
+      "buildStatus": "PC Build 42.23 controller change. Check the active server for safety settings. The arena rule is hypothetical.",
+      "lastUpdated": "2026-12-28"
     },
     {
       "id": "server-admin-tips",
@@ -360,57 +368,65 @@
       "id": "multiplayer-etiquette",
       "name": "Multiplayer Etiquette",
       "intro": "Most multiplayer problems start with expectations, not malice. Players fight because nobody agreed on loot, vehicles, guns or base rules.",
-      "heroAlt": "Project Zomboid survivors sharing a safehouse, representing multiplayer etiquette",
+      "heroAlt": "Zombies climbing a white fence beside garden plots and a house.",
       "seo": {
-        "title": "Multiplayer Etiquette | Project Zomboid Survival Wiki",
-        "description": "Learn basic Project Zomboid multiplayer etiquette for loot sharing, vehicles, safehouses, voice chat, PvP, and group survival.",
+        "title": "Project Zomboid Multiplayer Etiquette | Shared gear and chat",
+        "description": "Decide who can take safehouse supplies, agree on a car handoff and choose a chat channel before giving directions in Project Zomboid.",
         "keywords": [
-          "project zomboid multiplayer etiquette",
-          "project zomboid server rules",
-          "project zomboid co-op rules"
+          "Project Zomboid multiplayer",
+          "Multiplayer Etiquette"
         ]
       },
       "sections": [
         {
-          "h": "The Zombies Are Not The Only Threat",
-          "body": "<p>On a server, the most common run-ending threat is not a horde — it is a misunderstanding. Someone took the wrong car, emptied the wrong container, or fired a gun nobody agreed to fire.</p>"
+          "h": "A visitor can reach the medical crate",
+          "body": "<p>A safehouse can have separate rules for entry and taking items. A host might let visitors through the door while restricting what they can remove. Even if both actions work, ask the residents which shelves guests can use.</p><p>Try a specific request. “May I take the bandages by the sink, or are those for the clinic?” If nobody answers, leave the crate alone. For a group base, agree on one shelf for visitors and a separate place for supplies reserved for the next trip.</p>"
         },
         {
-          "h": "Basic Etiquette",
-          "list": [
-            "Ask before taking rare tools",
-            "Do not move someone else’s car without telling them",
-            "Do not fire guns near base without warning",
-            "Label containers clearly",
-            "Replace fuel if you use shared vehicles",
-            "Do not lead hordes home",
-            "Announce bites honestly",
-            "Respect safehouse boundaries"
-          ]
+          "h": "Choose who hears the directions",
+          "body": "<p>Check the chat destination before sending a location. Where enabled, <code>/all</code> reaches the server, <code>/f</code> reaches your faction and <code>/sh</code> reaches people who share your safehouse. A guest waiting outside may miss a message sent to the household.</p><p>For one visitor, try <code>/w</code> followed by their username and a short message. Ask them to confirm a public landmark before giving further directions. If the server disables that channel, use an agreed alternative.</p>"
         },
         {
-          "h": "Group Survival Rule",
-          "body": "<p>If your action creates risk for the group, communicate before doing it. That single habit prevents the large majority of server conflict.</p>"
+          "h": "Leave a handoff for the next driver",
+          "body": "<p>Suppose the group truck is due back for a supply run. Before leaving, name the driver, the pickup point and the return time. Say whether you mean the game clock or a real time zone.</p><p>On return, report where you parked, where you left the key and whether the next driver needs fuel. If the road home is blocked, send the new pickup point to the waiting driver before logging off.</p>"
         }
       ],
       "related": [
         {
-          "href": "/multiplayer/co-op-survival",
-          "label": "Co-op Survival Guide"
+          "label": "Check safehouse membership",
+          "href": "/multiplayer/co-op-survival/"
         },
         {
-          "href": "/multiplayer/overview",
-          "label": "Multiplayer Overview"
+          "label": "Agree on combat rules",
+          "href": "/multiplayer/pvp-guide/"
         },
         {
-          "href": "/multiplayer/server-admin-tips",
-          "label": "Server Admin Tips"
+          "label": "Check host settings",
+          "href": "/multiplayer/best-server-settings/"
         }
       ],
       "sources": [
-        "steamStore",
-        "indieStoneForums"
-      ]
+        {
+          "label": "PZwiki · Server settings",
+          "url": "https://pzwiki.net/wiki/Server_settings",
+          "note": "Earlier configuration reference for chat streams, safehouse entry and loot permissions."
+        },
+        {
+          "label": "ProjectZom · Build 42.21 multiplayer",
+          "url": "https://projectzom.com/multiplayer.html",
+          "note": "Build 42 channel audiences and separate access settings."
+        },
+        {
+          "label": "HytHost · Build 42 settings",
+          "url": "https://hythost.com/guides/project-zomboid-server-settings",
+          "note": "Build 42 safehouse entry and server-wide chat options."
+        }
+      ],
+      "opening": "Ask which supplies are communal before you empty a crate or borrow a vehicle. A server may let you take something the group has set aside for a specific job.",
+      "survivorTip": "If you took an item by mistake, name the item and the shelf when you return it. Someone may already be looking for it.",
+      "sidebarTip": "Ask the owner before moving a parked car, even if you have access to its key.",
+      "buildStatus": "PC Build 42. Channel examples follow the 42.21 reference. The shelf and vehicle agreements are suggested house rules.",
+      "lastUpdated": "2026-12-28"
     }
   ]
 });})();
