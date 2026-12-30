@@ -409,6 +409,7 @@
         <h1>${esc(p.title)}</h1>
         <div class="breadcrumb">Home / ${esc(p.title)}</div>
         ${p.body}
+        ${p.sources ? sourceNotes(p, true) : ''}
       </div>
       ${adSlot('in-article')}
     `;
@@ -430,11 +431,19 @@
       <div class="page">
         <h1>Survival Guides</h1>
         <div class="breadcrumb">Home / Survival Guides</div>
-        <p>Start with a first-night shelter. Before your next loot run, check what to carry and how to prepare for water and power shutoffs.</p>
-        <h3>Beginner Guides</h3>
+        <p>Choose the problem you need to solve before leaving home. A bite, a blocked doorway and a fridge without power each call for a different plan.</p>
+        <h2>Beginner Guides</h2>
         <div class="cards">${beginner.map(cardFor).join('')}</div>
-        <h3>Advanced Survival</h3>
+        <h2>Advanced Survival</h2>
         <div class="cards">${advanced.map(cardFor).join('')}</div>
+        <h2>The lights went out. Which guide comes first?</h2>
+        <p>Check the kitchen before choosing a destination. A refrigerator needs power. A nearby running generator can supply it. Check the tap separately, since water has its own shutoff setting.</p>
+        <ul>
+          <li><strong>Cold food at risk, drinking water packed.</strong> Open the first week guide and check your cooling plan. I would postpone a long trip until I knew how long I could leave the fridge.</li>
+          <li><strong>Cooling covered, drinking water running low.</strong> Start with long-term survival. Mark a water cooler or well before choosing the route for your next trip.</li>
+          <li><strong>Both in doubt.</strong> Check what you can drink and eat at home first. I would set aside a return supply before carrying a heavy load out of town.</li>
+        </ul>
+        ${sourceNotes(D.survivalDirectory, true)}
       </div>
       ${adSlot('in-article')}
     `;
@@ -1181,14 +1190,20 @@
       <div class="page">
         <h1>Multiplayer</h1>
         <div class="breadcrumb">Home / Multiplayer</div>
-        <p>Surviving alongside other people is a different game. These guides cover server configuration and the social rules that keep a community alive.</p>
+        <p>If a friend cannot join, ask the host to check the player limit. If your friend is already online but missing from the map, check MapRemotePlayerVisibility before sending another invite.</p>
         <div class="cards">
           ${D.multiplayer.map((mp) => `
             <a class="card" href="/multiplayer/${esc(mp.id)}/">
               <h4>${esc(mp.name)}</h4>
-              <p>${esc(mp.intro)}</p>
+              <p>${esc(D.multiplayerDirectory.cards[mp.id] || mp.intro)}</p>
             </a>`).join('')}
         </div>
+        <h2>Can the last friend get in?</h2>
+        <p>Suppose MaxPlayers is 4 and three regular players are online. One more regular player fits. If two friends want to join, you need a fifth place or someone must leave. This example counts regular players only.</p>
+        <p>For a short break, check PauseEmpty. With it enabled, the server clock stops once everyone logs out. If one friend stays connected at the base, the server is still occupied.</p>
+        <h2>Check PvP before a practice fight</h2>
+        <p>Ask the host about PVP and SafetySystem before trying the personal toggle. Build 42.23 added that toggle to the controller’s Back menu. Agree on a place to practise and get everyone’s consent first.</p>
+        ${sourceNotes(D.multiplayerDirectory, true)}
       </div>
       ${adSlot('in-article')}
     `;

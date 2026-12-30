@@ -313,7 +313,10 @@ function sitemapFreq(route) {
 
 function routeLastmod(route) {
   if (["/skills", "/weapons"].includes(route)) return "2026-12-27";
-  if (["/mods", "/multiplayer"].includes(route)) return "2026-12-26";
+  if (route === "/mods") return "2026-12-26";
+  if (route === "/multiplayer") return D.multiplayerDirectory.lastUpdated;
+  if (route === "/getting-started") return D.pages["getting-started"].lastUpdated;
+  if (route === "/guides") return D.survivalDirectory.lastUpdated;
   for (const section of ["mods", "weapons"]) {
     const entry = D[section].find(item => route === "/" + section + "/" + item.id);
     if (entry && entry.lastUpdated) return entry.lastUpdated;
@@ -327,7 +330,7 @@ function routeLastmod(route) {
   const buildTopic = D.build42.find((b) => route === "/build42/" + b.id);
   if (buildTopic && buildTopic.lastUpdated) return buildTopic.lastUpdated;
   if (route === '/privacy-policy' || route === '/about') return '2026-12-28';
-  if (route === '/' || route === '/guides' || route === '/guides/surviving-winter') return '2026-12-18';
+  if (route === '/' || route === '/guides/surviving-winter') return '2026-12-18';
   if (route === "/occupations") return D.occupationDirectory.lastUpdated;
   const occupation = D.occupations.find((o) => route === "/occupations/" + o.id);
   if (occupation && occupation.lastUpdated) return occupation.lastUpdated;

@@ -95,7 +95,9 @@
     const mapGuide = (D.maps || []).find((m) => route === '/maps/' + m.id);
     const buildGuide = (D.build42 || []).find((b) => route === '/build42/' + b.id);
     const skill = (D.skills || []).find((s) => route === '/skills/' + s.id);
-    const specific = route === '/vehicles' ? D.vehicleDirectory :
+    const specific = route === '/getting-started' ? D.pages['getting-started'] :
+      route === '/guides' ? D.survivalDirectory : route === '/multiplayer' ? D.multiplayerDirectory :
+      route === '/vehicles' ? D.vehicleDirectory :
       route === '/weapons' ? D.weaponDirectory : route === '/traits' ? D.traitDirectory : route === '/mods' ? D.modDirectory :
       (D.occupations || []).find(o => route === '/occupations/' + o.id) ||
       (D.mods || []).find(m => route === '/mods/' + m.id);

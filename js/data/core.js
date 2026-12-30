@@ -126,10 +126,67 @@
       "source": "build4220"
     }
   ],
+  "multiplayerDirectory": {
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Build 42 on PC. The host can change these settings. The controller example applies to 42.23.",
+      "sidebarTip": "Ask for the server name and a meeting place before joining. A street corner and the colour of the building are more useful than “near my house”.",
+      "sources": [
+        {
+          "label": "PZwiki · Server settings",
+          "url": "https://pzwiki.net/wiki/Server_settings",
+          "note": "Player limits, map visibility, empty-server pause and PvP controls."
+        },
+        {
+          "label": "The Indie Stone · Build 42.23",
+          "url": "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+          "note": "PvP toggle in the controller Back menu."
+        }
+      ],
+      "cards": {
+        "overview": "Start here if you cannot join. Check the game version, server address and account details.",
+        "best-server-settings": "Hosting for friends? Choose who can join and what happens when everyone logs out.",
+        "co-op-survival": "Both online but separated? Agree where to meet and how to divide the first supply run.",
+        "pvp-guide": "Check whether players can harm each other and how the safety controls work.",
+        "server-admin-tips": "Keeping a server running? Plan access, rules and maintenance before inviting players.",
+        "multiplayer-etiquette": "Agree who can use a parked car, empty a shared cupboard or take supplies on a trip."
+      }
+    },
+  "survivalDirectory": {
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Build 42 on PC. Check your own sandbox settings for shutoff timing.",
+      "sidebarTip": "Keep a list of the sinks you have checked and the fuel reading you saw before leaving. Cross off supplies as you use them.",
+      "sources": [
+        {
+          "label": "PZwiki · Water",
+          "url": "https://pzwiki.net/wiki/Water",
+          "note": "Tap access, shutoff and alternative water sources."
+        },
+        {
+          "label": "PZwiki · Electricity",
+          "url": "https://pzwiki.net/wiki/Electricity",
+          "note": "Power loss, refrigeration and the effect of nearby generators."
+        }
+      ]
+    },
   "pages": {
     "getting-started": {
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Build 42 on PC. Default keyboard and mouse controls on foot.",
+      "sidebarTip": "Check which side of the window you are on before acting. Leave room to step back into the house.",
+      "sources": [
+        {
+          "label": "PZwiki · Controls",
+          "url": "https://pzwiki.net/wiki/Controls",
+          "note": "Crouch, context menu, tap and hold interactions, curtain control and shove."
+        },
+        {
+          "label": "PZwiki · Window",
+          "url": "https://pzwiki.net/wiki/Window",
+          "note": "Windows as routes through a wall."
+        }
+      ],
       "title": "Getting Started",
-      "body": "\n        <p>Project Zomboid is a survival game with one famous tagline: <em>this is how you died</em>. It is not a game you win. It is a game you survive, for as long as your discipline holds out. This wiki is built around that reality.</p>\n        <h3>The survival mindset</h3>\n        <p>Most beginner deaths are not bad luck. They are predictable consequences of moving too fast, fighting in bad positions, or staying somewhere too long. The survivors who last are not the bravest — they are the most patient.</p>\n        <h3>Your first hour</h3>\n        <ol>\n          <li>Find a melee weapon. Anything beats bare hands.</li>\n          <li>Grab a bag and a water container.</li>\n          <li>Locate a quiet house with two exits to use as a temporary base.</li>\n          <li>Learn the shove-and-stomp combat rhythm on isolated zombies.</li>\n          <li>Note which direction zombie density increases — and avoid it.</li>\n        </ol>\n        <div class=\"callout\">The goal of your first day is not progress. It is to still be alive, calm, and informed when night falls.</div>\n        <h3>Where to read next</h3>\n        <p>Start with the <a href=\"/guides/first-day-survival\">First Day Survival Guide</a>, then <a href=\"/guides/how-infection-works\">How Infection Actually Works</a>, then <a href=\"/guides/first-week\">How To Survive The First Week</a>. After that, the <a href=\"/traits\">Traits</a> and <a href=\"/occupations\">Occupations</a> sections will help you build a stronger survivor next time.</p>\n      "
+      "body": "\n        <p>Before leaving your first house, try the controls at a window with curtains. A short press, a held key and a key combination can do three different things in the same spot.</p>\n        <h2>Your first minute at the window</h2>\n        <ol>\n          <li>Face the window from inside. Right-click it to see which actions are available. If you only want to look outside, open the curtains with <strong>Shift + E</strong>.</li>\n          <li>If you want to open the window itself, tap <strong>E</strong> once. Check the result. Repeated quick taps can make your survivor smash the glass with an arm.</li>\n          <li>Hold <strong>E</strong> at an open window to climb through. Try this only when you have checked the landing. For a practice run, stay inside and close the curtains again.</li>\n        </ol>\n        <h2>When something moves outside</h2>\n        <p>Suppose a zombie walks past the window you meant to use. I would close the curtains, press <strong>C</strong> to crouch and check a different exit. Crouching reduces noise and visibility. You can still be seen.</p>\n        <p>If a zombie gets close, face it before pressing <strong>Space</strong> for a shove or stomp. Leave room behind you to retreat. If the room is crowded, I would use the other exit.</p>\n        <h2>Choose your next step</h2>\n        <p>For a place to sleep, follow the <a href=\"/guides/first-day-survival/\">first day guide</a>. If you have a wound, check <a href=\"/guides/how-infection-works/\">how Knox infection works</a>. Once the house is quiet, use the <a href=\"/guides/first-week/\">first week plan</a> to prepare for utility shutoffs.</p>\n        <p>On your next character, compare <a href=\"/occupations/\">occupations</a> before spending the remaining points on <a href=\"/traits/\">traits</a>.</p>"
     }
   },
   "sources": [

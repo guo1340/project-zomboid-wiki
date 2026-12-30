@@ -6,22 +6,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- pzw:head -->
     <title>Multiplayer | Project Zomboid Survival Wiki</title>
-    <meta name="description" content="Project Zomboid multiplayer guides — server settings, co-op survival, PvP, server administration and etiquette." />
+    <meta name="description" content="Find a Project Zomboid server setting, check player slots or locate a friend in co-op. Compare PvP controls, server administration and etiquette." />
     <meta name="keywords" content="project zomboid, project zomboid multiplayer" />
     <link rel="canonical" href="https://project-zomboid.gamewikihub.com/multiplayer/" />
     <meta property="og:site_name" content="Project Zomboid Survival Wiki" />
     <meta property="og:title" content="Multiplayer | Project Zomboid Survival Wiki" />
-    <meta property="og:description" content="Project Zomboid multiplayer guides — server settings, co-op survival, PvP, server administration and etiquette." />
+    <meta property="og:description" content="Find a Project Zomboid server setting, check player slots or locate a friend in co-op. Compare PvP controls, server administration and etiquette." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://project-zomboid.gamewikihub.com/multiplayer/" />
     <meta property="og:image" content="https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Multiplayer | Project Zomboid Survival Wiki" />
-    <meta name="twitter:description" content="Project Zomboid multiplayer guides — server settings, co-op survival, PvP, server administration and etiquette." />
+    <meta name="twitter:description" content="Find a Project Zomboid server setting, check player slots or locate a friend in co-op. Compare PvP controls, server administration and etiquette." />
     <meta name="twitter:image" content="https://project-zomboid.gamewikihub.com/assets/images/og/default-og.jpg" />
     <!-- /pzw:head -->
     <!-- pzw:jsonld -->
-    <script type="application/ld+json" id="pzw-jsonld">{"@context":"https://schema.org","@type":"CollectionPage","name":"Multiplayer | Project Zomboid Survival Wiki","description":"Project Zomboid multiplayer guides — server settings, co-op survival, PvP, server administration and etiquette.","url":"https://project-zomboid.gamewikihub.com/multiplayer/","isPartOf":{"@type":"WebSite","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"},"publisher":{"@type":"Organization","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"}}</script>
+    <script type="application/ld+json" id="pzw-jsonld">{"@context":"https://schema.org","@type":"CollectionPage","name":"Multiplayer | Project Zomboid Survival Wiki","description":"Find a Project Zomboid server setting, check player slots or locate a friend in co-op. Compare PvP controls, server administration and etiquette.","url":"https://project-zomboid.gamewikihub.com/multiplayer/","isPartOf":{"@type":"WebSite","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"},"publisher":{"@type":"Organization","name":"Project Zomboid Survival Wiki","url":"https://project-zomboid.gamewikihub.com"}}</script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -162,34 +162,50 @@
       <div class="page">
         <h1>Multiplayer</h1>
         <div class="breadcrumb">Home / Multiplayer</div>
-        <p>Surviving alongside other people is a different game. These guides cover server configuration and the social rules that keep a community alive.</p>
+        <p>If a friend cannot join, ask the host to check the player limit. If your friend is already online but missing from the map, check MapRemotePlayerVisibility before sending another invite.</p>
         <div class="cards">
 
             <a class="card" href="/multiplayer/overview/">
               <h4>Multiplayer Overview</h4>
-              <p>Solo Project Zomboid is about discipline. Multiplayer is about coordination. The zombies are still dangerous, but other players create the real complexity: shared loot, noisy plans, base trust, vehicles and different risk tolerance.</p>
+              <p>Start here if you cannot join. Check the game version, server address and account details.</p>
             </a>
             <a class="card" href="/multiplayer/best-server-settings/">
               <h4>Best Server Settings for Co-op</h4>
-              <p>Set up a private four-player game, decide when time should stop and diagnose a server that ignores your changes.</p>
+              <p>Hosting for friends? Choose who can join and what happens when everyone logs out.</p>
             </a>
             <a class="card" href="/multiplayer/co-op-survival/">
               <h4>Co-op Survival Guide</h4>
-              <p>If your friend disappears from the map, check the server’s player visibility setting. Agree on a meeting point you can both find without a marker.</p>
+              <p>Both online but separated? Agree where to meet and how to divide the first supply run.</p>
             </a>
             <a class="card" href="/multiplayer/pvp-guide/">
               <h4>PvP Guide</h4>
-              <p>Project Zomboid PvP is less about clean duels and more about information, positioning, sound and preparation. The person who sees first usually controls the fight.</p>
+              <p>Check whether players can harm each other and how the safety controls work.</p>
             </a>
             <a class="card" href="/multiplayer/server-admin-tips/">
               <h4>Server Admin Tips</h4>
-              <p>A good admin does not just ban griefers. A good admin prevents confusion before it becomes drama.</p>
+              <p>Keeping a server running? Plan access, rules and maintenance before inviting players.</p>
             </a>
             <a class="card" href="/multiplayer/multiplayer-etiquette/">
               <h4>Multiplayer Etiquette</h4>
-              <p>Most multiplayer problems start with expectations, not malice. Players fight because nobody agreed on loot, vehicles, guns or base rules.</p>
+              <p>Agree who can use a parked car, empty a shared cupboard or take supplies on a trip.</p>
             </a>
         </div>
+        <h2>Can the last friend get in?</h2>
+        <p>Suppose MaxPlayers is 4 and three regular players are online. One more regular player fits. If two friends want to join, you need a fifth place or someone must leave. This example counts regular players only.</p>
+        <p>For a short break, check PauseEmpty. With it enabled, the server clock stops once everyone logs out. If one friend stays connected at the base, the server is still occupied.</p>
+        <h2>Check PvP before a practice fight</h2>
+        <p>Ask the host about PVP and SafetySystem before trying the personal toggle. Build 42.23 added that toggle to the controller’s Back menu. Agree on a place to practise and get everyone’s consent first.</p>
+        <section class="source-notes" aria-label="Sources and update notes">
+      <div class="src-head">Sources &amp; Update Notes</div>
+      <div class="src-meta">
+        <span><strong>Last updated:</strong> 2026-12-30</span>
+        <span><strong>Release status:</strong> Build 42 on PC. The host can change these settings. The controller example applies to 42.23.</span>
+      </div>
+      <div class="src-checked"><strong>Sources checked:</strong></div>
+      <ul class="src-list"><li><a href="https://pzwiki.net/wiki/Server_settings" target="_blank" rel="noopener noreferrer">PZwiki · Server settings</a><span> — Player limits, map visibility, empty-server pause and PvP controls.</span></li><li><a href="https://projectzomboid.com/blog/news/2026/12/build-42-23-released/" target="_blank" rel="noopener noreferrer">The Indie Stone · Build 42.23</a><span> — PvP toggle in the controller Back menu.</span></li></ul>
+
+      <p class="src-uncertain">Check the article date and your save version. Older guides may predate <a href="/patches/">Build 42.23</a>.</p>
+    </section>
       </div>
 
       <aside class="ad-slot ad-in-article" aria-label="Advertisements">
@@ -217,7 +233,7 @@
       </ul>
 
       <h3>Survivor Tip</h3>
-      <p class="qd">&ldquo;Fight along fences so zombies reach you one at a time.&rdquo;</p>
+      <p class="qd">&ldquo;Ask for the server name and a meeting place before joining. A street corner and the colour of the building are more useful than “near my house”.&rdquo;</p>
       <h3>Build 42 News</h3>
       <p class="qd">Build 42.23 · Stable · 2026-12-14. <a href="/patches/">See the changes.</a></p>
 

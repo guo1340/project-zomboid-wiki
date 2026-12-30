@@ -30,7 +30,7 @@
   const HERO_SECTIONS = ['guides', 'maps', 'build42', 'vehicles', 'mods', 'multiplayer'];
 
   const LIST_DESC = {
-    guides: 'Practical Project Zomboid survival guides — first day, infection, first week, winter, helicopter events and long-term strategy.',
+    guides: 'Choose a Project Zomboid guide for shelter, wounds, looting, winter or the helicopter. Decide what to check first if the power or water fails.',
     traits: 'Check your next trait against your Project Zomboid 42.23 point balance. Compare 15 trait costs and refunds, find Outdoorsy and see why Lucky is missing.',
     occupations: 'Compare nine Project Zomboid occupations in Build 42.23. Check starting points, price a trait and decide between Burglar and Mechanic for a vehicle run.',
     skills: 'Choose from ten Project Zomboid skill guides. Plan meals, find ingredients or sow crops, then check the books and XP rules for your next job.',
@@ -39,7 +39,7 @@
     build42: 'Project Zomboid Build 42 hub — crafting overhaul, animals, hunting, blacksmithing and the wilderness survival update.',
     vehicles: 'Project Zomboid vehicle guides — hotwiring, best cars, maintenance, fuel and towing for long-term survival.',
     mods: 'Choose a Project Zomboid mod guide by symptom. Check an existing save, isolate a load order problem or investigate a missing server mod in Build 42.',
-    multiplayer: 'Project Zomboid multiplayer guides — server settings, co-op survival, PvP, server administration and etiquette.',
+    multiplayer: 'Find a Project Zomboid server setting, check player slots or locate a friend in co-op. Compare PvP controls, server administration and etiquette.',
     tips: 'Plan a Project Zomboid supply run in Build 42.23. Check drinking water, freezer power and the skills needed to hotwire a car before you leave.',
     patches: 'Project Zomboid build news and patch notes, with a focus on the Build 42 update.'
   };
@@ -47,7 +47,7 @@
   const STATIC_SEO = {
     'getting-started': {
       title: 'Getting Started | ' + S.titleSuffix,
-      description: 'New to Project Zomboid? Start here — the survival mindset, your first hour, and the guides to read next before Knox County kills you.'
+      description: 'Learn when to press E, hold E or use Shift + E in Project Zomboid. Practise at a window, check another exit and choose a first-day guide.'
     },
     about: {
       title: 'About | ' + S.titleSuffix,
