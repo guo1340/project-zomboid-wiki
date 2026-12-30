@@ -179,54 +179,29 @@
     {
       "id": "best-vehicles",
       "name": "Best Vehicles",
-      "intro": "There is no single best car. The best vehicle depends on what you need today — and a flashy car with no fuel and ruined tyres is just a coffin with windows.",
-      "heroAlt": "A row of parked Project Zomboid vehicles compared for survival use",
+      "intro": "For a two-person supply run with a big load, I’d take the Chevalier Step Van. For four people scouting a tight street, I’d take the Chevalier Dart. If you find a Franklin Valuline, count its seats before promising anyone a lift.",
       "seo": {
-        "title": "Best Vehicles | Project Zomboid Survival Wiki",
-        "description": "Compare the best vehicle types in Project Zomboid for storage, speed, durability, fuel use, towing, and long-term survival.",
+        "title": "Best Vehicles in Project Zomboid | Seats and Trunk Space",
+        "description": "Compare the Dart, Step Van and two Valulines in Build 42.23. Work out which vehicle can bring your crew and supplies home in one trip.",
         "keywords": [
-          "project zomboid best vehicles",
-          "project zomboid best car",
-          "project zomboid vehicle tier list"
+          "Project Zomboid best vehicles",
+          "Step Van trunk capacity",
+          "Franklin Valuline seats",
+          "Chevalier Dart"
         ]
       },
       "sections": [
         {
-          "h": "There Is No Single Best Car",
-          "body": "<p>A fast car is great until you need to haul a generator. A van is great until you try to thread it through wrecked Louisville streets. Pick the vehicle for the job in front of you, not the one that looks the coolest.</p>"
+          "h": "Can four people bring back 45 units of loot?",
+          "body": "<p>Count the driver among the four. Assume all seats are usable, the trunk starts empty and the entire load must go in the trunk. Use the listed capacities for this first pass.</p><p>The Dart seats four but has only 40 units of trunk space. Five units would have to stay behind. A Step Van has 160 units of space but just two seats. It would leave two people without a ride.</p><p>Look inside the Valuline. The passenger version (VanSeats) has six seats and a 50-unit trunk. Everyone fits, with two seats and five units to spare. The cargo version (Van) has 130 units of space but only two seats.</p>"
         },
         {
-          "h": "Best For Loot Runs",
-          "body": "<p>Use vans, trucks and vehicles with high trunk capacity. They carry tools, food, weapons, spare parts and heavy base supplies in one trip. The weakness: larger vehicles are harder to manoeuvre and dangerous on tight urban roads.</p>"
+          "h": "When the Step Van wins",
+          "body": "<p>Now send just the driver and a helper to collect 140 units. The cargo Valuline falls ten short. The Step Van has 20 units to spare, so I’d use it for the pickup.</p><p>Check the actual trunk before loading. Damage can reduce its capacity. If the panel shows a limit of 150 and your tools already take up 15, only 135 remain. You need to clear five units of space or trim the pickup by five.</p>"
         },
         {
-          "h": "Best For Scouting",
-          "body": "<p>Use smaller cars with decent speed and handling. Scouting is about getting in, reading the danger and getting out — you do not need huge storage for an information run. The weakness: small cars survive fewer repeated zombie impacts.</p>"
-        },
-        {
-          "h": "Best For Base Supply Runs",
-          "body": "<p>Use cargo vans, pickup trucks, or anything with large storage and enough durability. Generators, planks, metalworking gear and water containers get heavy fast, and a single sturdy hauler beats three nervous trips.</p>"
-        },
-        {
-          "h": "Best For City Driving",
-          "body": "<p>Use smaller vehicles. Louisville and dense towns punish wide turns — a bulky vehicle gets trapped between wrecks and zombie clusters exactly when you most need to move.</p>"
-        },
-        {
-          "h": "What To Prioritise",
-          "list": [
-            "Engine condition",
-            "Fuel availability",
-            "Tyre condition",
-            "Storage capacity",
-            "Handling",
-            "Durability",
-            "Noise"
-          ],
-          "body": "<p>Rank candidates in roughly that order. Engine and fuel decide whether the car moves at all; everything else decides how well.</p>"
-        },
-        {
-          "h": "Beginner Mistake",
-          "mistake": "Do not fall in love with a car because it looks cool. A flashy car with no fuel and ruined tyres will get you killed faster than no car at all."
+          "h": "When to take the Dart",
+          "body": "<p>On a scouting trip, the Dart’s nimble handling matters more to me than a big trunk. I’d drive to the first open junction, check where I can turn around and mark the route for the return trip. If I can’t find a good turning spot for a van, I’d plan a pickup at the junction.</p><p>Suppose the same four people come back with just 35 units of supplies. The Dart now has five units to spare. Check the fuel gauge and try the engine before moving the bags.</p>"
         }
       ],
       "related": [
@@ -245,12 +220,45 @@
         {
           "href": "/maps/louisville",
           "label": "Louisville Guide"
+        },
+        {
+          "label": "Report a correction",
+          "href": "/contact/"
         }
       ],
       "sources": [
-        "steamStore",
-        "pzwiki"
-      ]
+        {
+          "label": "PinDrop · Build 42.23 vehicle data",
+          "url": "https://pindrop.gg/project-zomboid/vehicles",
+          "note": "Seats and trunk sizes from vehicle scripts. Compare Van and VanSeats under Franklin Valuline."
+        },
+        {
+          "label": "PZwiki · Chevalier Dart",
+          "url": "https://pzwiki.net/wiki/Chevalier_Dart",
+          "note": "Four seats, handling and hatchback storage."
+        },
+        {
+          "label": "PZwiki · Chevalier Step Van",
+          "url": "https://pzwiki.net/wiki/Chevalier_Step_Van",
+          "note": "Two seats and rear storage."
+        },
+        {
+          "label": "PZwiki · Franklin Valuline",
+          "url": "https://pzwiki.net/wiki/Franklin_Valuline",
+          "note": "Standard cargo model."
+        },
+        {
+          "label": "PZwiki · Trunk",
+          "url": "https://pzwiki.net/wiki/Trunk",
+          "note": "How damage reduces capacity."
+        }
+      ],
+      "hideHero": true,
+      "sidebarTip": "Count the seats you need on the way home. A friend you plan to collect also needs a place to sit.",
+      "survivorTip": "Write down the free trunk space after packing your tools. Use that number when you decide what to bring home.",
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Project Zomboid on PC, Build 42.23. Standard vehicle scripts.",
+      "modNote": "Storage figures are trunk capacity in encumbrance units. Examples exclude seat storage, glove boxes, trailers and capacity bonuses or penalties unless stated. PZwiki references cover earlier Build 42 releases."
     },
     {
       "id": "vehicle-maintenance",

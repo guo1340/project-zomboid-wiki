@@ -343,6 +343,7 @@ function routeLastmod(route) {
   if (route === '/vehicles/how-to-hotwire-cars') return '2026-12-18';
   if (route === '/vehicles') return D.vehicleDirectory.lastUpdated;
   if (route === '/vehicles/overview') return D.vehicles.find(v => v.id === 'overview').lastUpdated;
+  if (route === '/vehicles/best-vehicles') return D.vehicles.find(v => v.id === 'best-vehicles').lastUpdated;
   if (['/vehicles/vehicle-maintenance', '/vehicles/towing-guide'].includes(route)) return '2026-12-17';
   if (['/skills/electrical', '/build42'].includes(route)) return '2026-12-18';
   if (route === '/patches') return D.patchGuide.lastUpdated;
