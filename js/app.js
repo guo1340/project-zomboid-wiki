@@ -1259,19 +1259,22 @@
   }
 
   function renderPatches() {
+    const guide = D.patchGuide;
     main.innerHTML = `
       ${adSlot('banner')}
       <div class="page">
-        <h1>Build News</h1>
-        <div class="breadcrumb">Home / Build News</div>
-        <p><a class="btn" href="https://gamewikihub.com/news/#project-zomboid">Project Zomboid news &amp; updates &rarr;</a></p>
-        <p>Planning a supply run? <a href="/skills/electrical#generator">Calculate generator runtime</a> after changing your fridge settings.</p>
-        ${D.patches.map((p) => `
-          <div class="patch">
-            <div class="patch-meta"><span class="ver">${esc(p.version)}</span><span>${esc(p.date)}</span></div>
-            <ul>${p.changes.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>
-            <p><a href="${esc(D.sourceRegistry[p.source].url)}">${esc(D.sourceRegistry[p.source].label)}</a></p>
-          </div>`).join('')}
+        <h1>${esc(guide.title)}</h1>
+        <div class="breadcrumb">Build News / PC · Selected releases through December 14, 2026</div>
+        <p>${esc(guide.intro)}</p>
+        ${guide.sections.map(([title, paragraphs]) => `
+          <h2>${esc(title)}</h2>
+          ${paragraphs.map(text => `<p>${esc(text)}</p>`).join('')}`).join('')}
+        <p><a href="/skills/electrical#generator">Calculate generator runtime</a> · <a href="/mods">Check mod setup</a> · <a href="https://gamewikihub.com/news/#project-zomboid">Project Zomboid news</a></p>
+        <section class="source-notes" aria-label="Sources and corrections">
+          <div class="src-head">The Indie Stone · Release notes</div>
+          <ul class="src-list">${guide.sources.map(([label, url]) => `<li><a href="${esc(url)}">${esc(label)}</a></li>`).join('')}</ul>
+          <p>Updated ${esc(guide.lastUpdated)} · <a href="/contact">Send a correction</a></p>
+        </section>
       </div>
       ${adSlot('in-article')}
     `;

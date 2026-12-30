@@ -104,6 +104,66 @@
     "Fill every water container before the water shutoff arrives.",
     "A bored survivor makes reckless decisions. Keep books, a radio and a routine."
   ],
+  "patchGuide": {
+    "lastUpdated": "2026-12-30",
+    "sidebarTip": "Before changing branches, label your backup with the build number and the mods you used.",
+    "title": "Project Zomboid patch notes and save compatibility",
+    "intro": "Check which build last saved your world before you open it in 42.23. A backup protects your files. It cannot bring back a Steam branch that has closed.",
+    "sections": [
+      [
+        "Can I keep this world?",
+        [
+          "Unmodded 42.22. The Indie Stone tested this upgrade to 42.23. The game creates a backup the first time it loads an older save. I would also make a separate copy before launching.",
+          "Modded 42.22. Imagine two players with saves from the same day. One plays vanilla and the other uses a map mod. Only the first save fits the test above. For the second, check the map author’s release notes and try a copy. Visit a familiar street in the added area before you commit to the upgrade.",
+          "Build 41. Build 42 cannot load these saves. The December announcement replaced the old legacy41 option with a temporary legacy41backup branch for finishing existing games. Check the developer’s notice below before relying on it."
+        ]
+      ],
+      [
+        "What if I need to roll back?",
+        [
+          "On December 14, The Indie Stone confirmed there would be no Steam backup branch for 42.22. The old 42.19.2 and 42.21 backups had also closed. If your plan depends on returning to one of those builds, stop before updating your only working setup."
+        ]
+      ],
+      [
+        "What changed in 42.23?",
+        [
+          "In the Woods starts you at a campsite with smoke on the horizon. The Bunker puts you inside a shelter with dwindling supplies. Choose the first to weigh a hike against staying put, or the second to plan a trip out of shelter.",
+          "Playing 28 Minutes Later? The starting house alarm goes off after 30 in-game minutes. Suppose you spend 12 minutes packing and need 8 to leave the area. That leaves 10 minutes for a delay. A second 10-minute search would use the entire margin. I would leave with the first bag.",
+          "At a base, you can disconnect spare fridges and freezers from the generator. Move food into the unit you plan to keep powered, then take fresh fuel readings."
+        ]
+      ],
+      [
+        "Which announcement applies?",
+        [
+          "July 29, 2026. Build 42.20 reached Stable with expanded crafting and animal husbandry. The rollback instructions in that announcement belong to that release.",
+          "September 23 and 28, 2026. The two announcements for 42.21 were five days apart. The first covered Unstable and the second confirmed Stable. If you are looking for the improved view through large trees while driving, the Stable notes describe that change.",
+          "November 30 and December 14, 2026. The 42.23 preview preceded the stable release by 14 days. Both posts describe the same build series. Use the December notes for the final branch and save advice."
+        ]
+      ]
+    ],
+    "sources": [
+      [
+        "42.23 release and save notes",
+        "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/"
+      ],
+      [
+        "Build 41 branch notice",
+        "https://projectzomboid.com/blog/news/2026/12/update-on-build-41-and-back-up-betas/"
+      ],
+      [
+        "42.21 Stable and tree visibility",
+        "https://projectzomboid.com/blog/news/2026/09/42-21-stable-released/"
+      ],
+      [
+        "42.20 Stable release",
+        "https://projectzomboid.com/blog/news/2026/07/project-zomboid-build-42-20-released/"
+      ],
+      [
+        "Dated release archive",
+        "https://projectzomboid.com/blog/news/"
+      ]
+    ]
+  },
   "patches": [
     {
       "version": "Build 42.23 · Stable",

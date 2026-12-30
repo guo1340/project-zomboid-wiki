@@ -41,7 +41,7 @@
     mods: 'Choose a Project Zomboid mod guide by symptom. Check an existing save, isolate a load order problem or investigate a missing server mod in Build 42.',
     multiplayer: 'Find a Project Zomboid server setting, check player slots or locate a friend in co-op. Compare PvP controls, server administration and etiquette.',
     tips: 'Plan a Project Zomboid supply run in Build 42.23. Check drinking water, freezer power and the skills needed to hotwire a car before you leave.',
-    patches: 'Project Zomboid build news and patch notes, with a focus on the Build 42 update.'
+    patches: 'Compare Build 41 and 42.22 saves before updating to 42.23. Check Steam branch changes and plan an exit before the alarm in 28 Minutes Later.'
   };
 
   const STATIC_SEO = {
@@ -154,7 +154,8 @@
     } else if (info.kind === 'list') {
       const label = (SECTIONS[info.section] && SECTIONS[info.section].label) ||
         (info.section === 'tips' ? 'Survivor Tips' : 'Build News');
-      title = info.section === 'weapons' ? 'Project Zomboid weapons | Compare melee tools and firearms' :
+      title = info.section === 'patches' ? 'Project Zomboid 42.23 patch notes | Saves and Steam branches' :
+          info.section === 'weapons' ? 'Project Zomboid weapons | Compare melee tools and firearms' :
           info.section === 'skills' ? 'Project Zomboid skills | Choose your next job and book' :
           info.section === 'traits' ? 'Trait points and balance checker | Project Zomboid 42.23' :
         info.section === 'mods' ? 'Project Zomboid mods | Setup and troubleshooting for Build 42' :

@@ -345,7 +345,8 @@ function routeLastmod(route) {
   if (route === '/vehicles/overview') return D.vehicles.find(v => v.id === 'overview').lastUpdated;
   if (['/vehicles/vehicle-maintenance', '/vehicles/towing-guide'].includes(route)) return '2026-12-17';
   if (['/skills/electrical', '/build42'].includes(route)) return '2026-12-18';
-  if (['/patches', '/contact', '/vehicles/fuel-guide'].includes(route)) return '2026-12-17';
+  if (route === '/patches') return D.patchGuide.lastUpdated;
+  if (['/contact', '/vehicles/fuel-guide'].includes(route)) return '2026-12-17';
   if (['/guides/first-day-survival', '/guides/common-beginner-mistakes', '/guides/first-week', '/guides/how-infection-works', '/guides/helicopter-event', '/guides/long-term-survival'].includes(route)) return '2026-12-17';
   return "2026-05-22";
 }
