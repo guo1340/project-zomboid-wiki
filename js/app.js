@@ -382,6 +382,7 @@
           <p class="hero-sub">Plan your first supply run, read warning icons and choose when to turn back.</p>
           <div class="hero-buttons">
             <a class="btn" href="https://gamewikihub.com/news/#project-zomboid" data-gwh-news="project-zomboid">Project Zomboid News &rarr;</a>
+            <a class="btn" href="https://gamewikihub.com/news/feed.xml" type="application/rss+xml">All games RSS</a>
             <a class="btn" href="/guides/first-day-survival">First day survival guide</a>
             <a class="btn" href="/build42">Build 42 Changes</a>
             <a class="btn" href="/traits">Traits Guide</a>
