@@ -267,7 +267,7 @@ function batteryComparison() {
   </figure>`;
 }
 
-// These three static guides share the normal navigation and search runtime.
+// These static guides share the normal navigation and search runtime.
 // Keep the directory cards and source notes in sync with the route data.
 function prepareDecisionGuide(route, rendered) {
   const slots = /<aside class="ad-slot [^"]+"[^>]*>[\s\S]*?<\/aside>/g;
@@ -276,6 +276,20 @@ function prepareDecisionGuide(route, rendered) {
     if (rendered[area].includes("data-ad-slot")) throw new Error("Unexpected placement on " + route);
   }
   const main = rendered.main;
+  if (route === "/maps/rosewood") return;
+  if (route === "/maps") {
+    const marker = "<h2>Which trip are you planning?</h2>";
+    if (!main.includes(marker)) throw new Error("Missing map decision heading");
+    rendered.main = main.replace(marker, `<h2>One list, two routes through Rosewood</h2>
+        <p>Suppose you start and finish on the fire station side of the road. Your first priority is an axe. Checking the police station is optional. Count crossings of the road between those two buildings before you commit.</p>
+        <ul>
+          <li><strong>Tools first · zero crossings.</strong> Search the fire station supply rooms, then return on the same side. If you find an axe and the way back is clear, you can finish the trip here.</li>
+          <li><strong>Both stations · two crossings.</strong> Go across to the police station and back again. A clear crossing on the way in tells you little about the trip back. Look for a fallback on the far side before you leave the first building.</li>
+        </ul>
+        <p>If the police station is essential and you start on its side, reverse the order. Keep stops that serve the same purpose on one side whenever possible. Neither route guarantees loot.</p>
+        ` + marker);
+    return;
+  }
   if (route === "/vehicles/vehicle-maintenance") {
     const lore = '<p class="lore">';
     if (!main.includes(lore)) throw new Error("Missing maintenance introduction");
@@ -323,7 +337,11 @@ function prepareDecisionGuide(route, rendered) {
 
 function buildPage(template, route) {
   const rendered = renderRoute(route);
-  if (['/build42', '/vehicles', '/vehicles/vehicle-maintenance'].includes(route)) prepareDecisionGuide(route, rendered);
+  // Lead with the guide. Keep the separate placement below the article.
+  if (route !== '/') {
+    rendered.main = rendered.main.replace(/<aside class="ad-slot ad-banner"[^>]*>[\s\S]*?<\/aside>/g, '');
+  }
+  if (['/build42', '/vehicles', '/vehicles/vehicle-maintenance', '/maps', '/maps/rosewood'].includes(route)) prepareDecisionGuide(route, rendered);
   let html = template.replace(/\s*<script defer src="\/js\/hub-news\.js"><\/script>/g, '');
   if (route === '/') {
     html = html.replace('</body>', '  <script defer src="/js/hub-news.js"></script>\n  </body>');
@@ -334,7 +352,7 @@ function buildPage(template, route) {
     rendered.main = rendered.main.slice(0, firstSection) + winterPlan() + rendered.main.slice(firstSection);
     html = html.replace('</head>', '<link rel="stylesheet" href="/css/winter-plan.css">\n    <script defer src="/js/winter-plan.js"></script>\n  </head>');
   }
-  if (['/about', '/privacy-policy', '/contact', '/build42', '/vehicles', '/vehicles/vehicle-maintenance'].includes(route)) {
+  if (['/about', '/privacy-policy', '/contact', '/build42', '/vehicles', '/vehicles/vehicle-maintenance', '/maps', '/maps/rosewood'].includes(route)) {
     html = html.replace(/<script\s+async\s+src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/, '');
   }
   html = html.replace(

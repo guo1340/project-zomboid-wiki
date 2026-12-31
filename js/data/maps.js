@@ -1,7 +1,7 @@
 /* Auto-generated lightweight Project Zomboid data chunk. */
 (function(){const root=typeof window!=='undefined'?window:globalThis;root.WikiData=root.WikiData||{};Object.assign(root.WikiData,{
   "mapDirectory": {
-    "lastUpdated": "2026-12-21",
+    "lastUpdated": "2026-12-31",
     "buildStatus": "PC Build 42.23. Selected towns and travel questions for the unmodded map.",
     "sources": [
       {
@@ -10,9 +10,39 @@
         "note": "Changes to Riverside, Rosewood, West Point and Muldraugh."
       },
       {
-        "label": "ProjectZom · Build 42 map",
-        "url": "https://projectzom.com/map.html",
-        "note": "Town landmarks and the Louisville quarantine wall."
+        "label": "PZwiki · Rosewood",
+        "url": "https://pzwiki.net/wiki/Rosewood",
+        "note": "Landmark coordinates and the station pair across the road."
+      },
+      {
+        "label": "PZwiki · Fire department",
+        "url": "https://pzwiki.net/wiki/Rosewood_Fire_Department",
+        "note": "Main Street and possible tools in the supply rooms."
+      },
+      {
+        "label": "PZwiki · Muldraugh",
+        "url": "https://pzwiki.net/wiki/Muldraugh",
+        "note": "Main road and logging company."
+      },
+      {
+        "label": "PZwiki · West Point",
+        "url": "https://pzwiki.net/wiki/West_Point",
+        "note": "Hardware store."
+      },
+      {
+        "label": "PZwiki · Riverside",
+        "url": "https://pzwiki.net/wiki/Riverside",
+        "note": "Town near the river."
+      },
+      {
+        "label": "PZwiki · Water",
+        "url": "https://pzwiki.net/wiki/Water",
+        "note": "Surface water and treatment."
+      },
+      {
+        "label": "PZwiki · Louisville",
+        "url": "https://pzwiki.net/wiki/Louisville",
+        "note": "Perimeter and military checkpoints."
       },
       {
         "label": "The Indie Stone · Build history",
@@ -37,15 +67,14 @@
         "title": "Project Zomboid Rosewood | Fire station or police station?"
       },
       "tone": "The Rosewood fire and police stations are across the road from each other. For an axe, try the fire station. Check the crossing before a second stop.",
-      "heroAlt": "Illustration for the Rosewood guide",
       "sections": [
         {
           "h": "How do you find the stations?",
-          "body": "<p>Find the Kentucky Court of Justice on your map. Both stations lie south of the courthouse. The police station is on the west side of the pair, the fire department on the east. Use the courthouse to get your bearings before you go down the street.</p>"
+          "body": "<p>Find the Kentucky Court of Justice on your map. Both stations lie south of the courthouse. The police station is on the west side of the pair, the fire department on the east. Use the courthouse to get your bearings before you go down the street.</p>\n<figure style=\"margin:1em 0;padding:1em;border:1px solid #797362;border-radius:6px;background:#161a17;color:#f1edda;text-align:center\">\n<figcaption><strong>Rosewood station crossing</strong> · North up, schematic only</figcaption>\n<div style=\"padding:.65em;border:1px dashed #9f9988;margin:.8em 0\">Hardware store<br>↓<br>Kentucky Court of Justice</div>\n<div style=\"display:grid;grid-template-columns:1fr auto 1fr;align-items:stretch;gap:.4em;font-size:.92em;overflow-wrap:anywhere\">\n<div style=\"padding:.6em .2em;background:#263d51;border:1px solid #729abe\"><strong>West</strong><br>Police station</div>\n<div style=\"align-self:center\">↔<br>Road</div>\n<div style=\"padding:.6em .2em;background:#522c27;border:1px solid #cf8169\"><strong>East</strong><br>Fire station</div>\n</div>\n<p style=\"margin-bottom:0;color:inherit\">From the courthouse, look south for the pair. A separate hardware stop takes you north.</p></figure>"
         },
         {
           "h": "Is the crossing worth it?",
-          "body": "<p>Start on the side that fits your errand. Look for an axe at the fire department or gun storage at the police station. Neither stop guarantees the item you want.</p><ul><li><strong>You found an axe.</strong> Walk back on the side you came from if it is still clear. You can skip the road crossing entirely.</li><li><strong>You found no axe.</strong> Mark the hardware store north of the courthouse as a separate tool search. Crossing to the police station makes more sense when you need firearms.</li><li><strong>You need both buildings.</strong> Look back at the route to shelter before crossing. If a crowd cuts off that street, leave the other station for another trip.</li></ul>"
+          "body": "<p>Start on the side that fits your errand. Look for an axe at the fire department or police supplies at the police station. Neither stop guarantees the item you want.</p><ul><li><strong>You found an axe.</strong> Walk back on the side you came from if it is still clear. You can skip the road crossing entirely.</li><li><strong>You found no axe.</strong> Mark the hardware store north of the courthouse as a separate tool search. Crossing to the police station makes more sense when you need firearms.</li><li><strong>You need both buildings.</strong> Look back at the route to shelter before crossing. If a crowd cuts off that street, leave the other station for another trip.</li></ul>"
         },
         {
           "h": "Should you stay at the fire station?",
@@ -83,14 +112,14 @@
       ],
       "sources": [
         {
-          "label": "ProjectZom · Rosewood",
-          "url": "https://projectzom.com/rosewood.html",
-          "note": "Station pair, courthouse, axes, police storage and hardware store. Build 42.21 reference."
+          "label": "PZwiki · Rosewood",
+          "url": "https://pzwiki.net/wiki/Rosewood",
+          "note": "Landmark coordinates and the station pair across the road."
         },
         {
-          "label": "PZHub · Rosewood map",
-          "url": "https://pzhub.wiki/db/places/rosewood/",
-          "note": "Court and fire department map markers."
+          "label": "PZwiki · Fire department",
+          "url": "https://pzwiki.net/wiki/Rosewood_Fire_Department",
+          "note": "Main Street and possible tools in the supply rooms."
         },
         {
           "label": "The Indie Stone · Build 42.20",
@@ -103,8 +132,9 @@
           "note": "Stable version at review."
         }
       ],
-      "lastUpdated": "2026-12-21",
-      "buildStatus": "PC Build 42.23. Rosewood changed in 42.20. Check landmarks in your save if you use an older map or mods."
+      "lastUpdated": "2026-12-31",
+      "buildStatus": "PC Build 42.23. Rosewood changed in 42.20. Check landmarks in your save if you use an older map or mods.",
+      "hideHero": true
     },
     {
       "id": "muldraugh",
