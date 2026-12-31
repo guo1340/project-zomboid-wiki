@@ -36,8 +36,8 @@
     skills: 'Choose from ten Project Zomboid skill guides. Plan meals, find ingredients or sow crops, then check the books and XP rules for your next job.',
     weapons: 'Compare ten Project Zomboid weapon guides by type, model and job. Find the right axe for your pack or check which magazine fits a pistol in Build 42.23.',
     maps: 'Plan a supply run in Rosewood, Muldraugh, West Point, Riverside or Louisville. Compare shelter routes and check map changes in Build 42.',
-    build42: 'Project Zomboid Build 42 hub — crafting overhaul, animals, hunting, blacksmithing and the wilderness survival update.',
-    vehicles: 'Project Zomboid vehicle guides — hotwiring, best cars, maintenance, fuel and towing for long-term survival.',
+    build42: 'Check a Project Zomboid 42.22 save before loading 42.23. Compare modded saves, Build 41 runs and fresh worlds, then check freezer power.',
+    vehicles: 'Check the ignition, fuel and battery before a parts run in Project Zomboid. Find the right guide for hotwiring, refuelling, maintenance or towing.',
     mods: 'Choose a Project Zomboid mod guide by symptom. Check an existing save, isolate a load order problem or investigate a missing server mod in Build 42.',
     multiplayer: 'Find a Project Zomboid server setting, check player slots or locate a friend in co-op. Compare PvP controls, server administration and etiquette.',
     tips: 'Plan a Project Zomboid supply run in Build 42.23. Check drinking water, freezer power and the skills needed to hotwire a car before you leave.',
@@ -159,6 +159,8 @@
           info.section === 'skills' ? 'Project Zomboid skills | Choose your next job and book' :
           info.section === 'traits' ? 'Trait points and balance checker | Project Zomboid 42.23' :
         info.section === 'mods' ? 'Project Zomboid mods | Setup and troubleshooting for Build 42' :
+        info.section === 'build42' ? 'Build 42.23 save checklist | Project Zomboid' :
+        info.section === 'vehicles' ? 'Vehicles | Why won’t the car start in Project Zomboid?' :
         info.section === 'occupations' ? 'Occupations and starting points | Project Zomboid 42.23' : label + ' | ' + S.titleSuffix;
       description = LIST_DESC[info.section] || S.defaultDescription;
       ogImage = abs(S.defaultOgImage);

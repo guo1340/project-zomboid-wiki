@@ -264,8 +264,7 @@
       "id": "vehicle-maintenance",
       "name": "Vehicle Maintenance",
       "intro": "A battery can be in good condition and still be flat. Open Vehicle Mechanics and read the remaining charge before looking for a replacement.",
-      "heroImage": "/assets/images/guides/helicopter-event.jpg",
-      "heroAlt": "Vehicle inspection panel beside cars in a Project Zomboid garage",
+      "hideHero": true,
       "seo": {
         "title": "Project Zomboid Vehicle Maintenance | Batteries, Engines and Tires",
         "description": "Check why your car will not start, distinguish battery charge from condition and decide whether to pump or replace a worn tire.",
@@ -276,7 +275,7 @@
           "tire pressure"
         ]
       },
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-31",
       "buildStatus": "Build 42.23 stable · PC single-player",
       "sections": [
         {
@@ -557,8 +556,8 @@
     }
   ],
   "vehicleDirectory": {
-    "lastUpdated": "2026-12-28",
-    "buildStatus": "Project Zomboid on PC, Build 42. Check each guide for its menu version.",
+    "lastUpdated": "2026-12-31",
+    "buildStatus": "Project Zomboid on PC, Build 42. The menu reference is from 42.22. Check your own build for hotwiring requirements.",
     "sidebarTip": "Write down what you saw on the dashboard before walking back to base for parts.",
     "cards": {
       "overview": "You found a parked car. Read the dashboard and decide whether to load it or keep looking.",
@@ -580,9 +579,24 @@
         "note": "Charge, condition, vehicle class and power use when parked."
       },
       {
-        "label": "ProjectZom · Vehicles and Mechanics",
-        "url": "https://projectzom.com/vehicles.html",
-        "note": "Build 42 key locations, ignition, dashboard and parts inspection."
+        "label": "PZwiki · Mechanics",
+        "url": "https://pzwiki.net/wiki/Mechanics",
+        "note": "Opening the vehicle inspection panel."
+      },
+      {
+        "label": "PZwiki · Engine",
+        "url": "https://pzwiki.net/wiki/Engine",
+        "note": "Engine condition, quality and starting."
+      },
+      {
+        "label": "Vehicle Mechanics · Build 42.22",
+        "url": "https://raw.githubusercontent.com/Project-Zomboid-Community-Modding/ProjectZomboid-Vanilla-Lua/3b21e63fe4905a0a300a4021d05d01a9bb534729/client/Vehicles/ISUI/ISVehicleMechanics.lua",
+        "note": "Fuel and battery readings in the inspection panel."
+      },
+      {
+        "label": "Vehicle menu · Build 42.22",
+        "url": "https://raw.githubusercontent.com/Project-Zomboid-Community-Modding/ProjectZomboid-Vanilla-Lua/3b21e63fe4905a0a300a4021d05d01a9bb534729/client/Vehicles/ISUI/ISVehicleMenu.lua",
+        "note": "Key, hotwire and fuel interactions."
       }
     ]
   }

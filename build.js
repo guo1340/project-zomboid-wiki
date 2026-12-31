@@ -250,8 +250,80 @@ function winterPlan() {
         </section>`;
 }
 
+function batteryComparison() {
+  const bar = (label, value, color) => `
+    <div style="margin-top:10px">
+      <strong>${label} · ${value}%</strong>
+      <div aria-hidden="true" style="background:#343832;height:10px;border-radius:3px;overflow:hidden">
+        <div style="width:${value}%;height:100%;background:${color}"></div>
+      </div>
+    </div>`;
+  return `<figure style="margin:16px 0;padding:16px;background:#171a17;border:1px solid #6b634d;border-radius:6px">
+    <figcaption><strong>One battery before and after charging</strong> · Example readings</figcaption>
+    ${bar('Charge before', 10, '#e79763')}
+    ${bar('Charge after', 80, '#add49a')}
+    ${bar('Condition both times', 62, '#cbb891')}
+    <p style="margin:12px 0 0">Charge gains 70 percentage points. The battery still has the same wear.</p>
+  </figure>`;
+}
+
+// These three static guides share the normal navigation and search runtime.
+// Keep the directory cards and source notes in sync with the route data.
+function prepareDecisionGuide(route, rendered) {
+  const slots = /<aside class="ad-slot [^"]+"[^>]*>[\s\S]*?<\/aside>/g;
+  for (const area of ["main", "left", "right"]) {
+    rendered[area] = rendered[area].replace(slots, "");
+    if (rendered[area].includes("data-ad-slot")) throw new Error("Unexpected placement on " + route);
+  }
+  const main = rendered.main;
+  if (route === "/vehicles/vehicle-maintenance") {
+    const lore = '<p class="lore">';
+    if (!main.includes(lore)) throw new Error("Missing maintenance introduction");
+    rendered.main = main.replace(lore, () => batteryComparison() + "\n        " + lore);
+    return;
+  }
+  const first = main.indexOf("<h1>");
+  const cards = main.indexOf('<div class="cards">');
+  if (first < 0 || cards < first) throw new Error("Missing directory cards on " + route);
+  if (route === "/build42") {
+    rendered.main = main.slice(0, first) + `<h1>Build 42.23 save checklist</h1>
+        <div class="breadcrumb">Home / Build 42</div>
+        <p><strong>Check which build last saved your world before you open it.</strong> The Indie Stone tested unmodded 42.22 saves for the December 14 release of 42.23. A backup protects your world files. It does not give you an older copy of the game.</p>
+        <h2>Which world are you opening?</h2>
+        <ul>
+          <li><strong>Unmodded 42.22 save.</strong> Make a separate copy before loading. The game also creates a backup on the first load of an older save. Pick one familiar place and check your stored items and equipment there before setting off.</li>
+          <li><strong>Modded 42.22 save.</strong> Record the enabled mods and check each author’s compatibility notes. For example, if a mod adds the vehicle holding your supplies, wait for confirmation that the mod works on 42.23 before opening your main world. There is no official 42.22 fallback branch.</li>
+          <li><strong>Build 41 save.</strong> To finish that run, read the developer’s temporary legacy branch instructions linked in the <a href="https://projectzomboid.com/blog/news/2026/12/build-42-23-released/">42.23 announcement</a>. Check the <a href="/patches">branch changes</a> before switching versions.</li>
+          <li><strong>New world.</strong> Skip the migration steps. If you are trying to isolate a bug, start a fresh unmodded save and repeat the same action. Write down the build and whether it happened again.</li>
+        </ul>
+        <h2>One check before leaving your base</h2>
+        <p>In 42.23 you can unplug individual fridges and freezers from generator power. Suppose you have two connected freezers and only one holds food. Identify the empty one before unplugging it. Take fresh fuel readings for the <a href="/skills/electrical/#generator">generator runtime calculator</a>. The old readings covered both appliances.</p>
+        <p>PC single-player · Reviewed December 31, 2026 · <a href="https://theindiestone.com/forums/topic/104075-42230-released-patch-notes/">Developer notes on saves, bug checks and generators</a> · <a href="/contact/">Report a correction</a></p>
+        <h2>Choose your next project</h2>
+        ` + main.slice(cards);
+  } else {
+    const notes = main.indexOf('<section class="source-notes"');
+    const end = main.indexOf("</div>", cards) + 6;
+    if (end <= cards || notes < end) throw new Error("Missing vehicle directory notes");
+    rendered.main = main.slice(0, first) + `<h1>Vehicles · Why won’t the car start?</h1>
+        <div class="breadcrumb">Home / Vehicles</div>
+        <p>Before you walk back for supplies, check three things in order. A key, gasoline and a charged battery solve different problems. More than one can be missing.</p>
+        <ol>
+          <li><strong>Ignition.</strong> Is the car already hotwired, or do you have its key? If neither applies, look for the hotwire option from the driver’s seat. Check your build before planning skill training.</li>
+          <li><strong>Fuel.</strong> Read the fuel gauge. An empty tank calls for a can of gasoline. If the gauge is hard to read, inspect the tank in Vehicle Mechanics before guessing.</li>
+          <li><strong>Battery.</strong> With default controls, walk to the hood and press <strong>E</strong>. Check for a battery and read its remaining charge. For a missing battery, record the vehicle class so you can find a compatible one.</li>
+        </ol>
+        <h2>One trip back to the garage</h2>
+        <p>Suppose a friend reports a hotwired standard car with fuel and a battery showing 62% condition but 0% charge. Bring a charged standard battery and a screwdriver. Leave the spare fuel at base. If the engine still fails to start, inspect the engine’s condition and quality before making another parts run.</p>
+        <p>If the same car has an empty tank as well, add gasoline to the list. Finding the first fault is a reason to finish the inspection.</p>
+        <h2>Find the next step</h2>
+        ` + main.slice(cards, end) + "\n        " + main.slice(notes);
+  }
+}
+
 function buildPage(template, route) {
   const rendered = renderRoute(route);
+  if (['/build42', '/vehicles', '/vehicles/vehicle-maintenance'].includes(route)) prepareDecisionGuide(route, rendered);
   let html = template.replace(/\s*<script defer src="\/js\/hub-news\.js"><\/script>/g, '');
   if (route === '/') {
     html = html.replace('</body>', '  <script defer src="/js/hub-news.js"></script>\n  </body>');
@@ -262,7 +334,7 @@ function buildPage(template, route) {
     rendered.main = rendered.main.slice(0, firstSection) + winterPlan() + rendered.main.slice(firstSection);
     html = html.replace('</head>', '<link rel="stylesheet" href="/css/winter-plan.css">\n    <script defer src="/js/winter-plan.js"></script>\n  </head>');
   }
-  if (['/about', '/privacy-policy', '/contact'].includes(route)) {
+  if (['/about', '/privacy-policy', '/contact', '/build42', '/vehicles', '/vehicles/vehicle-maintenance'].includes(route)) {
     html = html.replace(/<script\s+async\s+src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/, '');
   }
   html = html.replace(
@@ -344,8 +416,10 @@ function routeLastmod(route) {
   if (route === '/vehicles') return D.vehicleDirectory.lastUpdated;
   if (route === '/vehicles/overview') return D.vehicles.find(v => v.id === 'overview').lastUpdated;
   if (route === '/vehicles/best-vehicles') return D.vehicles.find(v => v.id === 'best-vehicles').lastUpdated;
-  if (['/vehicles/vehicle-maintenance', '/vehicles/towing-guide'].includes(route)) return '2026-12-17';
-  if (['/skills/electrical', '/build42'].includes(route)) return '2026-12-18';
+  if (route === '/vehicles/vehicle-maintenance') return D.vehicles.find(v => v.id === 'vehicle-maintenance').lastUpdated;
+  if (route === '/vehicles/towing-guide') return '2026-12-17';
+  if (route === '/build42') return '2026-12-31';
+  if (route === '/skills/electrical') return '2026-12-18';
   if (route === '/patches') return D.patchGuide.lastUpdated;
   if (['/contact', '/vehicles/fuel-guide'].includes(route)) return '2026-12-17';
   if (['/guides/first-day-survival', '/guides/common-beginner-mistakes', '/guides/first-week', '/guides/how-infection-works', '/guides/helicopter-event', '/guides/long-term-survival'].includes(route)) return '2026-12-17';
