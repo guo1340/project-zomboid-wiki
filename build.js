@@ -439,3 +439,107 @@ function run() {
 }
 
 run();
+
+// Include hand-picked next steps in the static article, even without JavaScript.
+function addFurtherReading() {
+  const links = {
+    "build42/build-42-overview/index.html": [
+      [
+        "https://project-zomboid.gamewikihub.com/traits/lucky/",
+        "Check what happened to Lucky in Build 42"
+      ]
+    ],
+    "guides/long-term-survival/index.html": [
+      [
+        "https://project-zomboid.gamewikihub.com/skills/farming/",
+        "Plan a farming cycle"
+      ]
+    ],
+    "guides/surviving-winter/index.html": [
+      [
+        "https://project-zomboid.gamewikihub.com/skills/cooking/",
+        "Compare meals with and without a stove"
+      ]
+    ],
+    "maps/best-base-locations/index.html": [
+      [
+        "https://project-zomboid.gamewikihub.com/maps/rosewood/",
+        "Compare Rosewood locations"
+      ]
+    ],
+    "maps/west-point/index.html": [
+      [
+        "https://project-zomboid.gamewikihub.com/maps/muldraugh/",
+        "Explore Muldraugh"
+      ]
+    ],
+    "mods/best-multiplayer-mods/index.html": [
+      [
+        "https://project-zomboid.gamewikihub.com/multiplayer/overview/",
+        "Compare split screen, Steam invitations and servers"
+      ]
+    ],
+    "occupations/mechanic/index.html": [
+      [
+        "https://project-zomboid.gamewikihub.com/vehicles/overview/",
+        "Check the basics of vehicle use"
+      ]
+    ],
+    "occupations/unemployed/index.html": [
+      [
+        "https://project-zomboid.gamewikihub.com/traits/smoker/",
+        "Weigh Smoker against Athletic"
+      ]
+    ],
+    "skills/aiming/index.html": [
+      [
+        "https://project-zomboid.gamewikihub.com/weapons/hunting-rifle/",
+        "Review the MSR788 hunting rifle"
+      ]
+    ],
+    "skills/cooking/index.html": [
+      [
+        "https://project-zomboid.gamewikihub.com/traits/weak-stomach/",
+        "Check Weak Stomach food risks"
+      ]
+    ],
+    "traits/prone-to-illness/index.html": [
+      [
+        "https://project-zomboid.gamewikihub.com/traits/outdoorsman/",
+        "Review Outdoorsy in Build 42.23"
+      ]
+    ],
+    "traits/strong/index.html": [
+      [
+        "https://project-zomboid.gamewikihub.com/traits/slow-healer/",
+        "Compare Strong and Fit builds with the Slow Healer tradeoff"
+      ]
+    ],
+    "vehicles/towing-guide/index.html": [
+      [
+        "https://project-zomboid.gamewikihub.com/vehicles/best-vehicles/",
+        "Compare vehicles before choosing one"
+      ]
+    ],
+    "weapons/hunting-knife/index.html": [
+      [
+        "https://project-zomboid.gamewikihub.com/weapons/spear/",
+        "Compare spear options"
+      ]
+    ]
+  };
+  const escapeText = text => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  for (const [name, items] of Object.entries(links)) {
+    const file = require('path').join(__dirname, name);
+    const doc = fs.readFileSync(file, 'utf8');
+    if (doc.split('</main>').length !== 2 || doc.includes('aria-label="Further reading"')) {
+      throw new Error('Unexpected article layout in ' + name);
+    }
+    const anchors = items.map(([url, label]) =>
+      '<a style="display:block;min-width:0;padding:.5rem 0;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.22em;color:inherit;font-size:1rem" href="' + url + '">' + escapeText(label) + '</a>'
+    ).join('');
+    const nav = '<nav aria-label="Further reading" style="display:flex;flex-wrap:wrap;align-items:center;gap:.55rem 1rem;margin:2.25rem 0 1.25rem;padding:1rem;border:1px solid currentColor;border-radius:.45rem;text-align:left;line-height:1.45"><strong style="font-size:.9rem">Further reading</strong>' + anchors + '</nav>';
+    fs.writeFileSync(file, doc.replace('</main>', () => nav + '\n</main>'));
+  }
+}
+addFurtherReading();
