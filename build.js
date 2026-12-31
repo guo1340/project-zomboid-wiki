@@ -335,6 +335,67 @@ function prepareDecisionGuide(route, rendered) {
   }
 }
 
+// Section links use the article's own headings, including in a script-free browser.
+// Use the site's general social card for these guides instead of a misleading scene.
+const chapterGuides = new Set([
+  "/multiplayer/multiplayer-etiquette",
+  "/build42/crafting-overhaul",
+  "/multiplayer/overview",
+  "/multiplayer/server-admin-tips",
+  "/maps/riverside",
+  "/guides/how-infection-works",
+  "/build42/animals-hunting",
+  "/maps/west-point",
+  "/build42/build-42-overview",
+  "/guides/helicopter-event",
+  "/build42/blacksmithing",
+  "/maps/muldraugh"
+]);
+function guideMap(route, html) {
+  if (!chapterGuides.has(route)) return html;
+  const marker = /<figure class="page-hero">\s*<img src="(\/assets\/images\/[^"]+)"[^>]*>[\s\S]*?<\/figure>\s*(<p(?: [^>]*)?>[\s\S]*?<\/p>)/;
+  const hero = marker.exec(html);
+  if (!hero) throw Error('Missing lead for ' + route);
+  const accent = '#efcd7d';
+  const ink = '#fff4da';
+  const panel = '#282828';
+  const links = [];
+  let done = false;
+  const intro = hero[2];
+  const output = html.replace(/<main id="main">[\s\S]*?<\/main>/, main =>
+    main.replace(/<h3>([^<>]+)<\/h3>/g, (tag, title) => {
+      if (title === 'Related Pages') done = true;
+      if (done) return tag;
+      const number = links.length + 1;
+      const id = 'read-' + number;
+      links.push('<a href="' + route + '/#' + id + '" style="display:flex;align-items:center;gap:.65em;min-height:44px;padding:5px 10px;line-height:1.35;background:' + panel + ';color:' + ink + ';text-decoration:underline;text-underline-offset:3px"><b aria-hidden="true" style="color:' + accent + ';font-variant-numeric:tabular-nums">0' + number + '</b>' + title + '</a>');
+      return '<h3 id="' + id + '" tabindex="-1" style="scroll-margin-top:10rem">' + title + '</h3>';
+    }));
+  if (!done || links.length < 2) throw Error('Check section headings on ' + route);
+  const path = '<nav aria-label="In this guide" style="margin:1em 0 1.4em;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:4px;border-left:3px solid ' + accent + '">' + links.join('') + '</nav>';
+  return output.replace(marker, () => intro + '\n        ' + (guideFigure(route) || path))
+    .split(hero[1]).join('/assets/images/hero/homepage-hero.jpg');
+}
+
+function guideFigure(route) {
+  function steps(label, items) {
+    const cells = items.map(([name, action]) =>
+      '<li style="background:#242422;border-top:3px solid #c4a45a;padding:12px"><strong style="color:#efcd7d">' + name + '</strong><br>' + action + '</li>');
+    return '<figure style="margin:1em 0"><figcaption><strong>' + label + '</strong></figcaption><ol role="list" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:6px;list-style:none;padding:0;margin:8px 0">' + cells.join('') + '</ol></figure>';
+  }
+  if (route === '/multiplayer/server-admin-tips') return steps('Rollback example · same evening', [
+    ['19:40', 'Last usable snapshot'],
+    ['20:15', 'Players stop for the update'],
+    ['35 minutes', 'Progress at risk if you restore that snapshot']
+  ]);
+  if (route === '/guides/helicopter-event') return steps('First helicopter watch · Apocalypse', [
+    ['By night 5', 'Set aside food and water indoors.'],
+    ['After 6 to 9 nights', 'Listen for the warning after the weather report. Count from the start of the world.'],
+    ['Warning day', 'If still unseen, stay back from windows and postpone the supply run.']
+  ]);
+  return '';
+}
+
 function buildPage(template, route) {
   const rendered = renderRoute(route);
   // Lead with the guide. Keep the separate placement below the article.
@@ -383,7 +444,7 @@ function buildPage(template, route) {
     /<\/main>\s*<aside class="right" id="rightNav">[\s\S]*?<\/aside>\s*<\/div>/,
     "</main>\n      <aside class=\"right\" id=\"rightNav\">" + rendered.right + "</aside>\n    </div>",
   );
-  return directPageLinks(html).replace(/[ \t]+$/gm, '');
+  return directPageLinks(guideMap(route, html)).replace(/[ \t]+$/gm, '');
 }
 
 function sitemapPriority(route) {
