@@ -64,12 +64,61 @@
     `;
   }
 
+  // Wait for the existing asynchronous loader. Never start it on protected pages.
   function loadAds() {
-    if (!window.adsbygoogle) return;
-    document.querySelectorAll('.adsbygoogle:not([data-adsbygoogle-status])').forEach(() => {
-      try { (window.adsbygoogle = window.adsbygoogle || []).push({}); }
-      catch (e) { console.warn('AdSense push failed:', e); }
-    });
+    const slots = Array.from(document.querySelectorAll('.ad-slot > ins.adsbygoogle:not([data-adsbygoogle-status]):not([data-ad-requested])'));
+    if (!slots.length) return;
+    const script = document.querySelector('script[src^="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]');
+    if (!script) return;
+
+    function start() {
+      if (!window.adsbygoogle) return;
+      // A push uses the first unfilled unit in DOM order. Park units in
+      // collapsed sidebars until their original containers have room.
+      const pending = new Map();
+      for (const slot of slots) {
+        if (!slot.isConnected || slot.hasAttribute('data-adsbygoogle-status') || slot.hasAttribute('data-ad-requested')) continue;
+        pending.set(slot.parentElement, slot);
+        slot.remove();
+      }
+      const observer = window.ResizeObserver && new ResizeObserver(requestVisible);
+      // The loading overlay uses visibility, so its removal need not resize a slot.
+      const reveal = new MutationObserver(() => {
+        if (!document.body.classList.contains('pzw-loading')) {
+          reveal.disconnect();
+          requestVisible();
+        }
+      });
+      if (document.body.classList.contains('pzw-loading')) {
+        reveal.observe(document.body, { attributes: true, attributeFilter: ['class'] });
+      }
+      function requestVisible() {
+        for (const [box, slot] of pending) {
+          if (!box.isConnected) {
+            pending.delete(box);
+            if (observer) observer.unobserve(box);
+            continue;
+          }
+          if (!box.clientWidth || getComputedStyle(box).visibility === 'hidden') continue;
+          box.appendChild(slot);
+          if (!slot.offsetWidth) {
+            slot.remove();
+            continue;
+          }
+          pending.delete(box);
+          if (observer) observer.unobserve(box);
+          slot.setAttribute('data-ad-requested', 'true');
+          try { window.adsbygoogle.push({}); }
+          catch (error) { console.warn('Ad request failed', error); }
+        }
+        if (!pending.size) window.removeEventListener('resize', requestVisible);
+      }
+      requestVisible();
+      if (observer) pending.forEach((slot, box) => observer.observe(box));
+      else if (pending.size) window.addEventListener('resize', requestVisible);
+    }
+    if (window.adsbygoogle) start();
+    else script.addEventListener('load', start, { once: true });
   }
 
   /* -------------------- section renderers -------------------- */
@@ -276,7 +325,7 @@
     else render404(route);
 
     applySeo(route);
-    setTimeout(loadAds, 100);
+    loadAds();
     finishLoadingBuffer();
   }
 
@@ -1463,7 +1512,7 @@
     if (route === '/traits') bindTraitsTable();
     if (route === '/skills/electrical') bindGenerator();
     if (route === '/weapons') bindWeaponsTable();
-    setTimeout(loadAds, 100);
+    loadAds();
     finishLoadingBuffer();
   }
 

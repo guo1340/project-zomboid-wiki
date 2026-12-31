@@ -398,10 +398,8 @@ function guideFigure(route) {
 
 function buildPage(template, route) {
   const rendered = renderRoute(route);
-  // Lead with the guide. Keep the separate placement below the article.
-  if (route !== '/') {
-    rendered.main = rendered.main.replace(/<aside class="ad-slot ad-banner"[^>]*>[\s\S]*?<\/aside>/g, '');
-  }
+  // Keep the responsive end placement and omit the fixed opening banner.
+  rendered.main = rendered.main.replace(/<aside class="ad-slot ad-banner"[^>]*>[\s\S]*?<\/aside>/g, '');
   if (['/build42', '/vehicles', '/vehicles/vehicle-maintenance', '/maps', '/maps/rosewood'].includes(route)) prepareDecisionGuide(route, rendered);
   let html = template.replace(/\s*<script defer src="\/js\/hub-news\.js"><\/script>/g, '');
   if (route === '/') {

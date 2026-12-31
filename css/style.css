@@ -1333,6 +1333,9 @@ table.data .row-link:hover {
    ============================================ */
 
 .ad-slot {
+  /* Reserve space while allowing responsive units to grow. */
+  width: 100%;
+  min-width: 0;
   background: var(--bg-3);
   border: 1px dashed var(--border-light);
   border-radius: 3px;
@@ -1353,33 +1356,26 @@ table.data .row-link:hover {
 }
 
 .ad-slot ins.adsbygoogle {
+  flex: none;
   display: block;
   width: 100%;
 }
 
 .ad-banner {
   min-height: 90px;
-  max-height: 90px;
-  overflow: hidden;
 }
 
 .ad-rectangle {
   min-height: 250px;
-  max-height: 250px;
-  overflow: hidden;
 }
 
 .ad-half-page {
   min-height: 600px;
-  max-height: 600px;
-  overflow: hidden;
   margin-top: 16px;
 }
 
 .ad-in-article {
   min-height: 280px;
-  max-height: 280px;
-  overflow: hidden;
 }
 
 aside .ad-slot {
@@ -1390,7 +1386,6 @@ aside .ad-slot {
 @media (max-width: 720px) {
   .ad-banner {
     min-height: 80px;
-    max-height: 80px;
   }
   .ad-half-page {
     display: none;
