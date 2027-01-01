@@ -405,6 +405,9 @@ function buildPage(template, route) {
   let html = template.replace(/\s*<script defer src="\/js\/hub-news\.js"><\/script>/g, '');
   if (route === '/') {
     html = html.replace('</body>', '  <script defer src="/js/hub-news.js"></script>\n  </body>');
+  } else {
+    // The homepage doubles as the template. Keep its initial navigation state local.
+    html = html.replace(/\s*<style id="pzw-static-home">[\s\S]*?<\/style>/, '');
   }
   if (route === WINTER_ROUTE) {
     const firstSection = rendered.main.indexOf("<h3>");

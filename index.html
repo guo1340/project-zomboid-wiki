@@ -31,6 +31,22 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/css/style.css" />
+    <style id="pzw-static-home">
+      /* The article and links are already rendered. Only controls need the app. */
+      #loadingBuffer { display: none; }
+      body.pzw-loading { overflow: auto; }
+      body.pzw-loading header.site,
+      body.pzw-loading .emergency-bar,
+      body.pzw-loading .layout,
+      body.pzw-loading footer.site { visibility: visible; }
+      body.pzw-loading header.site .search,
+      body.pzw-loading header.site .menu-toggle { display: none; }
+      body.pzw-loading header.site nav.top { display: flex; }
+      @media (max-width: 720px) {
+        body.pzw-loading header.site { position: static; }
+        body.pzw-loading header.site nav.top { width: 100%; }
+      }
+    </style>
     <noscript>
       <style>
         .loading-buffer { display: none !important; }
