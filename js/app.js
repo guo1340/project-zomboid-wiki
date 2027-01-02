@@ -252,6 +252,7 @@
   }
 
   function showLoadingBuffer() {
+    if (document.documentElement?.hasAttribute?.('data-gwh-static')) return;
     if (!document.body) return;
     document.body.classList.add('pzw-loading');
   }
@@ -1527,4 +1528,5 @@
   } else {
     hydrateStaticPage();
   }
+  if (document.documentElement?.hasAttribute?.('data-gwh-static')) document.documentElement.classList.add('gwh-bound');
 })();

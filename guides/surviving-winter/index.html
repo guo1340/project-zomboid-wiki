@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-gwh-static>
   <head>
     <meta charset="UTF-8" />
     <base href="/" />
@@ -52,8 +52,19 @@
     ></script>
   <link rel="stylesheet" href="/css/winter-plan.css">
     <script defer src="/js/winter-plan.js"></script>
-  </head>
-  <body class="pzw-loading">
+  <style id="gwh-static">
+    html[data-gwh-static] .loading-buffer { display: none !important; }
+    body.pzw-loading { overflow: auto; }
+    body.pzw-loading :is(header.site, .emergency-bar, .layout, footer.site) { visibility: visible; }
+    html[data-gwh-static] #main { min-width: 0; visibility: visible; opacity: 1; pointer-events: auto; transform: none; }
+    html[data-gwh-static]:not(.gwh-bound) :is(header .search, #menuToggle) { display: none; }
+    #main .gwh-collection { display: block; margin: 2rem 0 1rem; padding: 1rem 1.15rem; border-inline-start: .22rem solid currentColor; background: color-mix(in srgb,currentColor 5%,transparent); font: inherit; line-height: 1.55; overflow-wrap: anywhere; }
+    #main .gwh-collection a { display: inline-block; padding: .25rem 0; font-weight: 700; text-decoration: underline; text-underline-offset: .18em; }
+    #main .gwh-collection a:focus-visible { outline: 2px solid currentColor; outline-offset: .2rem; }
+    #main .gwh-collection p { margin: .3rem 0 0; color: inherit; }
+  </style>
+</head>
+  <body>
     <div class="scanlines" aria-hidden="true"></div>
     <div class="loading-buffer" id="loadingBuffer" role="status" aria-live="polite">
       <div class="loading-panel">
@@ -222,7 +233,7 @@
       </aside>
 
     <nav aria-label="Further reading" style="display:flex;flex-wrap:wrap;align-items:center;gap:.55rem 1rem;margin:2.25rem 0 1.25rem;padding:1rem;border:1px solid currentColor;border-radius:.45rem;text-align:left;line-height:1.45"><strong style="font-size:.9rem">Further reading</strong><a style="display:block;min-width:0;padding:.5rem 0;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.22em;color:inherit;font-size:1rem" href="https://project-zomboid.gamewikihub.com/skills/cooking/">Compare meals with and without a stove</a></nav>
-</main>
+<nav class="gwh-collection" aria-label="Related guide collection"><a href="https://gamewikihub.com/guide-planner#read=project-zomboid.skills.electrical,project-zomboid.guides.surviving-winter">Winter trip in Guide Planner <span aria-hidden="true">→</span></a><p>Check generator runtime, then see how long the return trip can slip before you run out of supplies or power.</p></nav></main>
       <aside class="right" id="rightNav">
       <h3>Guide Shortcuts</h3>
       <ul>
@@ -282,6 +293,6 @@
     <script src="/js/components/header.js"></script>
     <script src="/js/components/footer.js"></script>
     <script src="/js/components/sidebar.js"></script>
-    <script src="/js/app.js"></script>
+    <script src="/js/app.js?v=static-20270102"></script>
   </body>
 </html>

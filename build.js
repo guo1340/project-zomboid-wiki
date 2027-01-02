@@ -584,7 +584,7 @@ function run() {
     const html = buildPage(template, route);
     const file = outPath(route);
     fs.mkdirSync(path.dirname(file), { recursive: true });
-    fs.writeFileSync(file, html, "utf8");
+    fs.writeFileSync(file, staticArticle(route, html), 'utf8');
     written++;
   });
   writeSitemap(routes);
@@ -694,7 +694,38 @@ function addFurtherReading() {
       '<a style="display:block;min-width:0;padding:.5rem 0;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.22em;color:inherit;font-size:1rem" href="' + url + '">' + escapeText(label) + '</a>'
     ).join('');
     const nav = '<nav aria-label="Further reading" style="display:flex;flex-wrap:wrap;align-items:center;gap:.55rem 1rem;margin:2.25rem 0 1.25rem;padding:1rem;border:1px solid currentColor;border-radius:.45rem;text-align:left;line-height:1.45"><strong style="font-size:.9rem">Further reading</strong>' + anchors + '</nav>';
-    fs.writeFileSync(file, doc.replace('</main>', () => nav + '\n</main>'));
+    const end = doc.includes('<nav class="gwh-collection"') ? '<nav class="gwh-collection"' : '</main>';
+    fs.writeFileSync(file, doc.replace(end, () => nav + '\n' + end));
   }
 }
 addFurtherReading();
+
+// Serve the article immediately. Only interactive navigation waits for app.js.
+function staticArticle(route, html) {
+  const key = route.replace(/\/+$/, '');
+  if (!key || key === '/404' || /<meta name="robots" content="noindex/i.test(html)) return html;
+  const collections = {
+    "/skills/electrical": "<nav class=\"gwh-collection\" aria-label=\"Related guide collection\"><a href=\"https://gamewikihub.com/guide-planner#read=project-zomboid.skills.electrical,project-zomboid.guides.surviving-winter\">Winter trip in Guide Planner <span aria-hidden=\"true\">→</span></a><p>Check generator runtime, then see how long the return trip can slip before you run out of supplies or power.</p></nav>",
+    "/guides/surviving-winter": "<nav class=\"gwh-collection\" aria-label=\"Related guide collection\"><a href=\"https://gamewikihub.com/guide-planner#read=project-zomboid.skills.electrical,project-zomboid.guides.surviving-winter\">Winter trip in Guide Planner <span aria-hidden=\"true\">→</span></a><p>Check generator runtime, then see how long the return trip can slip before you run out of supplies or power.</p></nav>",
+    "/maps/rosewood": "<nav class=\"gwh-collection\" aria-label=\"Related guide collection\"><a href=\"https://gamewikihub.com/guide-planner#read=project-zomboid.maps.rosewood,project-zomboid.vehicles.best-vehicles,project-zomboid.skills.first-aid\">Rosewood in Guide Planner <span aria-hidden=\"true\">→</span></a><p>Plan a supply run in Rosewood. Pick a stop, choose a vehicle and decide which first aid supplies to carry.</p></nav>",
+    "/vehicles/best-vehicles": "<nav class=\"gwh-collection\" aria-label=\"Related guide collection\"><a href=\"https://gamewikihub.com/guide-planner#read=project-zomboid.maps.rosewood,project-zomboid.vehicles.best-vehicles,project-zomboid.skills.first-aid\">Rosewood in Guide Planner <span aria-hidden=\"true\">→</span></a><p>Plan a supply run in Rosewood. Pick a stop, choose a vehicle and decide which first aid supplies to carry.</p></nav>",
+    "/skills/first-aid": "<nav class=\"gwh-collection\" aria-label=\"Related guide collection\"><a href=\"https://gamewikihub.com/guide-planner#read=project-zomboid.maps.rosewood,project-zomboid.vehicles.best-vehicles,project-zomboid.skills.first-aid\">Rosewood in Guide Planner <span aria-hidden=\"true\">→</span></a><p>Plan a supply run in Rosewood. Pick a stop, choose a vehicle and decide which first aid supplies to carry.</p></nav>"
+  };
+  const pack = collections[key];
+  const styles = `<style id="gwh-static">
+    html[data-gwh-static] .loading-buffer { display: none !important; }
+    body.pzw-loading { overflow: auto; }
+    body.pzw-loading :is(header.site, .emergency-bar, .layout, footer.site) { visibility: visible; }
+    html[data-gwh-static] #main { min-width: 0; visibility: visible; opacity: 1; pointer-events: auto; transform: none; }
+    html[data-gwh-static]:not(.gwh-bound) :is(header .search, #menuToggle) { display: none; }
+    #main .gwh-collection { display: block; margin: 2rem 0 1rem; padding: 1rem 1.15rem; border-inline-start: .22rem solid currentColor; background: color-mix(in srgb,currentColor 5%,transparent); font: inherit; line-height: 1.55; overflow-wrap: anywhere; }
+    #main .gwh-collection a { display: inline-block; padding: .25rem 0; font-weight: 700; text-decoration: underline; text-underline-offset: .18em; }
+    #main .gwh-collection a:focus-visible { outline: 2px solid currentColor; outline-offset: .2rem; }
+    #main .gwh-collection p { margin: .3rem 0 0; color: inherit; }
+  </style>`;
+  return html.replace('<html lang="en">', '<html lang="en" data-gwh-static>')
+    .replace(/<body class="(?:is-loading|pzw-loading|site-loading)">/, '<body>')
+    .replace('</head>', () => styles + '\n</head>')
+    .replace('src="/js/app.js"', 'src="/js/app.js?v=static-20270102"')
+    .replace('</main>', () => (pack || '') + '</main>');
+}
